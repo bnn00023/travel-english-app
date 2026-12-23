@@ -1,4 +1,4 @@
-const VERSION = "te-16cc97d26f";
+const VERSION = "te-d1359d2e5e";
 const OWN_PREFIX = "te-";
 const ASSETS = [
   "./",
