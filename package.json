@@ -1,5 +1,13 @@
 {
   "name": "travel-english-app",
   "private": true,
-  "type": "module"
+  "type": "module",
+  "scripts": {
+    "vendor": "esbuild tools/vendor_entry.mjs --bundle --format=esm --platform=browser --target=es2022 --minify --legal-comments=none --outfile=vendor/anthropic-sdk.mjs && cp node_modules/@anthropic-ai/sdk/LICENSE vendor/anthropic-sdk.LICENSE.txt",
+    "check": "node tools/validate_content.mjs && node tools/test_match.mjs && node tools/gen_sw.mjs --check"
+  },
+  "devDependencies": {
+    "@anthropic-ai/sdk": "1.25.0",
+    "esbuild": "0.28.2"
+  }
 }

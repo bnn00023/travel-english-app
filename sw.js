@@ -1,4 +1,4 @@
-const VERSION = "te-b94182cba1";
+const VERSION = "te-6ecd4bec42";
 const OWN_PREFIX = "te-";
 const ASSETS = [
   "./",
@@ -22,6 +22,7 @@ const ASSETS = [
   "./icons/icon-192.png",
   "./icons/icon-512.png",
   "./index.html",
+  "./js/ai.js",
   "./js/app.js",
   "./js/content.js",
   "./js/dom.js",
@@ -29,6 +30,7 @@ const ASSETS = [
   "./js/exercises/dialogue.js",
   "./js/exercises/frames.js",
   "./js/exercises/listen.js",
+  "./js/exercises/phrases.js",
   "./js/exercises/reading.js",
   "./js/exercises/words.js",
   "./js/match.js",
@@ -36,6 +38,7 @@ const ASSETS = [
   "./js/stages.js",
   "./js/store.js",
   "./js/ui.js",
+  "./js/views/chat.js",
   "./js/views/frames.js",
   "./js/views/home.js",
   "./js/views/phonics.js",
@@ -43,7 +46,9 @@ const ASSETS = [
   "./js/views/settings.js",
   "./js/views/unit.js",
   "./manifest.webmanifest",
-  "./styles.css"
+  "./styles.css",
+  "./vendor/anthropic-sdk.LICENSE.txt",
+  "./vendor/anthropic-sdk.mjs"
 ];
 
 self.addEventListener("install", event => {

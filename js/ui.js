@@ -15,6 +15,10 @@ const RECOGNITION_ERRORS = {
   aborted: "已取消。",
 };
 
+export function recognitionMessage(code) {
+  return RECOGNITION_ERRORS[code] ?? "語音辨識失敗，再試一次。";
+}
+
 export function say(text, slow = false) {
   const settings = getSettings();
   const rate = slow ? Math.max(SLOWEST_RATE, settings.rate - SLOW_STEP) : settings.rate;
@@ -118,7 +122,7 @@ export function sayPanel({ targets, onResult }) {
       });
       showOutcome(best(targets, alternatives));
     } catch (error) {
-      result.replaceChildren(h("p", { class: "verdict fail" }, RECOGNITION_ERRORS[error.code] ?? "語音辨識失敗，再試一次。"));
+      result.replaceChildren(h("p", { class: "verdict fail" }, recognitionMessage(error.code)));
     }
     listening = false;
     micButton.textContent = idleLabel;

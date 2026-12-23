@@ -25,6 +25,18 @@
 - **今日複習**：練過的單字、句型、聽力、回答會自動排進間隔複習。答對的隔 1、2、4、7、14 天再出現，答錯的當天就再考一次。
 - **萬用句型表**：把所有單元用到的句型收在一頁，同一個句型的例句排在一起。
 
+## AI 自由對話
+
+每個單元最下面有「AI 自由對話」：沒有劇本，AI 扮演櫃檯、地勤、店員，跟你即時對話。每一回合它會回一句話（英文＋中文），把你剛才說的改成更自然的完整句，勾掉已經達成的任務目標，再給兩個可以接著說的句子。對話結束時，那些「更自然的說法」會排進今日複習。
+
+這個功能要用你自己的 Anthropic API key，費用算在你的帳號上：
+
+1. 到 Claude Console 建一把專用的 API key，並設定花費上限。
+2. 打開「設定」→「AI 對話」，貼上 key 按儲存。
+3. 需要省錢時在同一個地方把模型換成 Sonnet 或 Haiku。預設的 Opus 5.6 需要帳號保留 30 天資料才能用。
+
+key 只存在這台裝置的瀏覽器裡（`localStorage` 的 `te.apiKey`），不會進這個 repo；你說的話由瀏覽器直接送到 Anthropic API。畫面會顯示每段對話用掉的 token 數，實際金額以 Console 帳單為準。
+
 ## 單元
 
 | 場景 | 單元 |
@@ -50,15 +62,24 @@ js/store.js         設定、進度、複習排程（localStorage，key 一律 t
 js/speech.js        朗讀、語音辨識、錄音
 js/match.js         句子正規化與逐字比對
 js/ui.js            共用元件
-js/exercises/       六關
-js/views/           首頁、單元頁、發音課、今日複習、句型表、設定頁
+js/ai.js            AI 對話：組請求、解析回覆、錯誤分類
+js/exercises/       六關與複習卡
+js/views/           首頁、單元頁、AI 對話、發音課、今日複習、句型表、設定頁
+vendor/             打包好的官方 Anthropic SDK（產生物）
 content/index.json  場景與單元清單
 content/units/      每個單元一個 JSON
 content/phonics.json 發音課
 tools/              檢查與測試
 ```
 
-沒有建置步驟，推上 `main` 後 GitHub Pages 直接發佈。
+網站本身沒有建置步驟，推上 `main` 後 GitHub Pages 直接發佈。
+
+`vendor/anthropic-sdk.mjs` 是把鎖定版本的 `@anthropic-ai/sdk` 用 esbuild 打包成單一瀏覽器模組的產生物，只有升級 SDK 時才需要重做：
+
+```sh
+npm install
+npm run vendor
+```
 
 ## 改完之後要跑的指令
 
@@ -73,7 +94,10 @@ node tools/gen_sw.mjs             # 重產 sw.js（資產清單與版本）
 ```sh
 PLAYWRIGHT_CORE_DIR=<裝了 playwright-core 的資料夾> CHROMIUM_PATH=<Chromium 執行檔> node tools/smoke.mjs
 PLAYWRIGHT_CORE_DIR=... CHROMIUM_PATH=... node tools/smoke.mjs --negative-control
+PLAYWRIGHT_CORE_DIR=... CHROMIUM_PATH=... node tools/smoke.mjs --ai-only
 ```
+
+AI 對話的測試把 `api.anthropic.com` 換成模擬回應，不會用到真的 key，也不會產生費用。
 
 `sw.js` 是產生出來的，不要手改；改了任何會被快取的檔案都要重產，否則裝置上拿不到新版。
 

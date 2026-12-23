@@ -2,7 +2,10 @@ const PREFIX = "te.";
 const DEFAULT_SETTINGS = { rate: 0.8, voiceURI: "", showZh: true, model: "claude-opus-5-6" };
 const INTERVAL_DAYS = [0, 1, 2, 4, 7, 14];
 const MAX_BOX = 5;
-const LEARNING_KEYS = ["progress", "cards", "streak"];
+const LEARNING_KEYS = ["progress", "cards", "streak", "phrases"];
+
+export const PHRASE_UNIT_ID = "my";
+export const PHRASE_KIND = "phrases";
 
 function read(key, fallback) {
   const raw = localStorage.getItem(PREFIX + key);
@@ -74,6 +77,27 @@ export function cardSummary() {
   const cards = Object.values(read("cards", {}));
   const waiting = cards.filter(card => card.due > day).map(card => card.due).sort();
   return { total: cards.length, due: cards.length - waiting.length, next: waiting[0] ?? "" };
+}
+
+export function getPhrases() {
+  return read(PHRASE_KIND, []);
+}
+
+export function addPhrases(phrases) {
+  const saved = getPhrases();
+  const known = new Set(saved.map(phrase => phrase.en.toLowerCase()));
+  const cards = read("cards", {});
+  const before = saved.length;
+  for (const phrase of phrases) {
+    const en = phrase.en.trim();
+    if (!en || known.has(en.toLowerCase())) continue;
+    known.add(en.toLowerCase());
+    cards[`${PHRASE_UNIT_ID}:${PHRASE_KIND}:${saved.length}`] = { box: 1, due: today() };
+    saved.push({ en, zh: phrase.zh, from: phrase.from });
+  }
+  write(PHRASE_KIND, saved);
+  write("cards", cards);
+  return saved.length - before;
 }
 
 export function touchStreak() {

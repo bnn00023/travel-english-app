@@ -3,8 +3,9 @@ import { h, shuffle } from "../dom.js";
 import { answerCard } from "../exercises/answers.js";
 import { frameCard } from "../exercises/frames.js";
 import { listenCard } from "../exercises/listen.js";
+import { phraseCard, phraseUnit } from "../exercises/phrases.js";
 import { wordCard } from "../exercises/words.js";
-import { cardSummary, dueCardIds, forgetCards } from "../store.js";
+import { PHRASE_KIND, cardSummary, dueCardIds, forgetCards } from "../store.js";
 import { runSequence } from "../ui.js";
 
 const SESSION_SIZE = 15;
@@ -13,6 +14,7 @@ const KINDS = {
   frames: { label: "句型", build: frameCard },
   listen: { label: "聽力", build: listenCard },
   answers: { label: "回答", build: answerCard },
+  [PHRASE_KIND]: { label: "句子", build: phraseCard },
 };
 
 function parseCardId(cardId) {
@@ -32,11 +34,13 @@ function emptyState(summary) {
 
 export async function render(container) {
   const index = await loadIndex();
-  const knownUnitIds = new Set(index.scenes.flatMap(scene => scene.units.map(unit => unit.id)));
+  const listedUnitIds = new Set(index.scenes.flatMap(scene => scene.units.map(unit => unit.id)));
+  const own = phraseUnit();
+  const knownUnitIds = new Set([...listedUnitIds, own.id]);
   const due = dueCardIds().map(parseCardId);
-  const wanted = [...new Set(due.map(card => card.unitId).filter(unitId => knownUnitIds.has(unitId)))];
+  const wanted = [...new Set(due.map(card => card.unitId).filter(unitId => listedUnitIds.has(unitId)))];
   const loaded = await Promise.all(wanted.map(unitId => loadUnit(unitId).catch(() => null)));
-  const units = new Map(wanted.map((unitId, position) => [unitId, loaded[position]]));
+  const units = new Map([[own.id, own], ...wanted.map((unitId, position) => [unitId, loaded[position]])]);
 
   const usable = card => Boolean(KINDS[card.kind] && units.get(card.unitId)?.[card.kind]?.[card.index]);
   const gone = card => !knownUnitIds.has(card.unitId) || !KINDS[card.kind] || (units.get(card.unitId) && !usable(card));
