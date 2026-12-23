@@ -62,6 +62,20 @@ export function dueCardIds() {
     .map(([cardId]) => cardId);
 }
 
+export function forgetCards(cardIds) {
+  if (!cardIds.length) return;
+  const cards = read("cards", {});
+  cardIds.forEach(cardId => delete cards[cardId]);
+  write("cards", cards);
+}
+
+export function cardSummary() {
+  const day = today();
+  const cards = Object.values(read("cards", {}));
+  const waiting = cards.filter(card => card.due > day).map(card => card.due).sort();
+  return { total: cards.length, due: cards.length - waiting.length, next: waiting[0] ?? "" };
+}
+
 export function touchStreak() {
   const day = today();
   const streak = read("streak", { last: "", count: 0 });

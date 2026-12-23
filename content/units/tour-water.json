@@ -1,0 +1,107 @@
+{
+  "id": "tour-water",
+  "title": "拖曳傘與香蕉船",
+  "titleEn": "Parasailing and banana boat",
+  "intro": "到水上活動的櫃檯報到，玩拖曳傘和香蕉船。要先簽同意書、聽安全說明，再問要等多久、可不可以兩個人一起、手機放哪裡。",
+  "words": [
+    { "en": "parasailing", "zh": "拖曳傘", "syl": ["par", "a", "sail", "ing"], "stress": 0, "tip": "重音在最前面的 PAR。sail 的 ai 唸「ㄟ」。" },
+    { "en": "banana boat", "zh": "香蕉船", "syl": ["ba", "nan", "a", " ", "boat"], "stress": 1, "tip": "banana 的重音在中間：buh-NAN-uh，頭尾兩個 a 都輕輕唸。" },
+    { "en": "waiver", "zh": "免責同意書", "syl": ["waiv", "er"], "stress": 0, "tip": "ai 唸「ㄟ」。w 嘟嘴、v 咬唇，兩個音不一樣。" },
+    { "en": "weight", "zh": "體重", "syl": ["weight"], "stress": 0, "tip": "eigh 唸「ㄟ」，gh 不發音，跟 wait 的唸法一模一樣。" },
+    { "en": "locker", "zh": "置物櫃", "syl": ["lock", "er"], "stress": 0, "tip": "o 是短音，像「ㄚ」。ck 只發一個 k。" },
+    { "en": "together", "zh": "一起", "syl": ["to", "geth", "er"], "stress": 1, "tip": "重音在中間的 GETH。th 要把舌尖放在上下牙齒中間。" },
+    { "en": "scared", "zh": "害怕", "syl": ["scared"], "stress": 0, "tip": "只有一個音節，-ed 只唸輕輕的 d。" },
+    { "en": "hold on", "zh": "抓緊", "syl": ["hold", " ", "on"], "stress": 0, "tip": "兩個字連起來唸像 hol-don。" }
+  ],
+  "frames": [
+    { "frame": "I have a booking for ___.", "frameZh": "我有訂＿＿。", "en": "I have a booking for parasailing.", "zh": "我有訂拖曳傘。" },
+    { "frame": "How long is ___?", "frameZh": "＿＿要多久？", "en": "How long is the wait?", "zh": "要等多久？" },
+    { "frame": "Can we go ___?", "frameZh": "我們可以＿＿去嗎？", "en": "Can we go together?", "zh": "我們可以一起去嗎？" },
+    { "frame": "Where can I put ___?", "frameZh": "我的＿＿可以放哪裡？", "en": "Where can I put my phone?", "zh": "我的手機可以放哪裡？" },
+    { "frame": "I'm a little ___.", "frameZh": "我有一點＿＿。", "en": "I'm a little scared.", "zh": "我有一點害怕。" },
+    { "frame": "Can you take ___?", "frameZh": "你可以幫我拍＿＿嗎？", "en": "Can you take a photo?", "zh": "你可以幫我拍張照嗎？" }
+  ],
+  "listen": [
+    { "en": "Please sign the waiver first.", "zh": "請先簽同意書。", "wrong": ["請先付錢。", "請先穿上救生衣。"], "gap": "waiver", "gapOptions": ["waiver", "water", "waiter"] },
+    { "en": "What is your weight?", "zh": "你的體重是多少？", "wrong": ["你要等多久？", "你的身高是多少？"], "gap": "weight", "gapOptions": ["weight", "height", "way"] },
+    { "en": "The wait is about thirty minutes.", "zh": "大約要等三十分鐘。", "wrong": ["大約要等十三分鐘。", "活動時間是三十分鐘。"], "gap": "thirty", "gapOptions": ["thirty", "thirteen", "three"] },
+    { "en": "You can go two at a time.", "zh": "一次可以兩個人一起。", "wrong": ["一次只能一個人。", "每個人要玩兩次。"], "gap": "two", "gapOptions": ["two", "ten", "three"] },
+    { "en": "Put your phone in the locker.", "zh": "把手機放進置物櫃。", "wrong": ["把手機帶在身上。", "把手機交給我。"], "gap": "locker", "gapOptions": ["locker", "pocket", "water"] },
+    { "en": "Hold on tight and do not stand up.", "zh": "抓緊，不要站起來。", "wrong": ["放輕鬆，可以站起來。", "坐好，把手舉高。"], "gap": "tight", "gapOptions": ["tight", "tide", "time"] },
+    { "en": "You will be in the air for fifteen minutes.", "zh": "你會在空中十五分鐘。", "wrong": ["你會在空中五十分鐘。", "十五分鐘後才輪到你。"], "gap": "air", "gapOptions": ["air", "ear", "hour"] }
+  ],
+  "answers": [
+    { "cue": "到櫃檯：說你有訂拖曳傘。", "short": "Parasailing, please.", "full": "I have a booking for parasailing." },
+    { "cue": "問要等多久。", "short": "How long?", "full": "How long is the wait?" },
+    { "cue": "問可不可以兩個人一起。", "short": "Two people, okay?", "full": "Can we go together?" },
+    { "cue": "問手機可以放哪裡。", "short": "Where is the locker?", "full": "Where can I put my phone?" },
+    { "cue": "告訴教練：你有點怕。", "short": "I'm scared.", "full": "I'm a little scared." },
+    { "cue": "請工作人員幫你們拍照。", "short": "Photo, please.", "full": "Can you take a photo of us?" }
+  ],
+  "dialogue": [
+    { "who": "staff", "en": "Hi there! Parasailing or banana boat?", "zh": "嗨！拖曳傘還是香蕉船？" },
+    { "who": "you", "en": "Parasailing. I have a booking with KKday.", "short": "Parasailing, please.", "zh": "拖曳傘。我有在 KKday 訂位。" },
+    { "who": "staff", "en": "Okay. Please sign the waiver first. What is your weight?", "zh": "好的。請先簽同意書。你的體重是多少？" },
+    { "who": "you", "en": "About seventy kilos.", "short": "Seventy kilos.", "zh": "大約七十公斤。" },
+    { "who": "staff", "en": "Good. You can go two at a time. The wait is about thirty minutes.", "zh": "好。一次可以兩個人一起，大約要等三十分鐘。" },
+    { "who": "you", "en": "Can we go together?", "short": "Two people, okay?", "zh": "我們可以一起嗎？" },
+    { "who": "staff", "en": "Yes, of course. Put your phone in the locker, please.", "zh": "當然可以。請把手機放進置物櫃。" },
+    { "who": "you", "en": "I'm a little scared. Is it safe?", "short": "Is it safe?", "zh": "我有點怕。安全嗎？" },
+    { "who": "staff", "en": "Don't worry. It's very safe. Just sit back and hold on.", "zh": "別擔心，很安全。往後坐好、抓緊就可以了。" },
+    { "who": "you", "en": "Okay. Can you take a photo of us?", "short": "Photo, please.", "zh": "好。可以幫我們拍照嗎？" },
+    { "who": "staff", "en": "Sure! Photos are five hundred pesos. Let's go!", "zh": "可以！照片是五百披索。走吧！" }
+  ],
+  "reading": {
+    "style": "sign",
+    "intro": "水上活動櫃檯的規定。簽同意書之前，先看有哪些限制，還有取消的時候怎麼退費。",
+    "title": "Water Sports — Safety Rules",
+    "blocks": [
+      {
+        "t": "table",
+        "head": ["Activity", "Time", "Rules"],
+        "rows": [
+          ["Parasailing", "15 min in the air", "Max 2 people · total weight 160 kg"],
+          ["Banana boat", "15 min", "Min 4 people · age 7 and up"],
+          ["Jet ski", "30 min", "Age 18 and up"]
+        ]
+      },
+      {
+        "t": "list",
+        "items": [
+          "You must sign a waiver before the activity.",
+          "Life jackets are required at all times.",
+          "Not allowed: pregnant women, people with heart or back problems.",
+          "No phones or cameras without a waterproof case.",
+          "No refund for no-shows. Bad weather: free rebooking or full refund."
+        ]
+      }
+    ],
+    "glossary": [
+      { "en": "waiver", "zh": "免責同意書" },
+      { "en": "required", "zh": "必須" },
+      { "en": "not allowed", "zh": "不可以參加" },
+      { "en": "pregnant", "zh": "懷孕" },
+      { "en": "heart problem", "zh": "心臟問題" },
+      { "en": "waterproof case", "zh": "防水殼" },
+      { "en": "no-show", "zh": "沒有到場" },
+      { "en": "rebooking", "zh": "改期" },
+      { "en": "full refund", "zh": "全額退款" }
+    ],
+    "questions": [
+      { "q": "拖曳傘兩個人的體重加起來最多可以多少？", "options": ["160 kg", "80 kg", "沒有限制"], "answer": 0 },
+      { "q": "香蕉船最少要幾個人才能出發？", "options": ["2 人", "4 人", "7 人"], "answer": 1 },
+      { "q": "天氣不好、活動取消的話？", "options": ["不能退費", "可以免費改期或全額退款", "只能改期"], "answer": 1 },
+      { "q": "哪一種人不能參加？", "options": ["不會游泳的人", "有心臟問題的人", "戴眼鏡的人"], "answer": 1 }
+    ]
+  },
+  "ai": {
+    "role": "a water sports desk staff member on White Beach in Boracay",
+    "setting": "The traveler has a KKday booking for parasailing for two people and is a little nervous. The wait is about thirty minutes, two people can fly together, and phones go in a locker.",
+    "goals": [
+      { "id": "booking", "zh": "說你有訂拖曳傘" },
+      { "id": "wait", "zh": "問要等多久" },
+      { "id": "together", "zh": "問可不可以兩個人一起" },
+      { "id": "phone", "zh": "問手機可以放哪裡" }
+    ]
+  }
+}

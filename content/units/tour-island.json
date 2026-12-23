@@ -1,0 +1,109 @@
+{
+  "id": "tour-island",
+  "title": "跳島與浮潛",
+  "titleEn": "Island hopping",
+  "intro": "參加跳島遊：坐船到幾個點浮潛，中午在島上吃飯。出發前工作人員會講集合時間和安全規則，要聽得懂；也要會借裝備、說你不太會游泳。",
+  "words": [
+    { "en": "snorkel", "zh": "浮潛用的呼吸管", "syl": ["snor", "kel"], "stress": 0, "tip": "sn 連著唸，中間不要加母音。重音在前面的 SNOR。" },
+    { "en": "mask", "zh": "面鏡", "syl": ["mask"], "stress": 0, "tip": "a 是短音，嘴巴張大。字尾 sk 兩個音都要發出來。" },
+    { "en": "swim", "zh": "游泳", "syl": ["swim"], "stress": 0, "tip": "sw 連著唸，w 嘴巴嘟圓。i 是短音。" },
+    { "en": "island", "zh": "島", "syl": ["is", "land"], "stress": 0, "tip": "s 不發音！唸「愛 lend」。" },
+    { "en": "coral", "zh": "珊瑚", "syl": ["cor", "al"], "stress": 0, "tip": "重音在前面的 COR。al 輕輕唸。" },
+    { "en": "lunch", "zh": "午餐", "syl": ["lunch"], "stress": 0, "tip": "u 是短音，像輕輕的「ㄚ」。ch 像「ㄑ」。" },
+    { "en": "waterproof", "zh": "防水的", "syl": ["wa", "ter", "proof"], "stress": 0, "tip": "重音在最前面的 WA。oo 唸長長的「ㄨ」。" },
+    { "en": "seasick", "zh": "暈船", "syl": ["sea", "sick"], "stress": 0, "tip": "ea 是長長的「ㄧ」，sick 的 i 是短音，兩個長度不一樣。" }
+  ],
+  "frames": [
+    { "frame": "Can I borrow ___?", "frameZh": "我可以借＿＿嗎？", "en": "Can I borrow a mask?", "zh": "我可以借一個面鏡嗎？" },
+    { "frame": "I can't ___.", "frameZh": "我不會＿＿。", "en": "I can't swim well.", "zh": "我不太會游泳。" },
+    { "frame": "Is ___ included?", "frameZh": "＿＿有包含嗎？", "en": "Is lunch included?", "zh": "午餐有包含嗎？" },
+    { "frame": "Where can I put ___?", "frameZh": "我的＿＿可以放哪裡？", "en": "Where can I put my bag?", "zh": "我的包包可以放哪裡？" },
+    { "frame": "What time do we ___?", "frameZh": "我們幾點＿＿？", "en": "What time do we come back?", "zh": "我們幾點回來？" },
+    { "frame": "I feel ___.", "frameZh": "我覺得＿＿。", "en": "I feel seasick.", "zh": "我暈船了。" }
+  ],
+  "listen": [
+    { "en": "Please wear your life jacket at all times.", "zh": "請全程穿著救生衣。", "wrong": ["下水的時候可以脫掉救生衣。", "救生衣要另外租。"], "gap": "jacket", "gapOptions": ["jacket", "pocket", "ticket"] },
+    { "en": "Can you swim?", "zh": "你會游泳嗎？", "wrong": ["你想游泳嗎？", "你要先下水嗎？"], "gap": "swim", "gapOptions": ["swim", "swing", "sing"] },
+    { "en": "We will visit two islands today.", "zh": "我們今天會去兩個島。", "wrong": ["我們今天只去一個島。", "我們兩點出發。"], "gap": "islands", "gapOptions": ["islands", "items", "hours"] },
+    { "en": "Do not touch the coral.", "zh": "不要碰珊瑚。", "wrong": ["不要餵魚。", "不要離開船。"], "gap": "touch", "gapOptions": ["touch", "teach", "watch"] },
+    { "en": "Stay close to the boat.", "zh": "不要離船太遠。", "wrong": ["趕快回到船上。", "船會開到很遠的地方。"], "gap": "close", "gapOptions": ["close", "cold", "clean"] },
+    { "en": "Lunch is at twelve thirty on the island.", "zh": "午餐是十二點半，在島上吃。", "wrong": ["午餐是十二點，在船上吃。", "午餐要自己帶。"], "gap": "twelve", "gapOptions": ["twelve", "twenty", "eleven"] },
+    { "en": "Be back on the boat in forty minutes.", "zh": "四十分鐘後回到船上。", "wrong": ["十四分鐘後回到船上。", "四點回到船上。"], "gap": "forty", "gapOptions": ["forty", "fourteen", "four"] }
+  ],
+  "answers": [
+    { "cue": "到集合點：說你有訂跳島遊。", "short": "I have a booking.", "full": "I have a booking for island hopping." },
+    { "cue": "跟工作人員借面鏡和呼吸管。", "short": "A mask, please.", "full": "Can I borrow a mask and snorkel?" },
+    { "cue": "告訴教練：你不太會游泳。", "short": "I can't swim.", "full": "I can't swim well." },
+    { "cue": "問午餐有沒有包含。", "short": "Is lunch free?", "full": "Is lunch included?" },
+    { "cue": "問幾點回來。", "short": "When do we finish?", "full": "What time do we come back?" },
+    { "cue": "身體不舒服：說你暈船了。", "short": "I'm seasick.", "full": "I feel seasick." }
+  ],
+  "dialogue": [
+    { "who": "staff", "en": "Good morning! Are you here for island hopping?", "zh": "早安！你是來參加跳島遊的嗎？" },
+    { "who": "you", "en": "Yes. I have a booking with KKday.", "short": "Yes. I have a booking.", "zh": "對，我有在 KKday 訂位。" },
+    { "who": "staff", "en": "Great. Here is your life jacket. Please wear it at all times. Can you swim?", "zh": "太好了。這是你的救生衣，請全程穿著。你會游泳嗎？" },
+    { "who": "you", "en": "I can't swim well.", "short": "I can't swim.", "zh": "我不太會游泳。" },
+    { "who": "staff", "en": "No problem. Stay close to the boat, and our guide will help you.", "zh": "沒關係。不要離船太遠，我們的教練會幫你。" },
+    { "who": "you", "en": "Can I borrow a mask and snorkel?", "short": "A mask, please.", "zh": "我可以借面鏡和呼吸管嗎？" },
+    { "who": "staff", "en": "Sure. Masks and snorkels are free. Do not touch the coral, please.", "zh": "可以，面鏡和呼吸管都是免費的。請不要碰珊瑚。" },
+    { "who": "you", "en": "Okay. Is lunch included?", "short": "Is lunch free?", "zh": "好。午餐有包含嗎？" },
+    { "who": "staff", "en": "Yes. Lunch is at twelve thirty on the island.", "zh": "有，午餐是十二點半，在島上吃。" },
+    { "who": "you", "en": "What time do we come back?", "short": "When do we finish?", "zh": "我們幾點回來？" },
+    { "who": "staff", "en": "We come back around three p.m. Let's go!", "zh": "大約下午三點回來。出發囉！" }
+  ],
+  "reading": {
+    "style": "sign",
+    "intro": "集合點貼的當天行程和安全規則。看時間、看哪裡要另外付錢、看哪些事不能做。",
+    "title": "Island Hopping — Today's Plan",
+    "blocks": [
+      {
+        "t": "table",
+        "head": ["Time", "Plan"],
+        "rows": [
+          ["9:00", "Meet at Station 1 beach. Get your life jacket."],
+          ["9:30", "Boat leaves"],
+          ["10:00", "Snorkeling at Coral Garden (40 minutes)"],
+          ["11:15", "Crystal Cove Island — entrance fee ₱300, not included"],
+          ["12:30", "Buffet lunch on the island"],
+          ["14:00", "Puka Beach — free time"],
+          ["15:00", "Back to Station 1"]
+        ]
+      },
+      { "t": "heading", "text": "Safety rules" },
+      {
+        "t": "list",
+        "items": [
+          "Wear your life jacket on the boat and in the water.",
+          "Do not touch or stand on the coral.",
+          "Do not feed the fish.",
+          "Bring: sunscreen, towel, dry clothes, cash."
+        ]
+      }
+    ],
+    "glossary": [
+      { "en": "entrance fee", "zh": "門票" },
+      { "en": "not included", "zh": "不包含（要另外付）" },
+      { "en": "buffet", "zh": "自助餐" },
+      { "en": "free time", "zh": "自由活動" },
+      { "en": "feed", "zh": "餵" },
+      { "en": "sunscreen", "zh": "防曬乳" },
+      { "en": "dry clothes", "zh": "乾的衣服" }
+    ],
+    "questions": [
+      { "q": "幾點開船？", "options": ["9:00", "9:30", "10:00"], "answer": 1 },
+      { "q": "哪一個景點要另外付門票？", "options": ["Coral Garden", "Crystal Cove Island", "Puka Beach"], "answer": 1 },
+      { "q": "下面哪一件事不可以做？", "options": ["穿救生衣", "餵魚", "帶毛巾"], "answer": 1 },
+      { "q": "午餐是幾點？", "options": ["11:15", "12:30", "14:00"], "answer": 1 }
+    ]
+  },
+  "ai": {
+    "role": "an island-hopping tour guide at the beach meeting point in Boracay",
+    "setting": "The traveler joined a KKday island hopping and snorkeling tour. They are a weak swimmer. Masks and snorkels are free to borrow, lunch is included at 12:30, and the boat returns around 3 p.m.",
+    "goals": [
+      { "id": "swim", "zh": "說你不太會游泳" },
+      { "id": "gear", "zh": "借面鏡和呼吸管" },
+      { "id": "lunch", "zh": "問午餐有沒有包含" },
+      { "id": "back", "zh": "問幾點回來" }
+    ]
+  }
+}

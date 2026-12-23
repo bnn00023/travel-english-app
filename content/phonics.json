@@ -1,0 +1,352 @@
+{
+  "lessons": [
+    {
+      "id": "short-vowels",
+      "title": "短母音",
+      "titleEn": "Short vowels",
+      "rule": [
+        "英文的母音字母 a、e、i、o、u 夾在兩個子音中間時，通常唸「短音」。短音的重點是短、嘴巴放鬆，不要拉長。",
+        "a：嘴巴張到最大（bag）。e：短短的「ㄝ」（wet）。i：很短的「ㄧ」，嘴巴放鬆（swim）。o：美式唸起來像「ㄚ」（hot）。u：輕輕的「ㄚ」，嘴巴只開一點點（lunch）。",
+        "a 和 u 聽起來都有點像「ㄚ」，差別在嘴巴開多大：bag 張很大，bug 只開一點。"
+      ],
+      "examples": [
+        { "en": "bag", "zh": "包包" },
+        { "en": "tag", "zh": "行李條" },
+        { "en": "wet", "zh": "濕的" },
+        { "en": "net", "zh": "網子" },
+        { "en": "swim", "zh": "游泳" },
+        { "en": "hot", "zh": "熱的" },
+        { "en": "lunch", "zh": "午餐" },
+        { "en": "sun", "zh": "太陽" }
+      ],
+      "pairs": [
+        { "a": "bag", "b": "bug" },
+        { "a": "hat", "b": "hot" },
+        { "a": "pen", "b": "pan" },
+        { "a": "cup", "b": "cap" },
+        { "a": "sit", "b": "set" }
+      ],
+      "say": ["My bag is wet.", "Lunch is at ten.", "It is hot in the sun."]
+    },
+    {
+      "id": "silent-e",
+      "title": "長母音與字尾 e",
+      "titleEn": "Long vowels and silent e",
+      "rule": [
+        "字尾有一個不發音的 e 時，前面的母音會唸「長音」，也就是那個字母自己的名字：a 唸「ㄟ」、i 唸「愛」、o 唸「ㄡ」、u 唸「you」。",
+        "比較看看：tap → tape、rid → ride、not → note。字尾的 e 自己不出聲，只負責改變前面那個母音。",
+        "旅遊常見的字：gate、late、price、size、ride、phone 都是這個規則。"
+      ],
+      "examples": [
+        { "en": "gate", "zh": "登機門" },
+        { "en": "late", "zh": "晚、遲到" },
+        { "en": "price", "zh": "價格" },
+        { "en": "size", "zh": "尺寸" },
+        { "en": "ride", "zh": "搭乘" },
+        { "en": "rope", "zh": "繩子" },
+        { "en": "phone", "zh": "手機" },
+        { "en": "use", "zh": "使用" }
+      ],
+      "pairs": [
+        { "a": "tap", "b": "tape" },
+        { "a": "rid", "b": "ride" },
+        { "a": "not", "b": "note" },
+        { "a": "cap", "b": "cape" },
+        { "a": "pin", "b": "pine" },
+        { "a": "hop", "b": "hope" }
+      ],
+      "say": ["The gate is late.", "What size is it?", "Can I use my phone?"]
+    },
+    {
+      "id": "vowel-teams",
+      "title": "母音組合",
+      "titleEn": "Vowel teams",
+      "rule": [
+        "兩個母音字母排在一起時，常常合起來只唸一個音。",
+        "ai、ay 唸「ㄟ」（wait、delay）。ee、ea 唸長長的「ㄧ」（fee、beach）。oa 唸「ㄡ」（boat）。oo 多半唸長長的「ㄨ」（room），少數是短音（book、foot）。ou、ow 常唸「ㄠ」（out、towel）。",
+        "長音的「ㄧ」要真的拉長、嘴角往兩邊拉，短音的 i 則放鬆又短。這兩個分不清楚，seat 會變成 sit、leave 會變成 live。"
+      ],
+      "examples": [
+        { "en": "wait", "zh": "等" },
+        { "en": "delay", "zh": "延誤" },
+        { "en": "fee", "zh": "手續費" },
+        { "en": "beach", "zh": "沙灘" },
+        { "en": "seat", "zh": "座位" },
+        { "en": "boat", "zh": "船" },
+        { "en": "room", "zh": "房間" },
+        { "en": "towel", "zh": "毛巾" }
+      ],
+      "pairs": [
+        { "a": "ship", "b": "sheep" },
+        { "a": "sit", "b": "seat" },
+        { "a": "fill", "b": "feel" },
+        { "a": "bit", "b": "beat" },
+        { "a": "live", "b": "leave" },
+        { "a": "full", "b": "fool" }
+      ],
+      "say": ["Please wait on the beach.", "Where is my seat?", "Can I leave my bag in the room?"]
+    },
+    {
+      "id": "r-vowels",
+      "title": "捲舌母音",
+      "titleEn": "Vowels with r",
+      "rule": [
+        "母音後面接 r 的時候，r 會把母音的聲音改掉，而且美式英文一定要捲舌。",
+        "ar：嘴巴張大再捲舌（card、bar）。or：先圓唇再捲舌（port、floor）。er、ir、ur 三種拼法都唸同一個「ㄦ」（transfer、shirt、return）。air：唸「ㄝ」再捲舌（airport）。",
+        "例外：word、work 的 or 唸的是「ㄦ」，所以 password 的後半跟 bird 押韻。"
+      ],
+      "examples": [
+        { "en": "card", "zh": "卡片" },
+        { "en": "bar", "zh": "吧台" },
+        { "en": "port", "zh": "碼頭" },
+        { "en": "floor", "zh": "樓層" },
+        { "en": "shirt", "zh": "上衣" },
+        { "en": "transfer", "zh": "轉機" },
+        { "en": "airport", "zh": "機場" },
+        { "en": "password", "zh": "密碼" }
+      ],
+      "pairs": [
+        { "a": "card", "b": "cord" },
+        { "a": "shirt", "b": "short" },
+        { "a": "bird", "b": "board" },
+        { "a": "far", "b": "fur" },
+        { "a": "work", "b": "walk" },
+        { "a": "heart", "b": "hurt" }
+      ],
+      "say": ["Here is my credit card.", "Where is the airport?", "One shirt, please."]
+    },
+    {
+      "id": "sh-ch-th",
+      "title": "sh、ch、th",
+      "titleEn": "sh, ch and th",
+      "rule": [
+        "sh：嘴巴嘟起來送氣，像叫人安靜的「噓」（ship、cash）。",
+        "ch：先把氣擋住再放開，像「ㄑ」（check、lunch）。",
+        "th：把舌尖輕輕放在上下牙齒中間再送氣。three、thank 的 th 不出聲；this、the 的 th 喉嚨要震動。中文沒有這個音，最容易唸成 s 或 d。"
+      ],
+      "examples": [
+        { "en": "ship", "zh": "船" },
+        { "en": "cash", "zh": "現金" },
+        { "en": "shuttle", "zh": "接駁車" },
+        { "en": "check", "zh": "檢查、帳單" },
+        { "en": "lunch", "zh": "午餐" },
+        { "en": "charge", "zh": "收費" },
+        { "en": "three", "zh": "三" },
+        { "en": "thank you", "zh": "謝謝" }
+      ],
+      "pairs": [
+        { "a": "ship", "b": "chip" },
+        { "a": "sheep", "b": "cheap" },
+        { "a": "wash", "b": "watch" },
+        { "a": "three", "b": "tree" },
+        { "a": "think", "b": "sink" },
+        { "a": "thank", "b": "tank" }
+      ],
+      "say": ["Thank you.", "Three shirts, please.", "Can I check in?"]
+    },
+    {
+      "id": "l-r",
+      "title": "L 和 R",
+      "titleEn": "L and R",
+      "rule": [
+        "L：舌尖頂住上排牙齒的後面，氣從舌頭兩邊出去（late、light）。",
+        "R：舌尖往後捲、不碰到任何地方，嘴唇稍微圓起來（rate、right）。",
+        "字尾的 L 也要把舌尖頂上去（bill、towel、hotel），不要唸成「ㄛ」。"
+      ],
+      "examples": [
+        { "en": "late", "zh": "晚" },
+        { "en": "light", "zh": "燈、輕的" },
+        { "en": "luggage", "zh": "行李" },
+        { "en": "left", "zh": "左邊" },
+        { "en": "right", "zh": "右邊、對的" },
+        { "en": "room", "zh": "房間" },
+        { "en": "bill", "zh": "帳單" },
+        { "en": "hotel", "zh": "飯店" }
+      ],
+      "pairs": [
+        { "a": "light", "b": "right" },
+        { "a": "late", "b": "rate" },
+        { "a": "long", "b": "wrong" },
+        { "a": "lock", "b": "rock" },
+        { "a": "glass", "b": "grass" },
+        { "a": "fly", "b": "fry" }
+      ],
+      "say": ["Turn right.", "My room is on the left.", "Can I have the bill?"]
+    },
+    {
+      "id": "v-w-f-b",
+      "title": "V、W、F、B",
+      "titleEn": "V, W, F and B",
+      "rule": [
+        "V：上排牙齒輕輕碰下唇，喉嚨要震動（van、voucher、five）。",
+        "W：嘴巴嘟成小圓圈再打開，牙齒不碰嘴唇（wet、wait、water）。",
+        "F 的嘴型跟 V 一樣，但喉嚨不震動（fee、fine）。B 是兩片嘴唇先閉起來再彈開（boat、bag）。",
+        "中文沒有 V，最常被唸成 W 或 B：very 不是 wery，van 不是 ban。"
+      ],
+      "examples": [
+        { "en": "van", "zh": "廂型車" },
+        { "en": "voucher", "zh": "憑證" },
+        { "en": "five", "zh": "五" },
+        { "en": "seven", "zh": "七" },
+        { "en": "wet", "zh": "濕的" },
+        { "en": "water", "zh": "水" },
+        { "en": "fee", "zh": "手續費" },
+        { "en": "boat", "zh": "船" }
+      ],
+      "pairs": [
+        { "a": "vest", "b": "west" },
+        { "a": "vet", "b": "wet" },
+        { "a": "van", "b": "ban" },
+        { "a": "vote", "b": "boat" },
+        { "a": "fan", "b": "van" },
+        { "a": "fine", "b": "vine" }
+      ],
+      "say": ["Here is my voucher.", "Five people in the van.", "Will I get wet?"]
+    },
+    {
+      "id": "final-sounds",
+      "title": "字尾的子音",
+      "titleEn": "Final sounds",
+      "rule": [
+        "英文字尾的子音一定要發出來，輕輕的就好。少了字尾，對方會聽成另一個字：card 少了 d 變成 car，time 少了 m 變成 tie。",
+        "過去式的 -ed 有三種唸法：唸 t（checked、booked）、唸 d（delayed、grilled）、多一個音節「id」（included、wanted，只有接在 t 或 d 後面才這樣唸）。",
+        "複數的 s 也要發出來：two bags、three nights。"
+      ],
+      "examples": [
+        { "en": "bag", "zh": "包包" },
+        { "en": "card", "zh": "卡片" },
+        { "en": "left", "zh": "左邊、忘在" },
+        { "en": "lost", "zh": "弄丟了" },
+        { "en": "checked", "zh": "託運了、檢查了" },
+        { "en": "delayed", "zh": "延誤了" },
+        { "en": "included", "zh": "已包含" },
+        { "en": "three nights", "zh": "三個晚上" }
+      ],
+      "pairs": [
+        { "a": "car", "b": "card" },
+        { "a": "bag", "b": "back" },
+        { "a": "bed", "b": "bet" },
+        { "a": "tie", "b": "time" },
+        { "a": "mine", "b": "mind" },
+        { "a": "for", "b": "fork" }
+      ],
+      "say": ["I lost my card.", "My flight is delayed.", "Is breakfast included?"]
+    },
+    {
+      "id": "silent-letters",
+      "title": "不發音的字母",
+      "titleEn": "Silent letters",
+      "rule": [
+        "英文有些字母只寫不唸。遇到這些字不要硬把每個字母都唸出來，直接記整個字的聲音。",
+        "旅遊最常遇到的：sign 的 g、receipt 的 p、island 的 s、hour 的 h、flight 和 night 的 gh、know 的 k、half 的 l。",
+        "另外 iron 很特別：拼字是 i-ron，唸起來卻是「愛 ern」。"
+      ],
+      "examples": [
+        { "en": "sign", "zh": "簽名" },
+        { "en": "receipt", "zh": "收據" },
+        { "en": "island", "zh": "島" },
+        { "en": "hour", "zh": "小時" },
+        { "en": "flight", "zh": "班機" },
+        { "en": "night", "zh": "晚上" },
+        { "en": "half", "zh": "一半" },
+        { "en": "iron", "zh": "熨燙" }
+      ],
+      "pairs": [
+        { "a": "sign", "b": "sing" },
+        { "a": "receipt", "b": "recipe" },
+        { "a": "hour", "b": "hair" },
+        { "a": "know", "b": "now" },
+        { "a": "half", "b": "have" },
+        { "a": "flight", "b": "fight" }
+      ],
+      "say": ["Please sign here.", "Can I have a receipt?", "The flight is one hour late."]
+    },
+    {
+      "id": "stress",
+      "title": "重音與常見字尾",
+      "titleEn": "Stress and word endings",
+      "rule": [
+        "英文每個字都有一個音節要唸得特別重、特別長，其他音節輕輕帶過。重音放錯，對方常常聽不懂。",
+        "-tion 唸「shun」，重音在它的前一個音節：reser-VA-tion、STA-tion。",
+        "-age 在字尾唸輕輕的「ij」：BAG-gage、LUG-gage。-ture 唸「chur」：de-PAR-ture。",
+        "兩個音節的名詞多半重音在前（PASS-port、BREAK-fast），動詞常常在後（de-LAY、a-RRIVE）。hotel 是例外，重音在後面：ho-TEL。"
+      ],
+      "examples": [
+        { "en": "reservation", "zh": "訂房" },
+        { "en": "station", "zh": "車站、站" },
+        { "en": "baggage", "zh": "行李" },
+        { "en": "departure", "zh": "出發" },
+        { "en": "passport", "zh": "護照" },
+        { "en": "delay", "zh": "延誤" },
+        { "en": "hotel", "zh": "飯店" },
+        { "en": "deposit", "zh": "押金" }
+      ],
+      "pairs": [
+        { "a": "desert", "b": "dessert" },
+        { "a": "thirteen", "b": "thirty" },
+        { "a": "fourteen", "b": "forty" },
+        { "a": "fifteen", "b": "fifty" },
+        { "a": "sixteen", "b": "sixty" }
+      ],
+      "say": ["I have a reservation.", "My baggage is missing.", "What is the departure time?"]
+    },
+    {
+      "id": "linking",
+      "title": "連音與弱讀",
+      "titleEn": "Linking and weak sounds",
+      "rule": [
+        "真人說話時，字跟字會黏在一起。前一個字的字尾子音，會跟下一個字開頭的母音連起來唸：check in → che-kin、hold on → hol-don、pick it up → pi-ki-tup。",
+        "a、the、to、of、can 這些小字平常唸得又輕又短。can 唸得很輕（kn），can't 才會唸得重又清楚，所以聽 can 和 can't 是聽輕重，不是聽那個 t。",
+        "聽不懂的時候，多半不是單字不會，而是連起來之後認不出來。先按慢速聽，再回到正常速度。"
+      ],
+      "examples": [
+        { "en": "check in", "zh": "報到、入住" },
+        { "en": "check out", "zh": "退房" },
+        { "en": "hold on", "zh": "抓緊、等一下" },
+        { "en": "pick it up", "zh": "把它拿起來、來收" },
+        { "en": "fill it out", "zh": "把它填好" },
+        { "en": "a lot of", "zh": "很多" },
+        { "en": "What time is it?", "zh": "現在幾點？" },
+        { "en": "Can I have it?", "zh": "可以給我嗎？" }
+      ],
+      "pairs": [
+        { "a": "I can swim.", "b": "I can't swim." },
+        { "a": "You can go.", "b": "You can't go." },
+        { "a": "check in", "b": "check out" },
+        { "a": "turn it on", "b": "turn it off" },
+        { "a": "hold on", "b": "hold it" }
+      ],
+      "say": ["Can I check in?", "Hold on, please.", "Can you pick it up?"]
+    },
+    {
+      "id": "numbers",
+      "title": "數字、價錢、時間",
+      "titleEn": "Numbers, prices and times",
+      "rule": [
+        "-teen 和 -ty 最容易聽錯。-teen 的重音在後面而且拉長：thir-TEEN。-ty 的重音在前面、尾巴很短：THIR-ty。聽不清楚就反問：One three, or three zero?",
+        "價錢：₱250 唸 two hundred fifty pesos。₱1,500 唸 one thousand five hundred，口語也常說 fifteen hundred。",
+        "時間：4:30 唸 four thirty，6:00 p.m. 唸 six p.m.。房號一個數字一個數字唸，0 唸 oh：305 唸 three oh five。",
+        "拼名字或訂位代號時，容易混的字母要放慢：B、P、V 是一組，M、N 是一組，G、J 是一組，A、E、I 是一組。"
+      ],
+      "examples": [
+        { "en": "thirteen", "zh": "13" },
+        { "en": "thirty", "zh": "30" },
+        { "en": "two hundred fifty pesos", "zh": "₱250" },
+        { "en": "one thousand five hundred", "zh": "1,500" },
+        { "en": "four thirty", "zh": "4:30" },
+        { "en": "three oh five", "zh": "房號 305" },
+        { "en": "G, J", "zh": "G 唸「居」，J 唸「接」" },
+        { "en": "A, E, I", "zh": "A 唸「ㄟ」，E 唸「ㄧ」，I 唸「愛」" }
+      ],
+      "pairs": [
+        { "a": "thirteen pesos", "b": "thirty pesos" },
+        { "a": "fifteen minutes", "b": "fifty minutes" },
+        { "a": "gate fourteen", "b": "gate forty" },
+        { "a": "eighteen dollars", "b": "eighty dollars" },
+        { "a": "four fifteen", "b": "four fifty" },
+        { "a": "two hundred", "b": "two thousand" }
+      ],
+      "say": ["Thirty pesos.", "Two hundred fifty pesos.", "It's four thirty.", "Room 305."]
+    }
+  ]
+}

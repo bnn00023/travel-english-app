@@ -21,6 +21,39 @@ export function hintLadder(sentence) {
   return h("div", { class: "hint-box" }, button, text);
 }
 
+export function answerCard(unit, index, credit) {
+  const item = unit.answers[index];
+  let graded = false;
+  const models = h(
+    "div",
+    { class: "reveal", hidden: true },
+    h("p", { class: "label" }, "短句版"),
+    h("p", { class: "en" }, item.short),
+    listenRow(item.short),
+    h("p", { class: "label" }, "完整版（下一步挑戰）"),
+    h("p", { class: "en" }, item.full),
+    listenRow(item.full),
+  );
+  return h(
+    "article",
+    { class: "card" },
+    h("p", { class: "prompt" }, "用英文說出來，短短的就好"),
+    h("p", { class: "cue" }, item.cue),
+    hintLadder(item.short),
+    sayPanel({
+      targets: [item.short, item.full],
+      onResult(outcome) {
+        models.hidden = false;
+        credit(outcome.passed);
+        if (graded) return;
+        graded = true;
+        gradeCard(`${unit.id}:answers:${index}`, outcome.passed);
+      },
+    }),
+    models,
+  );
+}
+
 export function run(container, unit, back) {
   runSequence({
     container,
@@ -29,36 +62,6 @@ export function run(container, unit, back) {
     title: "你來回答",
     back,
     items: unit.answers,
-    renderItem(item, index, credit) {
-      let graded = false;
-      const models = h(
-        "div",
-        { class: "reveal", hidden: true },
-        h("p", { class: "label" }, "短句版"),
-        h("p", { class: "en" }, item.short),
-        listenRow(item.short),
-        h("p", { class: "label" }, "完整版（下一步挑戰）"),
-        h("p", { class: "en" }, item.full),
-        listenRow(item.full),
-      );
-      return h(
-        "article",
-        { class: "card" },
-        h("p", { class: "prompt" }, "用英文說出來，短短的就好"),
-        h("p", { class: "cue" }, item.cue),
-        hintLadder(item.short),
-        sayPanel({
-          targets: [item.short, item.full],
-          onResult(outcome) {
-            models.hidden = false;
-            credit(outcome.passed);
-            if (graded) return;
-            graded = true;
-            gradeCard(`${unit.id}:answers:${index}`, outcome.passed);
-          },
-        }),
-        models,
-      );
-    },
+    renderItem: (_, index, credit) => answerCard(unit, index, credit),
   });
 }

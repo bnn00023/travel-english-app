@@ -16,6 +16,8 @@ const SPLITS = {
   seatbelt: "seat belt", minibar: "mini bar", alright: "all right", okay: "ok",
   passport: "pass port", airport: "air port", sunscreen: "sun screen", waterproof: "water proof",
   speedboat: "speed boat", sailboat: "sail boat", keycard: "key card", tonight: "to night",
+  tshirt: "t shirt", pickup: "pick up", parasailing: "para sailing", seasick: "sea sick",
+  barefoot: "bare foot", sunset: "sun set", dropoff: "drop off",
 };
 
 const HOMOPHONES = {
@@ -26,6 +28,13 @@ const HOMOPHONES = {
   wear: "where", knew: "new", pair: "pear", cent: "sent", some: "sum", tale: "tail", waste: "waist",
 };
 
+const ALIASES = {
+  kg: "kilos", kgs: "kilos", kilo: "kilos", kilogram: "kilos", kilograms: "kilos", tee: "t",
+};
+
+const ARTICLES = new Set(["a", "an", "the"]);
+const PLURAL_MIN_LENGTH = 4;
+
 const UNITS = { zero: 0, one: 1, two: 2, three: 3, four: 4, five: 5, six: 6, seven: 7, eight: 8, nine: 9 };
 const TEENS = {
   ten: 10, eleven: 11, twelve: 12, thirteen: 13, fourteen: 14, fifteen: 15,
@@ -34,8 +43,10 @@ const TEENS = {
 const TENS = { twenty: 20, thirty: 30, forty: 40, fifty: 50, sixty: 60, seventy: 70, eighty: 80, ninety: 90 };
 const NUMBER_WORDS = new Set([...Object.keys(UNITS), ...Object.keys(TEENS), ...Object.keys(TENS), "hundred", "thousand"]);
 
+const DIGITS = /^\d+$/;
+const SPOKEN_ZERO = new Set(["oh", "o"]);
 const SHORT_TARGET_TOKENS = 3;
-const PASS_RATIO = 0.8;
+const PASS_RATIO = 0.75;
 
 function mergeNumbers(tokens) {
   const merged = [];
@@ -61,11 +72,11 @@ function mergeNumbers(tokens) {
     if (token in UNITS) place(UNITS[token], "units", ["tens", "hundred"]);
     else if (token in TEENS) place(TEENS[token], "teens", ["hundred"]);
     else if (token in TENS) place(TENS[token], "tens", ["hundred"]);
-    else if (token === "hundred" && current != null) {
-      current *= 100;
+    else if (token === "hundred") {
+      current = (current ?? 1) * 100;
       last = "hundred";
-    } else if (token === "thousand" && current != null) {
-      total += current * 1000;
+    } else if (token === "thousand") {
+      total += (current ?? 1) * 1000;
       current = null;
       last = "thousand";
     } else {
@@ -77,16 +88,39 @@ function mergeNumbers(tokens) {
   return merged;
 }
 
+function joinDigits(tokens) {
+  const isDigits = token => token !== undefined && DIGITS.test(token);
+  const bridged = tokens.map((token, index) =>
+    SPOKEN_ZERO.has(token) && isDigits(tokens[index - 1]) && isDigits(tokens[index + 1]) ? "0" : token,
+  );
+  const joined = [];
+  let previousNumeric = false;
+  for (const token of bridged) {
+    const numeric = isDigits(token);
+    if (numeric && previousNumeric) joined[joined.length - 1] += token;
+    else joined.push(token);
+    previousNumeric = numeric;
+  }
+  return joined;
+}
+
+function singular(token) {
+  const plural = token.length >= PLURAL_MIN_LENGTH && token.endsWith("s") && !token.endsWith("ss");
+  return plural ? token.slice(0, -1) : token;
+}
+
 export function tokenize(text) {
   const cleaned = text
     .toLowerCase()
     .replace(/[\u2018\u2019]/g, "'")
     .replace(/\bwi-?\s?fi\b/g, "wifi")
+    .replace(/\bk\s?k\s?day\b/g, "kkday")
     .replace(/\b([ap])\.m\.?/g, "$1m")
     .replace(/\$\s?(\d[\d,]*)/g, "$1 dollars")
     .replace(/\u20b1\s?(\d[\d,]*)/g, "$1 pesos")
     .replace(/(\d)%/g, "$1 percent")
     .replace(/(\d),(?=\d{3})/g, "$1")
+    .replace(/(\d):00\b/g, "$1")
     .replace(/(\d):(\d)/g, "$1 $2")
     .replace(/[^a-z0-9'\s]/g, " ");
   const words = cleaned.split(/\s+/).filter(Boolean).flatMap(word => {
@@ -94,7 +128,8 @@ export function tokenize(text) {
     const expanded = CONTRACTIONS[bare] ?? bare.replace(/'s$/, "").replace(/'/g, "");
     return expanded.split(" ").flatMap(part => (SPLITS[part] ?? part).split(" "));
   });
-  return mergeNumbers(words.filter(Boolean)).map(token => HOMOPHONES[token] ?? token);
+  const spoken = words.filter(word => word && !ARTICLES.has(word));
+  return joinDigits(mergeNumbers(spoken)).map(token => singular(ALIASES[token] ?? HOMOPHONES[token] ?? token));
 }
 
 function isNumberWord(word) {

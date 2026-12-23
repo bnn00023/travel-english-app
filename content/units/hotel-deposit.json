@@ -1,0 +1,98 @@
+{
+  "id": "hotel-deposit",
+  "title": "押金與信用卡",
+  "titleEn": "Deposit and credit card",
+  "intro": "入住時櫃檯會收押金。刷信用卡通常只是「預授權」：先圈住一筆額度，不是真的扣款，退房後才解除。要聽懂金額、問清楚是不是真的扣款、什麼時候退回，也可以改付現金。",
+  "words": [
+    { "en": "deposit", "zh": "押金", "syl": ["de", "pos", "it"], "stress": 1, "tip": "重音在中間的 POS。o 是短音，嘴巴張大像「ㄚ」。" },
+    { "en": "credit card", "zh": "信用卡", "syl": ["cred", "it", " ", "card"], "stress": 0, "tip": "cred 的 e 是短音「ㄝ」。重音在最前面：CRED-it card。" },
+    { "en": "cash", "zh": "現金", "syl": ["cash"], "stress": 0, "tip": "a 是短音，嘴巴張大。sh 嘟嘴送氣，不要唸成 s。" },
+    { "en": "hold", "zh": "圈住額度、暫時保留", "syl": ["hold"], "stress": 0, "tip": "o 唸長音「ㄡ」。字尾 ld 兩個音都要輕輕帶到。" },
+    { "en": "refund", "zh": "退款", "syl": ["re", "fund"], "stress": 0, "tip": "當名詞時重音在前面的 RE。u 是短音，像輕輕的「ㄚ」。" },
+    { "en": "charge", "zh": "收費、扣款", "syl": ["charge"], "stress": 0, "tip": "ch 像「ㄑ」。ar 嘴巴張大再捲舌。字尾 ge 唸「ㄐ」的音。" },
+    { "en": "receipt", "zh": "收據", "syl": ["re", "ceipt"], "stress": 1, "tip": "p 不發音！唸成 re-SEET，重音在後面。" },
+    { "en": "sign", "zh": "簽名", "syl": ["sign"], "stress": 0, "tip": "g 不發音，唸起來像「賽 n」。" }
+  ],
+  "frames": [
+    { "frame": "How much is ___?", "frameZh": "＿＿是多少錢？", "en": "How much is the deposit?", "zh": "押金是多少？" },
+    { "frame": "Can I pay ___?", "frameZh": "我可以用＿＿付嗎？", "en": "Can I pay in cash?", "zh": "我可以付現金嗎？" },
+    { "frame": "When will ___?", "frameZh": "＿＿什麼時候會？", "en": "When will I get it back?", "zh": "我什麼時候可以拿回來？" },
+    { "frame": "Is it ___?", "frameZh": "這是＿＿嗎？", "en": "Is it a charge?", "zh": "這是真的扣款嗎？" },
+    { "frame": "Can I have ___?", "frameZh": "可以給我＿＿嗎？", "en": "Can I have a receipt?", "zh": "可以給我收據嗎？" },
+    { "frame": "Where do I ___?", "frameZh": "我要在哪裡＿＿？", "en": "Where do I sign?", "zh": "我要簽在哪裡？" }
+  ],
+  "listen": [
+    { "en": "We need a deposit of three thousand pesos.", "zh": "我們要收三千披索的押金。", "wrong": ["房價是三千披索。", "押金是三百披索。"], "gap": "deposit", "gapOptions": ["deposit", "discount", "dessert"] },
+    { "en": "Cash or credit card?", "zh": "現金還是信用卡？", "wrong": ["要收據還是不用？", "一張卡還是兩張卡？"], "gap": "credit", "gapOptions": ["credit", "debit", "gift"] },
+    { "en": "It is only a hold on your card.", "zh": "這只是在你的卡上圈住額度。", "wrong": ["這筆錢會直接扣款。", "你的卡不能用。"], "gap": "hold", "gapOptions": ["hold", "hole", "hot"] },
+    { "en": "We will not charge your card.", "zh": "我們不會真的扣你的卡。", "wrong": ["我們會馬上扣款。", "我們不收信用卡。"], "gap": "charge", "gapOptions": ["charge", "change", "check"] },
+    { "en": "We will release it when you check out.", "zh": "退房的時候我們會解除。", "wrong": ["入住的時候就會退。", "退房的時候要再付一次。"], "gap": "release", "gapOptions": ["release", "receive", "reduce"] },
+    { "en": "Your bank takes seven to fourteen days.", "zh": "你的銀行需要七到十四天。", "wrong": ["你的銀行需要四十天。", "七天內要到銀行付款。"], "gap": "fourteen", "gapOptions": ["fourteen", "forty", "four"] },
+    { "en": "Please sign here.", "zh": "請在這裡簽名。", "wrong": ["請在這裡等。", "請看這裡。"], "gap": "sign", "gapOptions": ["sign", "sit", "sing"] }
+  ],
+  "answers": [
+    { "cue": "問押金是多少。", "short": "How much?", "full": "How much is the deposit?" },
+    { "cue": "說你要刷卡。", "short": "Card, please.", "full": "I'll pay by credit card." },
+    { "cue": "問這筆是不是真的扣款。", "short": "Is it a charge?", "full": "Will you charge my card?" },
+    { "cue": "問什麼時候會退回來。", "short": "When is the refund?", "full": "When will I get it back?" },
+    { "cue": "問可不可以改付現金。", "short": "Can I pay cash?", "full": "Can I pay in cash?" },
+    { "cue": "跟對方要收據。", "short": "Receipt, please.", "full": "Can I have a receipt?" }
+  ],
+  "dialogue": [
+    { "who": "staff", "en": "We need a deposit of three thousand pesos. Cash or credit card?", "zh": "我們要收三千披索的押金。現金還是信用卡？" },
+    { "who": "you", "en": "Is it a charge on my card?", "short": "Is it a charge?", "zh": "這是從我的卡真的扣款嗎？" },
+    { "who": "staff", "en": "No. It is only a hold on your card. We will not charge it.", "zh": "不是，只是在你的卡上圈住額度，不會扣款。" },
+    { "who": "you", "en": "When will I get it back?", "short": "When is the refund?", "zh": "什麼時候會退回來？" },
+    { "who": "staff", "en": "We release it when you check out. Your bank takes seven to fourteen days.", "zh": "退房時我們就會解除。你的銀行需要七到十四天。" },
+    { "who": "you", "en": "That's a long time. Can I pay in cash?", "short": "Can I pay cash?", "zh": "那很久耶。我可以付現金嗎？" },
+    { "who": "staff", "en": "Sure. With cash, we return it when you check out.", "zh": "可以。付現金的話，退房時當場退給你。" },
+    { "who": "you", "en": "Okay. I'll pay in cash.", "short": "Cash, please.", "zh": "好，那我付現金。" },
+    { "who": "staff", "en": "Thank you. Please sign here.", "zh": "謝謝。請在這裡簽名。" },
+    { "who": "you", "en": "Can I have a receipt?", "short": "Receipt, please.", "zh": "可以給我收據嗎？" },
+    { "who": "staff", "en": "Of course. Here is your receipt. Please keep it.", "zh": "當然。這是你的收據，請收好。" },
+    { "who": "you", "en": "Thank you.", "short": "Thanks.", "zh": "謝謝。" }
+  ],
+  "reading": {
+    "style": "receipt",
+    "intro": "刷卡付押金後拿到的單子。重點是下面那段小字：這筆錢到底有沒有被扣走。",
+    "title": "Deposit Receipt",
+    "blocks": [
+      {
+        "t": "rows",
+        "rows": [
+          ["Guest", "WANG / ALEX"],
+          ["Room", "305"],
+          ["Date", "14 DEC"],
+          ["Type", "Security deposit"],
+          ["Payment", "Credit card •••• 1234 (pre-authorization)"],
+          ["Amount", "PHP 3,000.00"]
+        ]
+      },
+      { "t": "note", "text": "This is not a charge. The amount is held on your card and released at check-out if there is no damage or unpaid bill. Your bank may take 7–14 business days to show the release." }
+    ],
+    "glossary": [
+      { "en": "security deposit", "zh": "保證金（押金）" },
+      { "en": "pre-authorization", "zh": "預授權（先圈住額度）" },
+      { "en": "held", "zh": "被圈住" },
+      { "en": "released", "zh": "解除" },
+      { "en": "damage", "zh": "損壞" },
+      { "en": "unpaid bill", "zh": "還沒付的帳單" },
+      { "en": "business days", "zh": "工作天（不含假日）" }
+    ],
+    "questions": [
+      { "q": "這 3,000 披索是真的被扣走了嗎？", "options": ["是，已經扣了", "不是，只是圈住額度", "是，退房還會再扣一次"], "answer": 1 },
+      { "q": "什麼情況下飯店可以不解除押金？", "options": ["房間有損壞或帳單沒付", "住超過三個晚上", "用信用卡付款"], "answer": 0 },
+      { "q": "銀行最慢大概多久才會顯示解除？", "options": ["7 天", "14 個工作天", "30 天"], "answer": 1 }
+    ]
+  },
+  "ai": {
+    "role": "a hotel front desk receptionist in Boracay",
+    "setting": "During check-in the receptionist asks the traveler for a 3,000 peso security deposit, either as a credit card pre-authorization hold or in cash.",
+    "goals": [
+      { "id": "amount", "zh": "問押金是多少" },
+      { "id": "method", "zh": "說出要刷卡還是付現金" },
+      { "id": "refund", "zh": "問什麼時候會退" },
+      { "id": "receipt", "zh": "跟對方要收據" }
+    ]
+  }
+}

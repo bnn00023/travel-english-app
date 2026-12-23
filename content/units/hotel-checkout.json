@@ -1,0 +1,105 @@
+{
+  "id": "hotel-checkout",
+  "title": "退房",
+  "titleEn": "Check-out",
+  "intro": "退房時要結清房帳（餐廳、洗衣）。帳單上如果有你沒消費的項目，要當場問清楚、請對方拿掉。接送的車還沒到，可以把行李寄放在櫃檯。",
+  "words": [
+    { "en": "check out", "zh": "退房", "syl": ["check", " ", "out"], "stress": 0, "tip": "ou 唸「ㄠ」。兩個字連起來唸像 che-kout。" },
+    { "en": "total", "zh": "總金額", "syl": ["to", "tal"], "stress": 0, "tip": "o 是長音「ㄡ」。重音在前面，tal 輕輕唸。" },
+    { "en": "minibar", "zh": "房間裡的迷你吧（小冰箱）", "syl": ["min", "i", "bar"], "stress": 0, "tip": "重音在最前面的 MIN。bar 嘴巴張大再捲舌。" },
+    { "en": "mistake", "zh": "錯誤", "syl": ["mis", "take"], "stress": 1, "tip": "重音在後面的 TAKE。字尾的 e 不發音，它讓 a 唸成「ㄟ」。" },
+    { "en": "luggage", "zh": "行李", "syl": ["lug", "gage"], "stress": 0, "tip": "u 是短音，像輕輕的「ㄚ」。字尾 -age 唸輕輕的「ij」，跟 baggage 一樣。" },
+    { "en": "pickup", "zh": "接送（來接你的車）", "syl": ["pick", "up"], "stress": 0, "tip": "兩個短音連起來：PI-kup。重音在前面。" },
+    { "en": "airport", "zh": "機場", "syl": ["air", "port"], "stress": 0, "tip": "air 唸「ㄝ」再捲舌。重音在前面。" },
+    { "en": "stay", "zh": "住宿、停留", "syl": ["stay"], "stress": 0, "tip": "ay 唸「ㄟ」。st 連著唸，中間不要加母音。" }
+  ],
+  "frames": [
+    { "frame": "I'd like to ___.", "frameZh": "我想要＿＿。", "en": "I'd like to check out.", "zh": "我想要退房。" },
+    { "frame": "What is ___?", "frameZh": "＿＿是什麼？", "en": "What is this charge?", "zh": "這筆費用是什麼？" },
+    { "frame": "I didn't ___.", "frameZh": "我沒有＿＿。", "en": "I didn't use the minibar.", "zh": "我沒有用迷你吧。" },
+    { "frame": "When will ___?", "frameZh": "＿＿什麼時候會？", "en": "When will I get my deposit back?", "zh": "我的押金什麼時候會退？" },
+    { "frame": "Can I leave ___ here?", "frameZh": "我可以把＿＿放在這裡嗎？", "en": "Can I leave my luggage here?", "zh": "我可以把行李放在這裡嗎？" },
+    { "frame": "My pickup is at ___.", "frameZh": "我的接送是＿＿。", "en": "My pickup is at two p.m.", "zh": "我的接送是下午兩點。" }
+  ],
+  "listen": [
+    { "en": "How was your stay?", "zh": "這幾天住得還好嗎？", "wrong": ["你要住到哪一天？", "你住在哪一間？"], "gap": "stay", "gapOptions": ["stay", "day", "steak"] },
+    { "en": "Did you use the minibar?", "zh": "你有用迷你吧嗎？", "wrong": ["你有吃早餐嗎？", "你有用保險箱嗎？"], "gap": "use", "gapOptions": ["use", "lose", "choose"] },
+    { "en": "Your total is two thousand five hundred pesos.", "zh": "你的總金額是兩千五百披索。", "wrong": ["你的押金是兩千五百披索。", "總金額是兩百五十披索。"], "gap": "total", "gapOptions": ["total", "hotel", "towel"] },
+    { "en": "How would you like to pay?", "zh": "你想要怎麼付款？", "wrong": ["你想要住幾天？", "你想要幾點離開？"], "gap": "pay", "gapOptions": ["pay", "play", "stay"] },
+    { "en": "I'm sorry about that. I will remove it.", "zh": "很抱歉，我會把它拿掉。", "wrong": ["很抱歉，這筆不能取消。", "很抱歉，我再加上去。"], "gap": "remove", "gapOptions": ["remove", "review", "return"] },
+    { "en": "We will release your deposit today.", "zh": "我們今天會解除你的押金。", "wrong": ["押金還要再等一個月。", "押金今天要再付一次。"], "gap": "today", "gapOptions": ["today", "Tuesday", "tomorrow"] },
+    { "en": "You can leave your luggage with us.", "zh": "你可以把行李寄放在我們這裡。", "wrong": ["你的行李要自己帶走。", "你的行李還在房間裡。"], "gap": "leave", "gapOptions": ["leave", "live", "love"] }
+  ],
+  "answers": [
+    { "cue": "到櫃檯說你要退房，房號 305。", "short": "Check out, please.", "full": "I'd like to check out. Room 305." },
+    { "cue": "帳單上有一筆看不懂的費用：問那是什麼。", "short": "What is this?", "full": "What is this charge?" },
+    { "cue": "那是迷你吧的錢，但你沒有用。", "short": "I didn't use it.", "full": "I didn't use the minibar." },
+    { "cue": "問押金什麼時候退。", "short": "And my deposit?", "full": "When will I get my deposit back?" },
+    { "cue": "告訴櫃檯：接送的車下午兩點來。", "short": "Pickup at two.", "full": "My pickup is at two p.m." },
+    { "cue": "還有時間：問可不可以寄放行李。", "short": "Can I leave my bags?", "full": "Can I leave my luggage here?" }
+  ],
+  "dialogue": [
+    { "who": "you", "en": "Good morning. I'd like to check out. Room 305.", "short": "Check out, please. Room 305.", "zh": "早安。我要退房，305 號房。" },
+    { "who": "staff", "en": "Good morning. Here is your bill. Your total is two thousand eight hundred sixty pesos.", "zh": "早安。這是你的帳單，總金額是兩千八百六十披索。" },
+    { "who": "you", "en": "Excuse me. What is this charge?", "short": "What is this?", "zh": "不好意思，這筆費用是什麼？" },
+    { "who": "staff", "en": "That is the minibar. Two beers.", "zh": "那是迷你吧，兩瓶啤酒。" },
+    { "who": "you", "en": "I didn't use the minibar.", "short": "I didn't use it.", "zh": "我沒有用迷你吧。" },
+    { "who": "staff", "en": "I'm sorry about that. I will remove it. Your new total is two thousand five hundred pesos.", "zh": "很抱歉，我把它拿掉。新的總金額是兩千五百披索。" },
+    { "who": "you", "en": "Thank you. I'll pay by credit card.", "short": "Card, please.", "zh": "謝謝。我要刷卡。" },
+    { "who": "staff", "en": "Thank you. We will release your deposit today.", "zh": "謝謝。我們今天會解除你的押金。" },
+    { "who": "you", "en": "My pickup is at two p.m. Can I leave my luggage here?", "short": "Can I leave my bags?", "zh": "我的接送是下午兩點。可以把行李放在這裡嗎？" },
+    { "who": "staff", "en": "Of course. You can leave your luggage with us.", "zh": "當然。你可以把行李寄放在我們這裡。" },
+    { "who": "you", "en": "Thank you very much.", "short": "Thank you.", "zh": "非常謝謝你。" }
+  ],
+  "reading": {
+    "style": "receipt",
+    "intro": "退房時櫃檯印給你的房帳明細。付錢之前一行一行看過，有沒有你沒消費的項目。",
+    "title": "Guest Folio",
+    "blocks": [
+      {
+        "t": "table",
+        "head": ["Date", "Description", "Amount (PHP)"],
+        "rows": [
+          ["14 DEC", "Room charge (prepaid)", "0.00"],
+          ["14 DEC", "Restaurant – dinner", "1,430.00"],
+          ["15 DEC", "Laundry – express", "405.00"],
+          ["16 DEC", "Minibar – 2 beers", "360.00"],
+          ["16 DEC", "Restaurant – lunch", "665.00"]
+        ]
+      },
+      {
+        "t": "rows",
+        "rows": [
+          ["Total", "2,860.00"],
+          ["Deposit (card hold)", "3,000.00 – to be released"],
+          ["Balance due", "2,860.00"]
+        ]
+      },
+      { "t": "note", "text": "Please check your bill before paying. If you see a mistake, tell the front desk." }
+    ],
+    "glossary": [
+      { "en": "folio", "zh": "住客的房帳明細" },
+      { "en": "description", "zh": "項目說明" },
+      { "en": "prepaid", "zh": "已經預付" },
+      { "en": "to be released", "zh": "將會解除" },
+      { "en": "balance due", "zh": "還要付的金額" },
+      { "en": "mistake", "zh": "錯誤" }
+    ],
+    "questions": [
+      { "q": "房間費用為什麼是 0？", "options": ["因為已經預付了", "因為飯店免費招待", "因為還沒算進去"], "answer": 0 },
+      { "q": "迷你吧那一筆是多少錢？", "options": ["360", "405", "665"], "answer": 0 },
+      { "q": "如果把迷你吧那一筆拿掉，總共要付多少？", "options": ["2,860", "2,500", "3,000"], "answer": 1 },
+      { "q": "Balance due 是什麼意思？", "options": ["已經付的錢", "還要付的錢", "會退給你的押金"], "answer": 1 }
+    ]
+  },
+  "ai": {
+    "role": "a hotel front desk receptionist in Boracay",
+    "setting": "The traveler is checking out of room 305. The bill wrongly includes a minibar charge for two beers that the traveler did not have. The traveler's transfer pickup is at 2 p.m., so they may want to leave luggage at the desk.",
+    "goals": [
+      { "id": "checkout", "zh": "說你要退房" },
+      { "id": "question", "zh": "問帳單上看不懂的費用" },
+      { "id": "deny", "zh": "說你沒有用迷你吧" },
+      { "id": "luggage", "zh": "問可不可以寄放行李" }
+    ]
+  }
+}

@@ -39,6 +39,10 @@
   box-sizing: border-box;
 }
 
+[hidden] {
+  display: none !important;
+}
+
 html {
   -webkit-text-size-adjust: 100%;
 }
@@ -109,6 +113,60 @@ a {
   color: var(--brand);
   font-weight: 600;
   font-size: 0.9rem;
+}
+
+.quick {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  margin-top: 14px;
+}
+
+.quick-card {
+  display: grid;
+  gap: 2px;
+  align-content: start;
+  padding: 12px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.quick-card.due {
+  border-color: var(--accent);
+}
+
+.quick-card.due .quick-detail {
+  color: var(--accent);
+  font-weight: 650;
+}
+
+.quick-title {
+  font-weight: 650;
+}
+
+.quick-detail {
+  color: var(--muted);
+  font-size: 0.82rem;
+}
+
+.rule {
+  margin-bottom: 8px;
+}
+
+.review-item {
+  display: grid;
+  gap: 6px;
+}
+
+.frame-card {
+  margin-bottom: 12px;
+}
+
+.frame-card .chips {
+  margin-bottom: 0;
 }
 
 .scene {
@@ -456,11 +514,6 @@ audio {
   background: var(--bg);
 }
 
-.reveal[hidden],
-.bubble-text[hidden] {
-  display: none;
-}
-
 .gap-area {
   display: grid;
   gap: 8px;
@@ -527,6 +580,10 @@ audio {
   overflow-x: auto;
 }
 
+.material > * {
+  min-width: 0;
+}
+
 .material-title {
   font-weight: 800;
   letter-spacing: 0.04em;
@@ -579,12 +636,14 @@ audio {
   color: #ffd95e;
   border-color: #10181c;
   font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
-  font-size: 0.9rem;
+  font-size: 0.78rem;
+  padding: 14px 12px;
 }
 
 .material.board th,
 .material.board td {
   border-bottom-color: #2a3a40;
+  padding: 6px 4px;
 }
 
 .material.board th {

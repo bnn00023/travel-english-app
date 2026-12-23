@@ -1,0 +1,106 @@
+{
+  "id": "shop-price",
+  "title": "問價格與殺價",
+  "titleEn": "Prices and bargaining",
+  "intro": "在沙灘邊的紀念品攤買東西。要問多少錢、聽懂對方報的數字、問有沒有別的尺寸，再試著殺價。",
+  "words": [
+    { "en": "souvenir", "zh": "紀念品", "syl": ["sou", "ve", "nir"], "stress": 2, "tip": "重音在最後的 NIR。ou 唸「ㄨ」：soo-vuh-NEER。" },
+    { "en": "price", "zh": "價格", "syl": ["price"], "stress": 0, "tip": "i 唸「愛」。字尾 ce 唸 s 的音。" },
+    { "en": "discount", "zh": "折扣", "syl": ["dis", "count"], "stress": 0, "tip": "重音在前面的 DIS。ou 唸「ㄠ」。" },
+    { "en": "expensive", "zh": "貴的", "syl": ["ex", "pen", "sive"], "stress": 1, "tip": "重音在中間的 PEN。字尾 -sive 唸輕輕的「siv」。" },
+    { "en": "cheaper", "zh": "比較便宜", "syl": ["cheap", "er"], "stress": 0, "tip": "ea 唸長長的「ㄧ」。ch 像「ㄑ」。" },
+    { "en": "size", "zh": "尺寸", "syl": ["size"], "stress": 0, "tip": "i 唸「愛」。字尾的 z 要有聲音，像蜜蜂的「zzz」。" },
+    { "en": "magnet", "zh": "磁鐵（冰箱貼）", "syl": ["mag", "net"], "stress": 0, "tip": "a 是短音，嘴巴張大。重音在前面的 MAG。" },
+    { "en": "peso", "zh": "披索（菲律賓的錢）", "syl": ["pe", "so"], "stress": 0, "tip": "e 唸「ㄟ」，唸成 PAY-so。" }
+  ],
+  "frames": [
+    { "frame": "How much is ___?", "frameZh": "＿＿是多少錢？", "en": "How much is this T-shirt?", "zh": "這件 T 恤多少錢？" },
+    { "frame": "Do you have ___?", "frameZh": "你們有＿＿嗎？", "en": "Do you have a bigger size?", "zh": "你們有大一點的尺寸嗎？" },
+    { "frame": "Can I ___?", "frameZh": "我可以＿＿嗎？", "en": "Can I try it on?", "zh": "我可以試穿嗎？" },
+    { "frame": "It's too ___.", "frameZh": "太＿＿了。", "en": "It's too expensive.", "zh": "太貴了。" },
+    { "frame": "Can you give me ___?", "frameZh": "你可以給我＿＿嗎？", "en": "Can you give me a discount?", "zh": "可以算我便宜一點嗎？" },
+    { "frame": "I'll take ___.", "frameZh": "我要買＿＿。", "en": "I'll take two.", "zh": "我要買兩個。" }
+  ],
+  "listen": [
+    { "en": "It's two hundred fifty pesos.", "zh": "兩百五十披索。", "wrong": ["兩百一十五披索。", "兩千五百披索。"], "gap": "fifty", "gapOptions": ["fifty", "fifteen", "five"] },
+    { "en": "You can get three for five hundred.", "zh": "三個算你五百。", "wrong": ["五個算你三百。", "一個三百五。"], "gap": "three", "gapOptions": ["three", "free", "tree"] },
+    { "en": "What size do you need?", "zh": "你需要什麼尺寸？", "wrong": ["你需要幾件？", "你喜歡什麼顏色？"], "gap": "size", "gapOptions": ["size", "side", "sign"] },
+    { "en": "We have it in blue and white.", "zh": "我們有藍色和白色的。", "wrong": ["我們只剩白色的。", "藍色的賣完了。"], "gap": "blue", "gapOptions": ["blue", "glue", "black"] },
+    { "en": "This is the last price.", "zh": "這是最低價了。", "wrong": ["這是最後一件了。", "這個不能試穿。"], "gap": "last", "gapOptions": ["last", "lost", "list"] },
+    { "en": "Okay, four hundred for two.", "zh": "好吧，兩個四百。", "wrong": ["好吧，四個兩百。", "不行，一個四百。"], "gap": "hundred", "gapOptions": ["hundred", "thousand", "hungry"] },
+    { "en": "Do you need a bag?", "zh": "你需要袋子嗎？", "wrong": ["你要找零錢嗎？", "這是你的包包嗎？"], "gap": "need", "gapOptions": ["need", "knee", "neat"] }
+  ],
+  "answers": [
+    { "cue": "拿起一件 T 恤：問多少錢。", "short": "How much?", "full": "How much is this T-shirt?" },
+    { "cue": "問有沒有大一點的尺寸。", "short": "A bigger size, please.", "full": "Do you have a bigger size?" },
+    { "cue": "你覺得太貴了。", "short": "Too expensive.", "full": "It's too expensive." },
+    { "cue": "殺價：問可不可以便宜一點。", "short": "Discount, please.", "full": "Can you give me a discount?" },
+    { "cue": "開價：兩件四百可以嗎？", "short": "Two for four hundred?", "full": "How about two for four hundred?" },
+    { "cue": "成交：說你要買兩件。", "short": "Two, please.", "full": "Okay, I'll take two." }
+  ],
+  "dialogue": [
+    { "who": "you", "en": "Excuse me. How much is this T-shirt?", "short": "How much is this?", "zh": "不好意思，這件 T 恤多少錢？" },
+    { "who": "staff", "en": "It's two hundred fifty pesos.", "zh": "兩百五十披索。" },
+    { "who": "you", "en": "Do you have a bigger size?", "short": "A bigger size, please.", "zh": "有大一點的尺寸嗎？" },
+    { "who": "staff", "en": "Yes. We have large and extra large. We have it in blue and white.", "zh": "有，有 L 和 XL，顏色有藍色和白色。" },
+    { "who": "you", "en": "Large, please. Can you give me a discount?", "short": "Large. Discount, please.", "zh": "我要 L。可以算便宜一點嗎？" },
+    { "who": "staff", "en": "If you buy two, four hundred fifty.", "zh": "買兩件的話，四百五。" },
+    { "who": "you", "en": "It's too expensive. How about two for four hundred?", "short": "Two for four hundred?", "zh": "太貴了。兩件四百好不好？" },
+    { "who": "staff", "en": "Okay, okay. Four hundred for two. This is the last price.", "zh": "好啦好啦，兩件四百。這是最低價了。" },
+    { "who": "you", "en": "Okay, I'll take two.", "short": "Two, please.", "zh": "好，我買兩件。" },
+    { "who": "staff", "en": "Thank you. Do you need a bag?", "zh": "謝謝。需要袋子嗎？" },
+    { "who": "you", "en": "Yes, please. Thank you.", "short": "Yes, please.", "zh": "要，麻煩你。謝謝。" }
+  ],
+  "reading": {
+    "style": "sign",
+    "intro": "有些店是不二價，會直接把規定貼在牆上。先看懂再決定要不要開口殺價。",
+    "title": "Price List",
+    "blocks": [
+      {
+        "t": "table",
+        "head": ["Item", "Price"],
+        "rows": [
+          ["T-shirt", "₱250 · 3 for ₱650"],
+          ["Fridge magnet", "₱50 · 5 for ₱200"],
+          ["Keychain", "₱40 · 3 for ₱100"],
+          ["Dried mango (100 g)", "₱120"],
+          ["Beach bag", "₱350"]
+        ]
+      },
+      {
+        "t": "list",
+        "items": [
+          "Fixed price. No bargaining, please.",
+          "No return, no exchange.",
+          "Cash only for purchases under ₱500."
+        ]
+      }
+    ],
+    "glossary": [
+      { "en": "fixed price", "zh": "不二價" },
+      { "en": "bargaining", "zh": "殺價" },
+      { "en": "return", "zh": "退貨" },
+      { "en": "exchange", "zh": "換貨" },
+      { "en": "cash only", "zh": "只收現金" },
+      { "en": "purchase", "zh": "購買的東西" },
+      { "en": "keychain", "zh": "鑰匙圈" },
+      { "en": "dried mango", "zh": "芒果乾" }
+    ],
+    "questions": [
+      { "q": "買 5 個冰箱貼要多少錢？", "options": ["₱250", "₱200", "₱50"], "answer": 1 },
+      { "q": "這家店可以殺價嗎？", "options": ["可以", "不可以", "買三件才可以"], "answer": 1 },
+      { "q": "買 ₱300 的東西可以刷卡嗎？", "options": ["可以", "不可以，只收現金", "要加手續費"], "answer": 1 },
+      { "q": "No return, no exchange 是什麼意思？", "options": ["不能退也不能換", "可以換但不能退", "七天內可以退"], "answer": 0 }
+    ]
+  },
+  "ai": {
+    "role": "a friendly souvenir stall seller on the beach in Boracay",
+    "setting": "The traveler is looking at T-shirts and fridge magnets at a souvenir stall where bargaining is normal. A T-shirt starts at 250 pesos and the seller can go down to 200 each if the traveler buys two.",
+    "goals": [
+      { "id": "price", "zh": "問價格" },
+      { "id": "size", "zh": "問尺寸或顏色" },
+      { "id": "bargain", "zh": "試著殺價" },
+      { "id": "buy", "zh": "說出你要買幾個" }
+    ]
+  }
+}

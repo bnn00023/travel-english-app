@@ -1,10 +1,13 @@
 import { readFileSync, readdirSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
+import { compare, tokenize } from "../js/match.js";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const unitsDir = join(root, "content", "units");
 const BLOCK_TYPES = new Set(["heading", "text", "note", "rows", "list", "table"]);
+const READING_STYLES = new Set(["form", "board", "receipt", "sign"]);
+const MIN_LESSONS = 10;
 const MIN_WORDS = 6;
 const MIN_ITEMS = 4;
 const MIN_OPTIONS = 3;
@@ -21,6 +24,15 @@ function checkTexts(entry, fields, where) {
   for (const field of fields) check(isText(entry[field]), where, `缺少 ${field}`);
 }
 
+function checkSpeakable(text, where) {
+  if (!isText(text)) return;
+  check(tokenize(text).length > 0 && compare(text, text).passed, where, `「${text}」照著唸也不會通過比對`);
+}
+
+function sameSound(first, second) {
+  return tokenize(first).join(" ") === tokenize(second).join(" ");
+}
+
 function checkWords(unit) {
   check(unit.words?.length >= MIN_WORDS, unit.id, `words 至少 ${MIN_WORDS} 個`);
   (unit.words ?? []).forEach((word, index) => {
@@ -28,6 +40,7 @@ function checkWords(unit) {
     checkTexts(word, ["en", "zh", "tip"], where);
     check(Array.isArray(word.syl) && word.syl.join("") === word.en, where, "syl 拼起來要等於 en");
     check(Number.isInteger(word.stress) && word.syl?.[word.stress]?.trim(), where, "stress 要指到一個音節");
+    checkSpeakable(word.en, where);
   });
 }
 
@@ -37,6 +50,7 @@ function checkFrames(unit) {
     const where = `${unit.id} frames[${index}]`;
     checkTexts(item, ["frame", "frameZh", "en", "zh"], where);
     check(item.frame?.includes("___"), where, "frame 要有 ___ 空格");
+    checkSpeakable(item.en, where);
   });
 }
 
@@ -52,12 +66,20 @@ function checkListen(unit) {
     check(occurrences === 1, where, `gap「${item.gap}」要在句子裡剛好出現一次`);
     check(item.gapOptions?.length === MIN_OPTIONS, where, `gapOptions 要有 ${MIN_OPTIONS} 個`);
     check(item.gapOptions?.filter(option => option === item.gap).length === 1, where, "gapOptions 要剛好包含一次 gap");
+    const soundAlikes = (item.gapOptions ?? []).filter(option => option !== item.gap && sameSound(option, item.gap));
+    check(soundAlikes.length === 0, where, `gapOptions 裡的「${soundAlikes.join("、")}」跟答案同音，用聽的分不出來`);
   });
 }
 
 function checkAnswers(unit) {
   check(unit.answers?.length >= MIN_ITEMS, unit.id, `answers 至少 ${MIN_ITEMS} 題`);
-  (unit.answers ?? []).forEach((item, index) => checkTexts(item, ["cue", "short", "full"], `${unit.id} answers[${index}]`));
+  (unit.answers ?? []).forEach((item, index) => {
+    const where = `${unit.id} answers[${index}]`;
+    checkTexts(item, ["cue", "short", "full"], where);
+    check(item.short !== item.full, where, "short 和 full 不可以一樣");
+    checkSpeakable(item.short, where);
+    checkSpeakable(item.full, where);
+  });
 }
 
 function checkDialogue(unit) {
@@ -67,13 +89,19 @@ function checkDialogue(unit) {
     const where = `${unit.id} dialogue[${index}]`;
     check(line.who === "staff" || line.who === "you", where, "who 只能是 staff 或 you");
     checkTexts(line, line.who === "you" ? ["en", "zh", "short"] : ["en", "zh"], where);
+    if (line.who !== "you") return;
+    checkSpeakable(line.en, where);
+    checkSpeakable(line.short, where);
   });
 }
 
 function checkBlock(block, where) {
   check(BLOCK_TYPES.has(block.t), where, `不認得的 block 類型 ${block.t}`);
   if (block.t === "rows") check(block.rows?.every(row => row.length === 2 && row.every(isText)), where, "rows 每列要兩欄");
-  if (block.t === "table") check(block.rows?.every(row => row.every(isText)), where, "table 每格要有字");
+  if (block.t === "table") {
+    check(block.head?.length > 0 && block.head.every(isText), where, "table 要有 head");
+    check(block.rows?.every(row => row.length === block.head?.length && row.every(isText)), where, "table 每列的欄數要跟 head 一樣，而且每格要有字");
+  }
   if (block.t === "list") check(block.items?.every(isText), where, "list 每項要有字");
   if (["heading", "text", "note"].includes(block.t)) check(isText(block.text), where, "缺少 text");
 }
@@ -82,6 +110,7 @@ function checkReading(unit) {
   const reading = unit.reading ?? {};
   const where = `${unit.id} reading`;
   checkTexts(reading, ["style", "intro", "title"], where);
+  check(READING_STYLES.has(reading.style), where, `不認得的 style ${reading.style}`);
   check(reading.blocks?.length > 0, where, "至少一個 block");
   (reading.blocks ?? []).forEach((block, index) => checkBlock(block, `${where} blocks[${index}]`));
   check(reading.glossary?.length >= MIN_ITEMS, where, `glossary 至少 ${MIN_ITEMS} 個`);
@@ -128,9 +157,34 @@ for (const entry of listed.filter(unit => fileIds.includes(unit.id))) {
   checkAi(unit);
 }
 
+function checkPhonics() {
+  const { lessons } = readJson(join(root, "content", "phonics.json"));
+  const lessonIds = lessons.map(lesson => lesson.id);
+  check(lessons.length >= MIN_LESSONS, "phonics", `至少 ${MIN_LESSONS} 課`);
+  check(new Set(lessonIds).size === lessonIds.length, "phonics", "lesson id 重複");
+  for (const lesson of lessons) {
+    const where = `phonics ${lesson.id}`;
+    checkTexts(lesson, ["id", "title", "titleEn"], where);
+    check(lesson.rule?.length > 0 && lesson.rule.every(isText), where, "rule 至少一段");
+    check(lesson.examples?.length >= MIN_ITEMS, where, `examples 至少 ${MIN_ITEMS} 個`);
+    (lesson.examples ?? []).forEach((example, index) => checkTexts(example, ["en", "zh"], `${where} examples[${index}]`));
+    check(lesson.pairs?.length >= MIN_OPTIONS, where, `pairs 至少 ${MIN_OPTIONS} 組`);
+    (lesson.pairs ?? []).forEach((pair, index) => {
+      const at = `${where} pairs[${index}]`;
+      checkTexts(pair, ["a", "b"], at);
+      check(!sameSound(pair.a ?? "", pair.b ?? ""), at, `「${pair.a}」和「${pair.b}」同音，用聽的分不出來`);
+    });
+    check(lesson.say?.length >= 2, where, "say 至少 2 句");
+    (lesson.say ?? []).forEach((sentence, index) => checkSpeakable(sentence, `${where} say[${index}]`));
+  }
+  return lessons.length;
+}
+
+const lessonCount = checkPhonics();
+
 if (problems.length) {
   console.error(problems.join("\n"));
   console.error(`content: ${problems.length} 個問題`);
   process.exit(1);
 }
-console.log(`content: ${listed.length} 個單元通過檢查`);
+console.log(`content: ${listed.length} 個單元、${lessonCount} 課發音通過檢查`);

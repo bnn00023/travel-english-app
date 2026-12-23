@@ -170,7 +170,7 @@ export function session({ title, back, total }) {
   };
 }
 
-export function finishCard({ score, total, back, onRetry, extra }) {
+export function finishCard({ score, total, back, onRetry, extra, backLabel = "回到單元" }) {
   return h(
     "article",
     { class: "card finish", dataset: { finish: "1" } },
@@ -181,7 +181,7 @@ export function finishCard({ score, total, back, onRetry, extra }) {
       "div",
       { class: "row" },
       h("button", { class: "btn ghost", type: "button", onclick: onRetry }, "再練一次"),
-      h("a", { class: "btn primary", href: back }, "回到單元"),
+      h("a", { class: "btn primary", href: back }, backLabel),
     ),
   );
 }
@@ -191,19 +191,21 @@ export function recordStage(unitId, stageId, score, total) {
   touchStreak();
 }
 
-export function runSequence({ container, unitId, stageId, title, back, items, renderItem }) {
+export function runSequence({ container, unitId, stageId, title, back, backLabel, items, renderItem, countsFor = () => true }) {
   const shell = session({ title, back, total: items.length });
+  const scoredTotal = items.filter(countsFor).length;
   container.replaceChildren(shell.root);
   let index = 0;
   let score = 0;
 
-  const restart = () => runSequence({ container, unitId, stageId, title, back, items, renderItem });
+  const restart = () => runSequence({ container, unitId, stageId, title, back, backLabel, items, renderItem, countsFor });
 
   const step = () => {
     shell.progress(index);
     if (index >= items.length) {
-      recordStage(unitId, stageId, score, items.length);
-      shell.body.replaceChildren(finishCard({ score, total: items.length, back, onRetry: restart }));
+      if (unitId) recordStage(unitId, stageId, score, scoredTotal);
+      else touchStreak();
+      shell.body.replaceChildren(finishCard({ score, total: scoredTotal, back, backLabel, onRetry: restart }));
       return;
     }
     let credited = false;

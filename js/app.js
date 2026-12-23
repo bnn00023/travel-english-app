@@ -1,6 +1,9 @@
 import { h } from "./dom.js";
 import { stopListening, stopSpeaking } from "./speech.js";
+import { render as renderFrames } from "./views/frames.js";
 import { render as renderHome } from "./views/home.js";
+import { renderLesson, renderList as renderPhonics } from "./views/phonics.js";
+import { render as renderReview } from "./views/review.js";
 import { render as renderSettings } from "./views/settings.js";
 import { renderStage, renderUnit } from "./views/unit.js";
 
@@ -11,6 +14,10 @@ const routes = [
   { pattern: /^#\/$/, tab: "#/", render: frame => renderHome(frame) },
   { pattern: /^#\/unit\/([\w-]+)$/, tab: "#/", render: (frame, match) => renderUnit(frame, match[1]) },
   { pattern: /^#\/unit\/([\w-]+)\/(\w+)$/, tab: "#/", render: (frame, match) => renderStage(frame, match[1], match[2]) },
+  { pattern: /^#\/frames$/, tab: "#/", render: frame => renderFrames(frame) },
+  { pattern: /^#\/phonics$/, tab: "#/phonics", render: frame => renderPhonics(frame) },
+  { pattern: /^#\/phonics\/([\w-]+)$/, tab: "#/phonics", render: (frame, match) => renderLesson(frame, match[1]) },
+  { pattern: /^#\/review$/, tab: "#/review", render: frame => renderReview(frame) },
   { pattern: /^#\/settings$/, tab: "#/settings", render: frame => renderSettings(frame) },
 ];
 
@@ -59,5 +66,10 @@ if ("serviceWorker" in navigator) {
   });
 }
 
+tabs.forEach(tab =>
+  tab.addEventListener("click", () => {
+    if (tab.getAttribute("href") === (location.hash || "#/")) route();
+  }),
+);
 window.addEventListener("hashchange", route);
 route();

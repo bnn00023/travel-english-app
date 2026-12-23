@@ -1,0 +1,98 @@
+{
+  "id": "airport-delay",
+  "title": "班機延誤",
+  "titleEn": "Flight delay",
+  "intro": "看板上你的班機顯示 Delayed。要問地勤延誤多久、新的登機時間和登機門，還要說你後面有一班要轉的飛機，怕趕不上。",
+  "words": [
+    { "en": "delay", "zh": "延誤", "syl": ["de", "lay"], "stress": 1, "tip": "重音在後面的 LAY。ay 唸「ㄟ」，嘴巴從開到合。" },
+    { "en": "flight", "zh": "班機", "syl": ["flight"], "stress": 0, "tip": "igh 唸「愛」，gh 不發音。fl 連著唸，中間不要加母音。" },
+    { "en": "gate", "zh": "登機門", "syl": ["gate"], "stress": 0, "tip": "字尾的 e 不發音，它讓 a 唸成「ㄟ」。" },
+    { "en": "boarding", "zh": "登機", "syl": ["board", "ing"], "stress": 0, "tip": "oar 先圓唇說「ㄛ」再捲舌，跟 door 的音一樣。" },
+    { "en": "departure", "zh": "出發", "syl": ["de", "par", "ture"], "stress": 1, "tip": "重音在中間的 PAR。字尾 -ture 唸輕輕的「chur」。" },
+    { "en": "late", "zh": "晚、遲到", "syl": ["late"], "stress": 0, "tip": "跟 gate 押韻。字尾的 t 要輕輕發出來。" },
+    { "en": "cancel", "zh": "取消", "syl": ["can", "cel"], "stress": 0, "tip": "第一個 c 唸 k，第二個 c 唸 s。重音在前面的 CAN。" },
+    { "en": "hour", "zh": "小時", "syl": ["hour"], "stress": 0, "tip": "h 不發音，唸起來跟 our（我們的）一模一樣。" }
+  ],
+  "frames": [
+    { "frame": "Is ___ delayed?", "frameZh": "＿＿延誤了嗎？", "en": "Is my flight delayed?", "zh": "我的班機延誤了嗎？" },
+    { "frame": "How long is ___?", "frameZh": "＿＿要多久？", "en": "How long is the delay?", "zh": "延誤多久？" },
+    { "frame": "What time is ___?", "frameZh": "＿＿是幾點？", "en": "What time is boarding?", "zh": "幾點登機？" },
+    { "frame": "Where is ___?", "frameZh": "＿＿在哪裡？", "en": "Where is gate five?", "zh": "五號登機門在哪裡？" },
+    { "frame": "I have ___.", "frameZh": "我有＿＿。", "en": "I have a connecting flight.", "zh": "我有一班要轉的飛機。" },
+    { "frame": "Can I ___?", "frameZh": "我可以＿＿嗎？", "en": "Can I change my flight?", "zh": "我可以改班機嗎？" }
+  ],
+  "listen": [
+    { "en": "Your flight is delayed by two hours.", "zh": "你的班機延誤兩小時。", "wrong": ["你的班機提早兩小時。", "你的班機兩點起飛。"], "gap": "delayed", "gapOptions": ["delayed", "delivered", "decided"] },
+    { "en": "The new departure time is four thirty.", "zh": "新的出發時間是四點半。", "wrong": ["新的出發時間是四點十三分。", "新的登機門是四號。"], "gap": "thirty", "gapOptions": ["thirty", "thirteen", "forty"] },
+    { "en": "The gate has changed to number twelve.", "zh": "登機門改到 12 號了。", "wrong": ["登機門還是 20 號。", "12 點開始登機。"], "gap": "twelve", "gapOptions": ["twelve", "twenty", "two"] },
+    { "en": "Boarding starts in twenty minutes.", "zh": "二十分鐘後開始登機。", "wrong": ["登機已經結束了。", "二十分鐘後起飛。"], "gap": "starts", "gapOptions": ["starts", "stops", "stays"] },
+    { "en": "We are sorry for the delay.", "zh": "很抱歉班機延誤。", "wrong": ["很抱歉班機取消了。", "很抱歉行李還沒到。"], "gap": "sorry", "gapOptions": ["sorry", "story", "sore"] },
+    { "en": "Please wait near the gate.", "zh": "請在登機門附近等。", "wrong": ["請現在開始登機。", "請到櫃檯重新報到。"], "gap": "wait", "gapOptions": ["wait", "walk", "wet"] },
+    { "en": "Here is a meal voucher for you.", "zh": "這是給你的餐券。", "wrong": ["這是你的新登機證。", "這是你的行李條。"], "gap": "meal", "gapOptions": ["meal", "mail", "mile"] }
+  ],
+  "answers": [
+    { "cue": "問地勤：你的班機是不是延誤了。", "short": "Is it delayed?", "full": "Is my flight delayed?" },
+    { "cue": "問延誤多久。", "short": "How long?", "full": "How long is the delay?" },
+    { "cue": "問新的登機時間。", "short": "What time is boarding?", "full": "What is the new boarding time?" },
+    { "cue": "問是哪一個登機門。", "short": "Which gate?", "full": "Which gate is it?" },
+    { "cue": "告訴對方：你後面還有一班要轉的飛機。", "short": "I have another flight.", "full": "I have a connecting flight." },
+    { "cue": "你怕趕不上：問會不會錯過下一班。", "short": "Will I miss it?", "full": "Will I miss my next flight?" }
+  ],
+  "dialogue": [
+    { "who": "you", "en": "Excuse me. Is my flight delayed?", "short": "Excuse me. Is it delayed?", "zh": "不好意思，我的班機延誤了嗎？" },
+    { "who": "staff", "en": "Yes, I'm sorry. It is delayed by two hours.", "zh": "是的，很抱歉，延誤兩小時。" },
+    { "who": "you", "en": "What is the new boarding time?", "short": "What time is boarding?", "zh": "新的登機時間是幾點？" },
+    { "who": "staff", "en": "Boarding starts at four thirty, at gate twelve.", "zh": "四點半開始登機，在 12 號登機門。" },
+    { "who": "you", "en": "I have a connecting flight. Will I miss it?", "short": "I have another flight.", "zh": "我後面還有一班要轉。會趕不上嗎？" },
+    { "who": "staff", "en": "Let me check. What time is your next flight?", "zh": "我查一下。你的下一班是幾點？" },
+    { "who": "you", "en": "It's at six p.m.", "short": "Six p.m.", "zh": "下午六點。" },
+    { "who": "staff", "en": "You may miss it. I can change it to the seven thirty flight.", "zh": "你可能會趕不上。我可以幫你改到七點半那一班。" },
+    { "who": "you", "en": "Yes, please. Thank you.", "short": "Yes, please.", "zh": "好，麻煩你。謝謝。" },
+    { "who": "staff", "en": "Here is your new boarding pass, and a meal voucher for you.", "zh": "這是你的新登機證，還有一張餐券。" },
+    { "who": "you", "en": "Thank you very much.", "short": "Thank you.", "zh": "非常謝謝你。" }
+  ],
+  "reading": {
+    "style": "board",
+    "intro": "機場的出發看板。先找到自己的班機號碼，再看最右邊的狀態。",
+    "title": "Departures",
+    "blocks": [
+      {
+        "t": "table",
+        "head": ["Time", "Flight", "To", "Gate", "Status"],
+        "rows": [
+          ["14:10", "ZZ 118", "Cebu", "7", "Boarding"],
+          ["14:30", "ZZ 204", "Manila", "12", "Delayed 16:30"],
+          ["14:45", "ZZ 331", "Hong Kong", "9", "Gate closed"],
+          ["15:05", "ZZ 207", "Singapore", "—", "Cancelled"],
+          ["15:20", "ZZ 412", "Tokyo", "5", "On time"]
+        ]
+      },
+      { "t": "note", "text": "Passengers on delayed flights: please stay near your gate and listen for announcements. Gates may change." }
+    ],
+    "glossary": [
+      { "en": "departures", "zh": "出發（離站）" },
+      { "en": "on time", "zh": "準時" },
+      { "en": "delayed", "zh": "延誤" },
+      { "en": "boarding", "zh": "登機中" },
+      { "en": "gate closed", "zh": "登機門已關閉" },
+      { "en": "cancelled", "zh": "取消" },
+      { "en": "announcement", "zh": "廣播" }
+    ],
+    "questions": [
+      { "q": "ZZ 204 現在預計幾點出發？", "options": ["14:30", "16:30", "15:05"], "answer": 1 },
+      { "q": "哪一班飛機取消了？", "options": ["ZZ 118", "ZZ 207", "ZZ 412"], "answer": 1 },
+      { "q": "Gate closed 是什麼意思？", "options": ["登機門已關，不能再登機", "登機門還沒開", "登機門換了"], "answer": 0 },
+      { "q": "ZZ 204 要去哪一個登機門？", "options": ["7", "9", "12"], "answer": 2 }
+    ]
+  },
+  "ai": {
+    "role": "an airline ground staff member at the boarding gate",
+    "setting": "The traveler's flight is delayed by two hours. The traveler has a connecting flight later the same day and is worried about missing it.",
+    "goals": [
+      { "id": "ask", "zh": "問班機是不是延誤了" },
+      { "id": "time", "zh": "問新的登機時間" },
+      { "id": "gate", "zh": "問登機門" },
+      { "id": "connect", "zh": "說出你還有一班要轉的飛機" }
+    ]
+  }
+}

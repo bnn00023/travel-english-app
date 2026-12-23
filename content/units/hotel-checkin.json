@@ -1,0 +1,110 @@
+{
+  "id": "hotel-checkin",
+  "title": "入住",
+  "titleEn": "Check-in",
+  "intro": "到飯店櫃檯辦入住。要說你有訂房、把護照給對方，再問早餐時間和 Wi-Fi 密碼。",
+  "words": [
+    { "en": "reservation", "zh": "訂房、預約", "syl": ["res", "er", "va", "tion"], "stress": 2, "tip": "重音在 VA。-tion 唸「shun」。" },
+    { "en": "passport", "zh": "護照", "syl": ["pass", "port"], "stress": 0, "tip": "a 是短音，嘴巴張大。port 先圓唇再捲舌。" },
+    { "en": "key card", "zh": "房卡", "syl": ["key", " ", "card"], "stress": 0, "tip": "ey 唸長長的「ㄧ」。card 的 ar 嘴巴張大再捲舌。" },
+    { "en": "breakfast", "zh": "早餐", "syl": ["break", "fast"], "stress": 0, "tip": "這裡的 ea 唸短短的「ㄝ」（BREK），跟 bread 一樣，不是 break 的音。" },
+    { "en": "floor", "zh": "樓層", "syl": ["floor"], "stress": 0, "tip": "oor 先圓唇說「ㄛ」再捲舌，跟 door 一樣。" },
+    { "en": "elevator", "zh": "電梯", "syl": ["el", "e", "va", "tor"], "stress": 0, "tip": "重音在最前面的 EL。v 要用上排牙齒輕碰下唇。" },
+    { "en": "towel", "zh": "毛巾", "syl": ["tow", "el"], "stress": 0, "tip": "ow 唸「ㄠ」，跟 now 一樣。" },
+    { "en": "password", "zh": "密碼", "syl": ["pass", "word"], "stress": 0, "tip": "word 的 or 唸「ㄦ」，跟 work 一樣，不是「ㄛ」。別跟 passport 搞混。" }
+  ],
+  "frames": [
+    { "frame": "I have ___.", "frameZh": "我有＿＿。", "en": "I have a reservation.", "zh": "我有訂房。" },
+    { "frame": "Here is ___.", "frameZh": "這是＿＿。", "en": "Here is my passport.", "zh": "這是我的護照。" },
+    { "frame": "What time is ___?", "frameZh": "＿＿是幾點？", "en": "What time is breakfast?", "zh": "早餐是幾點？" },
+    { "frame": "Where is ___?", "frameZh": "＿＿在哪裡？", "en": "Where is the elevator?", "zh": "電梯在哪裡？" },
+    { "frame": "What is ___?", "frameZh": "＿＿是什麼？", "en": "What is the Wi-Fi password?", "zh": "Wi-Fi 密碼是什麼？" },
+    { "frame": "Can I have ___?", "frameZh": "可以給我＿＿嗎？", "en": "Can I have one more towel?", "zh": "可以多給我一條毛巾嗎？" }
+  ],
+  "listen": [
+    { "en": "Do you have a reservation?", "zh": "你有訂房嗎？", "wrong": ["你要住幾個晚上？", "你有會員卡嗎？"], "gap": "reservation", "gapOptions": ["reservation", "reception", "restaurant"] },
+    { "en": "May I have your passport, please?", "zh": "可以給我你的護照嗎？", "wrong": ["可以給我你的信用卡嗎？", "可以告訴我你的密碼嗎？"], "gap": "passport", "gapOptions": ["passport", "password", "passenger"] },
+    { "en": "You are staying for three nights.", "zh": "你會住三個晚上。", "wrong": ["你住在三樓。", "你們是三位。"], "gap": "nights", "gapOptions": ["nights", "lights", "nines"] },
+    { "en": "Your room is on the third floor.", "zh": "你的房間在三樓。", "wrong": ["你的房間是三號。", "你的房間三點才會好。"], "gap": "floor", "gapOptions": ["floor", "door", "four"] },
+    { "en": "Breakfast is from six to ten.", "zh": "早餐是六點到十點。", "wrong": ["早餐六點就結束。", "早餐在十樓。"], "gap": "from", "gapOptions": ["from", "for", "form"] },
+    { "en": "Check-in time is two p.m.", "zh": "入住時間是下午兩點。", "wrong": ["退房時間是下午兩點。", "入住時間是中午十二點。"], "gap": "two", "gapOptions": ["two", "ten", "twelve"] },
+    { "en": "Here is your key card.", "zh": "這是你的房卡。", "wrong": ["這是你的收據。", "這是你的早餐券。"], "gap": "key", "gapOptions": ["key", "tea", "keep"] }
+  ],
+  "answers": [
+    { "cue": "走到櫃檯：說你要辦入住。", "short": "Check in, please.", "full": "I'd like to check in." },
+    { "cue": "說你有訂房。", "short": "I have a booking.", "full": "I have a reservation." },
+    { "cue": "把護照給對方。", "short": "Here you are.", "full": "Here is my passport." },
+    { "cue": "問早餐是幾點。", "short": "When is breakfast?", "full": "What time is breakfast?" },
+    { "cue": "問 Wi-Fi 密碼。", "short": "Wi-Fi password, please.", "full": "What is the Wi-Fi password?" },
+    { "cue": "房間還沒好：問可不可以先寄放行李。", "short": "Can I leave my bags?", "full": "Can I leave my bags here?" }
+  ],
+  "dialogue": [
+    { "who": "staff", "en": "Good afternoon. Welcome. How can I help you?", "zh": "午安，歡迎光臨。有什麼需要幫忙的嗎？" },
+    { "who": "you", "en": "Hi. I'd like to check in. I have a reservation.", "short": "Hi. Check in, please.", "zh": "嗨，我要辦入住。我有訂房。" },
+    { "who": "staff", "en": "Sure. May I have your passport, please?", "zh": "好的。可以給我你的護照嗎？" },
+    { "who": "you", "en": "Here is my passport.", "short": "Here you are.", "zh": "這是我的護照。" },
+    { "who": "staff", "en": "Thank you. You are staying for three nights, in a room with two beds. Is that right?", "zh": "謝謝。你住三個晚上，兩張床的房間，對嗎？" },
+    { "who": "you", "en": "Yes, that's right.", "short": "Yes.", "zh": "對，沒錯。" },
+    { "who": "staff", "en": "Your room is 305, on the third floor. Here is your key card.", "zh": "你的房間是 305，在三樓。這是你的房卡。" },
+    { "who": "you", "en": "What time is breakfast?", "short": "When is breakfast?", "zh": "早餐是幾點？" },
+    { "who": "staff", "en": "Breakfast is from six to ten, at the restaurant on the first floor.", "zh": "早餐是六點到十點，在一樓的餐廳。" },
+    { "who": "you", "en": "What is the Wi-Fi password?", "short": "Wi-Fi password, please.", "zh": "Wi-Fi 密碼是什麼？" },
+    { "who": "staff", "en": "It's on your key card holder. The elevator is on your left. Enjoy your stay!", "zh": "寫在房卡套上。電梯在你的左手邊。祝你住得愉快！" },
+    { "who": "you", "en": "Thank you very much.", "short": "Thank you.", "zh": "非常謝謝你。" }
+  ],
+  "reading": {
+    "style": "form",
+    "intro": "辦入住時櫃檯會請你確認這張登記卡再簽名。下面的小字是住房規定。",
+    "title": "Guest Registration Card",
+    "blocks": [
+      {
+        "t": "rows",
+        "rows": [
+          ["Guest name", "WANG / ALEX"],
+          ["Room no.", "305"],
+          ["Room type", "Deluxe, 2 single beds"],
+          ["Arrival", "14 DEC"],
+          ["Departure", "17 DEC"],
+          ["Nights", "3"],
+          ["Guests", "2 adults"],
+          ["Breakfast", "Included · 6:00–10:00"]
+        ]
+      },
+      {
+        "t": "list",
+        "items": [
+          "Check-in from 2:00 PM. Check-out by 12:00 noon.",
+          "Late check-out is subject to availability and may cost extra.",
+          "No smoking in the room. A cleaning fee of ₱5,000 applies.",
+          "Lost key card: ₱300 each."
+        ]
+      }
+    ],
+    "glossary": [
+      { "en": "arrival", "zh": "抵達（入住日）" },
+      { "en": "departure", "zh": "離開（退房日）" },
+      { "en": "included", "zh": "已包含" },
+      { "en": "single bed", "zh": "單人床" },
+      { "en": "late check-out", "zh": "延後退房" },
+      { "en": "subject to availability", "zh": "要看當天有沒有空房" },
+      { "en": "cleaning fee", "zh": "清潔費" },
+      { "en": "extra", "zh": "額外的（要加錢）" }
+    ],
+    "questions": [
+      { "q": "最晚幾點要退房？", "options": ["2:00 PM", "中午 12:00", "10:00 AM"], "answer": 1 },
+      { "q": "早餐要另外付錢嗎？", "options": ["要，另外付", "不用，已經包含", "只有第一天免費"], "answer": 1 },
+      { "q": "房卡弄丟要付多少？", "options": ["₱300", "₱5,000", "免費"], "answer": 0 },
+      { "q": "在房間裡抽菸會怎樣？", "options": ["沒關係", "要付 ₱5,000 清潔費", "要付 ₱300"], "answer": 1 }
+    ]
+  },
+  "ai": {
+    "role": "a hotel front desk receptionist in Boracay",
+    "setting": "The traveler arrives at the hotel front desk to check in for three nights. They have a reservation.",
+    "goals": [
+      { "id": "checkin", "zh": "說出你要辦入住" },
+      { "id": "passport", "zh": "把護照給對方" },
+      { "id": "breakfast", "zh": "問早餐時間" },
+      { "id": "wifi", "zh": "問 Wi-Fi 密碼" }
+    ]
+  }
+}

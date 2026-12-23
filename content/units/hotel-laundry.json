@@ -1,0 +1,109 @@
+{
+  "id": "hotel-laundry",
+  "title": "送洗衣物",
+  "titleEn": "Laundry",
+  "intro": "衣服要送洗。打電話給櫃檯，說有幾件、問什麼時候洗好、多少錢。急著要的話要加錢用快速件，再請對方來房間收。",
+  "words": [
+    { "en": "laundry", "zh": "送洗的衣物", "syl": ["laun", "dry"], "stress": 0, "tip": "au 唸「ㄛ」，嘴巴圓起來。重音在前面的 LAUN。" },
+    { "en": "shirt", "zh": "上衣、襯衫", "syl": ["shirt"], "stress": 0, "tip": "ir 唸「ㄦ」，跟 her 一樣。sh 嘟嘴送氣。" },
+    { "en": "pants", "zh": "長褲", "syl": ["pants"], "stress": 0, "tip": "a 是短音，嘴巴張大。字尾 ts 連起來像「ㄘ」。" },
+    { "en": "dress", "zh": "洋裝", "syl": ["dress"], "stress": 0, "tip": "dr 連在一起唸。e 是短音「ㄝ」。" },
+    { "en": "wash", "zh": "水洗", "syl": ["wash"], "stress": 0, "tip": "w 嘴巴嘟圓，不要咬嘴唇。a 在 w 後面唸「ㄚ」。" },
+    { "en": "iron", "zh": "熨燙", "syl": ["i", "ron"], "stress": 0, "tip": "特別注意：唸「愛 ern」，不是 i-ron。r 的位置跟拼字不一樣。" },
+    { "en": "express", "zh": "快速件", "syl": ["ex", "press"], "stress": 1, "tip": "重音在後面的 PRESS。" },
+    { "en": "ready", "zh": "好了、準備好", "syl": ["read", "y"], "stress": 0, "tip": "ea 是短音「ㄝ」，跟 red 一樣。" }
+  ],
+  "frames": [
+    { "frame": "I have ___.", "frameZh": "我有＿＿。", "en": "I have some laundry.", "zh": "我有衣服要送洗。" },
+    { "frame": "When will it be ___?", "frameZh": "它什麼時候會＿＿？", "en": "When will it be ready?", "zh": "什麼時候會好？" },
+    { "frame": "How much is ___?", "frameZh": "＿＿是多少錢？", "en": "How much is one shirt?", "zh": "一件上衣多少錢？" },
+    { "frame": "I need it ___.", "frameZh": "我＿＿就要。", "en": "I need it tomorrow morning.", "zh": "我明天早上就要。" },
+    { "frame": "Do you have ___?", "frameZh": "你們有＿＿嗎？", "en": "Do you have express service?", "zh": "你們有快速件嗎？" },
+    { "frame": "Can you ___?", "frameZh": "你可以＿＿嗎？", "en": "Can you pick it up?", "zh": "你可以來收嗎？" }
+  ],
+  "listen": [
+    { "en": "How many pieces do you have?", "zh": "你有幾件？", "wrong": ["你要住幾天？", "你有幾個袋子？"], "gap": "pieces", "gapOptions": ["pieces", "prices", "places"] },
+    { "en": "Would you like them ironed?", "zh": "要熨燙嗎？", "wrong": ["要烘乾嗎？", "要摺好嗎？"], "gap": "ironed", "gapOptions": ["ironed", "ordered", "opened"] },
+    { "en": "Please put them in the laundry bag.", "zh": "請把它們放進洗衣袋。", "wrong": ["請把它們掛在衣櫃裡。", "請把袋子拿到櫃檯。"], "gap": "bag", "gapOptions": ["bag", "back", "bed"] },
+    { "en": "Fill out the laundry list, please.", "zh": "請填洗衣單。", "wrong": ["請填入住登記卡。", "請在帳單上簽名。"], "gap": "list", "gapOptions": ["list", "least", "lift"] },
+    { "en": "It will be ready by six tomorrow evening.", "zh": "明天傍晚六點前會好。", "wrong": ["今天傍晚六點前會好。", "明天早上六點來收。"], "gap": "tomorrow", "gapOptions": ["tomorrow", "today", "tonight"] },
+    { "en": "Express service costs fifty percent more.", "zh": "快速件要多收百分之五十。", "wrong": ["快速件多收百分之十五。", "快速件要五十披索。"], "gap": "fifty", "gapOptions": ["fifty", "fifteen", "five"] },
+    { "en": "We will bring it to your room.", "zh": "我們會送到你的房間。", "wrong": ["你要到櫃檯自己拿。", "我們會去你的房間收。"], "gap": "bring", "gapOptions": ["bring", "ring", "bridge"] }
+  ],
+  "answers": [
+    { "cue": "打給櫃檯：說你有衣服要送洗。", "short": "Laundry, please.", "full": "I have some laundry." },
+    { "cue": "說有幾件：兩件上衣、一件長褲。", "short": "Two shirts and pants.", "full": "Two shirts and one pair of pants." },
+    { "cue": "問什麼時候會好。", "short": "When is it ready?", "full": "When will it be ready?" },
+    { "cue": "你明天早上就要：問有沒有快速件。", "short": "Express, please.", "full": "Do you have express service?" },
+    { "cue": "問多少錢。", "short": "How much?", "full": "How much is it?" },
+    { "cue": "請對方來房間收，房號 305。", "short": "Room 305, please.", "full": "Can you pick it up from room 305?" }
+  ],
+  "dialogue": [
+    { "who": "staff", "en": "Front desk. How can I help you?", "zh": "櫃檯您好，有什麼需要幫忙的嗎？" },
+    { "who": "you", "en": "Hi. I have some laundry.", "short": "Laundry, please.", "zh": "嗨，我有衣服要送洗。" },
+    { "who": "staff", "en": "Sure. How many pieces do you have?", "zh": "好的。你有幾件？" },
+    { "who": "you", "en": "Two shirts and one pair of pants.", "short": "Two shirts and pants.", "zh": "兩件上衣和一件長褲。" },
+    { "who": "staff", "en": "Would you like them ironed?", "zh": "要熨燙嗎？" },
+    { "who": "you", "en": "Yes, please. When will it be ready?", "short": "Yes. When is it ready?", "zh": "要，麻煩你。什麼時候會好？" },
+    { "who": "staff", "en": "It will be ready by six tomorrow evening.", "zh": "明天傍晚六點前會好。" },
+    { "who": "you", "en": "I need it tomorrow morning. Do you have express service?", "short": "Tomorrow morning. Express, please.", "zh": "我明天早上就要。你們有快速件嗎？" },
+    { "who": "staff", "en": "Yes. Express service costs fifty percent more. It will be ready by nine a.m.", "zh": "有。快速件要多收百分之五十，早上九點前會好。" },
+    { "who": "you", "en": "Okay. Can you pick it up from room 305?", "short": "Okay. Room 305, please.", "zh": "好。可以到 305 號房來收嗎？" },
+    { "who": "staff", "en": "Of course. Please put them in the laundry bag. We will come in ten minutes.", "zh": "當然。請把衣服放進洗衣袋，我們十分鐘後過去。" },
+    { "who": "you", "en": "Thank you.", "short": "Thanks.", "zh": "謝謝。" }
+  ],
+  "reading": {
+    "style": "form",
+    "intro": "房間衣櫃裡的洗衣價目表。先找衣服的種類，再看要哪一種服務。",
+    "title": "Laundry List",
+    "blocks": [
+      {
+        "t": "table",
+        "head": ["Item", "Wash & iron", "Iron only"],
+        "rows": [
+          ["Shirt / T-shirt", "₱120", "₱60"],
+          ["Pants / Jeans", "₱150", "₱80"],
+          ["Dress", "₱220", "₱120"],
+          ["Shorts", "₱100", "₱50"],
+          ["Underwear", "₱40", "—"],
+          ["Socks (pair)", "₱30", "—"]
+        ]
+      },
+      {
+        "t": "list",
+        "items": [
+          "Regular service: collected before 10:00 AM, returned by 6:00 PM the next day.",
+          "Express service: 50% extra. Collected before 10:00 AM, returned by 6:00 PM the same day.",
+          "The hotel is not responsible for colour fading or shrinking."
+        ]
+      }
+    ],
+    "glossary": [
+      { "en": "wash & iron", "zh": "水洗加熨燙" },
+      { "en": "iron only", "zh": "只熨燙" },
+      { "en": "underwear", "zh": "內衣褲" },
+      { "en": "collected", "zh": "收件" },
+      { "en": "returned", "zh": "送回" },
+      { "en": "the same day", "zh": "當天" },
+      { "en": "extra", "zh": "加收" },
+      { "en": "not responsible", "zh": "不負責" },
+      { "en": "shrinking", "zh": "縮水" }
+    ],
+    "questions": [
+      { "q": "一件洋裝水洗加熨燙要多少錢？", "options": ["₱120", "₱220", "₱150"], "answer": 1 },
+      { "q": "一般件早上十點前送洗，什麼時候送回？", "options": ["當天下午六點", "隔天下午六點", "隔天早上十點"], "answer": 1 },
+      { "q": "快速件要加收多少？", "options": ["15%", "50%", "₱50"], "answer": 1 },
+      { "q": "一件上衣加一件長褲，水洗加熨燙的一般件共多少錢？", "options": ["₱270", "₱200", "₱370"], "answer": 0 }
+    ]
+  },
+  "ai": {
+    "role": "a hotel front desk receptionist in Boracay answering the phone",
+    "setting": "The traveler calls from room 305. They have a few clothes to be laundered and need them back by tomorrow morning. Express service costs 50% more.",
+    "goals": [
+      { "id": "say", "zh": "說你有衣服要送洗" },
+      { "id": "count", "zh": "說有幾件" },
+      { "id": "ready", "zh": "問什麼時候會好" },
+      { "id": "pickup", "zh": "請對方來房間收" }
+    ]
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "id": "hotel-dining",
+  "title": "點餐記房帳",
+  "titleEn": "Order and charge to room",
+  "intro": "在飯店餐廳點餐，吃完不付現，請服務生把帳記在房間（charge to room），退房時再一起付。要會點餐、問會不會辣、報房號，還要看懂帳單上的服務費。",
+  "words": [
+    { "en": "menu", "zh": "菜單", "syl": ["men", "u"], "stress": 0, "tip": "重音在前面的 MEN。字尾的 u 唸「you」。" },
+    { "en": "order", "zh": "點餐", "syl": ["or", "der"], "stress": 0, "tip": "or 先圓唇再捲舌。der 輕輕唸。" },
+    { "en": "grilled", "zh": "烤的", "syl": ["grilled"], "stress": 0, "tip": "只有一個音節。字尾 -ed 只唸輕輕的 d，不要多加「ㄉㄜ」。" },
+    { "en": "seafood", "zh": "海鮮", "syl": ["sea", "food"], "stress": 0, "tip": "ea 唸長長的「ㄧ」，oo 唸長長的「ㄨ」。" },
+    { "en": "spicy", "zh": "辣的", "syl": ["spi", "cy"], "stress": 0, "tip": "i 唸「愛」。c 在 y 前面唸 s：SPY-see。" },
+    { "en": "bill", "zh": "帳單", "syl": ["bill"], "stress": 0, "tip": "i 是短音。字尾 ll 舌尖要頂到上排牙齒後面。" },
+    { "en": "room number", "zh": "房號", "syl": ["room", " ", "num", "ber"], "stress": 0, "tip": "oo 是長長的「ㄨ」。number 的 u 是短音，像輕輕的「ㄚ」。" },
+    { "en": "service charge", "zh": "服務費", "syl": ["ser", "vice", " ", "charge"], "stress": 0, "tip": "ser 要捲舌。vice 在這裡唸輕輕的「vis」。" }
+  ],
+  "frames": [
+    { "frame": "Can I have ___?", "frameZh": "可以給我＿＿嗎？", "en": "Can I have the menu?", "zh": "可以給我菜單嗎？" },
+    { "frame": "I'd like ___.", "frameZh": "我想要＿＿。", "en": "I'd like the grilled fish.", "zh": "我想要烤魚。" },
+    { "frame": "Do you have ___?", "frameZh": "你們有＿＿嗎？", "en": "Do you have mango juice?", "zh": "你們有芒果汁嗎？" },
+    { "frame": "Is it ___?", "frameZh": "這個＿＿嗎？", "en": "Is it spicy?", "zh": "這個會辣嗎？" },
+    { "frame": "Can I charge it to ___?", "frameZh": "可以記在＿＿嗎？", "en": "Can I charge it to my room?", "zh": "可以記在我的房間帳上嗎？" },
+    { "frame": "My room number is ___.", "frameZh": "我的房號是＿＿。", "en": "My room number is 305.", "zh": "我的房號是 305。（唸 three oh five）" }
+  ],
+  "listen": [
+    { "en": "Are you ready to order?", "zh": "可以點餐了嗎？", "wrong": ["你們有訂位嗎？", "要結帳了嗎？"], "gap": "ready", "gapOptions": ["ready", "really", "read"] },
+    { "en": "Would you like rice with that?", "zh": "要配飯嗎？", "wrong": ["要配湯嗎？", "要加冰塊嗎？"], "gap": "rice", "gapOptions": ["rice", "ice", "nice"] },
+    { "en": "Anything to drink?", "zh": "要喝點什麼嗎？", "wrong": ["要吃甜點嗎？", "還要別的菜嗎？"], "gap": "drink", "gapOptions": ["drink", "think", "bring"] },
+    { "en": "Your food will take about twenty minutes.", "zh": "你的餐點大約要二十分鐘。", "wrong": ["你的餐點大約要十二分鐘。", "再二十分鐘就打烊了。"], "gap": "twenty", "gapOptions": ["twenty", "twelve", "thirty"] },
+    { "en": "Cash, card, or charge to your room?", "zh": "現金、刷卡，還是記房帳？", "wrong": ["要收據還是不用？", "內用還是外帶？"], "gap": "room", "gapOptions": ["room", "roof", "rum"] },
+    { "en": "May I have your room number?", "zh": "可以告訴我你的房號嗎？", "wrong": ["可以告訴我你的電話嗎？", "你的房間有幾個人？"], "gap": "number", "gapOptions": ["number", "member", "November"] },
+    { "en": "Please write your name and sign here.", "zh": "請在這裡寫上名字並簽名。", "wrong": ["請在這裡付現金。", "請在這裡等一下。"], "gap": "write", "gapOptions": ["write", "wait", "white"] }
+  ],
+  "answers": [
+    { "cue": "跟服務生要菜單。", "short": "Menu, please.", "full": "Can I have the menu?" },
+    { "cue": "點一份烤魚。", "short": "Grilled fish, please.", "full": "I'd like the grilled fish." },
+    { "cue": "點兩杯芒果汁。", "short": "Mango juice, please.", "full": "Two mango juices, please." },
+    { "cue": "問這道菜會不會辣。", "short": "Is it spicy?", "full": "Is this dish spicy?" },
+    { "cue": "吃完了：請對方拿帳單來。", "short": "Bill, please.", "full": "Can I have the bill?" },
+    { "cue": "說要記在房帳上，房號 305。", "short": "Room 305, please.", "full": "Charge it to room 305, please." }
+  ],
+  "dialogue": [
+    { "who": "staff", "en": "Good evening. Are you ready to order?", "zh": "晚安。可以點餐了嗎？" },
+    { "who": "you", "en": "Yes. I'd like the grilled fish.", "short": "Grilled fish, please.", "zh": "可以。我想要烤魚。" },
+    { "who": "staff", "en": "Would you like rice with that?", "zh": "要配飯嗎？" },
+    { "who": "you", "en": "Yes, please. Is it spicy?", "short": "Yes. Is it spicy?", "zh": "好，麻煩你。這個會辣嗎？" },
+    { "who": "staff", "en": "No, it's not spicy. Anything to drink?", "zh": "不會辣。要喝點什麼嗎？" },
+    { "who": "you", "en": "Two mango juices, please.", "short": "Mango juice, please.", "zh": "兩杯芒果汁，謝謝。" },
+    { "who": "staff", "en": "Sure. Your food will take about twenty minutes.", "zh": "好的。餐點大約要二十分鐘。" },
+    { "who": "you", "en": "Excuse me. Can I have the bill?", "short": "Bill, please.", "zh": "（吃完後）不好意思，可以給我帳單嗎？" },
+    { "who": "staff", "en": "Here you are. Cash, card, or charge to your room?", "zh": "這是帳單。現金、刷卡，還是記房帳？" },
+    { "who": "you", "en": "Charge it to my room, please.", "short": "My room, please.", "zh": "請記在我的房帳上。" },
+    { "who": "staff", "en": "May I have your room number?", "zh": "可以告訴我你的房號嗎？" },
+    { "who": "you", "en": "My room number is 305.", "short": "Room 305.", "zh": "我的房號是 305。" },
+    { "who": "staff", "en": "Thank you. Please write your name and sign here.", "zh": "謝謝。請在這裡寫上名字並簽名。" }
+  ],
+  "reading": {
+    "style": "receipt",
+    "intro": "餐廳拿來的帳單。簽名前先看清楚總金額是怎麼算出來的。",
+    "title": "Guest Check",
+    "blocks": [
+      {
+        "t": "table",
+        "head": ["Item", "Qty", "Amount"],
+        "rows": [
+          ["Grilled fish with rice", "1", "480.00"],
+          ["Garlic shrimp", "1", "520.00"],
+          ["Mango juice", "2", "300.00"]
+        ]
+      },
+      {
+        "t": "rows",
+        "rows": [
+          ["Subtotal", "1,300.00"],
+          ["Service charge 10%", "130.00"],
+          ["Total (PHP)", "1,430.00"],
+          ["Room no.", "________"],
+          ["Signature", "________"]
+        ]
+      },
+      { "t": "note", "text": "Prices include 12% VAT. A 10% service charge is added to all bills. Charge to room: please write your room number and sign." }
+    ],
+    "glossary": [
+      { "en": "item", "zh": "品項" },
+      { "en": "Qty", "zh": "數量（quantity 的縮寫）" },
+      { "en": "subtotal", "zh": "小計" },
+      { "en": "service charge", "zh": "服務費" },
+      { "en": "VAT", "zh": "加值稅" },
+      { "en": "total", "zh": "總計" },
+      { "en": "signature", "zh": "簽名" }
+    ],
+    "questions": [
+      { "q": "這張帳單總共要付多少？", "options": ["1,300", "1,430", "130"], "answer": 1 },
+      { "q": "服務費是百分之幾？", "options": ["10%", "12%", "20%"], "answer": 0 },
+      { "q": "要記房帳的話，要在帳單上做什麼？", "options": ["寫房號並簽名", "付現金", "留電話"], "answer": 0 },
+      { "q": "芒果汁一杯多少錢？", "options": ["300", "150", "130"], "answer": 1 }
+    ]
+  },
+  "ai": {
+    "role": "a waiter at a hotel beachfront restaurant in Boracay",
+    "setting": "The traveler is seated for dinner. They want to order a main dish and drinks, and afterwards charge the bill to their room, which is room 305.",
+    "goals": [
+      { "id": "order", "zh": "點一道主餐" },
+      { "id": "drink", "zh": "點飲料" },
+      { "id": "bill", "zh": "請對方拿帳單" },
+      { "id": "room", "zh": "說要記房帳並報房號" }
+    ]
+  }
+}

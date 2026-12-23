@@ -17,6 +17,29 @@ export function syllableLine(word) {
   );
 }
 
+export function wordCard(unit, index, credit) {
+  const word = unit.words[index];
+  let graded = false;
+  return h(
+    "article",
+    { class: "card" },
+    h("p", { class: "headword" }, word.en),
+    syllableLine(word),
+    h("p", { class: "zh" }, word.zh),
+    h("p", { class: "tip" }, word.tip),
+    listenRow(word.en),
+    sayPanel({
+      targets: [word.en],
+      onResult(outcome) {
+        credit(outcome.passed);
+        if (graded) return;
+        graded = true;
+        gradeCard(`${unit.id}:words:${index}`, outcome.passed);
+      },
+    }),
+  );
+}
+
 export function run(container, unit, back) {
   runSequence({
     container,
@@ -25,26 +48,6 @@ export function run(container, unit, back) {
     title: "單字卡",
     back,
     items: unit.words,
-    renderItem(word, index, credit) {
-      let graded = false;
-      return h(
-        "article",
-        { class: "card" },
-        h("p", { class: "headword" }, word.en),
-        syllableLine(word),
-        h("p", { class: "zh" }, word.zh),
-        h("p", { class: "tip" }, word.tip),
-        listenRow(word.en),
-        sayPanel({
-          targets: [word.en],
-          onResult(outcome) {
-            credit(outcome.passed);
-            if (graded) return;
-            graded = true;
-            gradeCard(`${unit.id}:words:${index}`, outcome.passed);
-          },
-        }),
-      );
-    },
+    renderItem: (_, index, credit) => wordCard(unit, index, credit),
   });
 }

@@ -55,8 +55,8 @@
     "blocks": [
       {
         "t": "table",
+        "head": ["↑", "Arrivals"],
         "rows": [
-          ["↑", "Arrivals"],
           ["↑", "Baggage Claim"],
           ["←", "Transfer · Connecting Flights"],
           ["→", "Restrooms"],

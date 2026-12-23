@@ -1,0 +1,98 @@
+{
+  "id": "shop-card",
+  "title": "刷卡與找回信用卡",
+  "titleEn": "Paying by card, finding a lost card",
+  "intro": "兩個情況。第一：結帳時問能不能刷卡、有沒有手續費。第二：回到飯店才發現信用卡不見了，回店裡問有沒有撿到。",
+  "words": [
+    { "en": "accept", "zh": "接受（收）", "syl": ["ac", "cept"], "stress": 1, "tip": "重音在後面的 CEPT。第一個 c 唸 k，第二個 c 唸 s：ak-SEPT。" },
+    { "en": "wallet", "zh": "皮夾", "syl": ["wal", "let"], "stress": 0, "tip": "w 嘴巴嘟圓。a 在 w 後面唸「ㄚ」。重音在前面。" },
+    { "en": "counter", "zh": "櫃檯", "syl": ["coun", "ter"], "stress": 0, "tip": "ou 唸「ㄠ」。重音在前面的 COUN。" },
+    { "en": "left", "zh": "留下、忘在（leave 的過去式）", "syl": ["left"], "stress": 0, "tip": "e 是短音「ㄝ」。字尾 ft 兩個音都要發出來。" },
+    { "en": "lost", "zh": "弄丟了", "syl": ["lost"], "stress": 0, "tip": "o 唸「ㄛ」。字尾 st 要發出來，不然會聽成別的字。" },
+    { "en": "found", "zh": "找到了", "syl": ["found"], "stress": 0, "tip": "ou 唸「ㄠ」。字尾 nd 輕輕帶到。" },
+    { "en": "minimum", "zh": "最低（消費）", "syl": ["min", "i", "mum"], "stress": 0, "tip": "重音在最前面的 MIN，後面兩個音節輕輕唸。" },
+    { "en": "fee", "zh": "手續費", "syl": ["fee"], "stress": 0, "tip": "ee 唸長長的「ㄧ」。f 要用上排牙齒輕碰下唇。" }
+  ],
+  "frames": [
+    { "frame": "Do you accept ___?", "frameZh": "你們收＿＿嗎？", "en": "Do you accept credit cards?", "zh": "你們收信用卡嗎？" },
+    { "frame": "Is there ___?", "frameZh": "有＿＿嗎？", "en": "Is there a fee?", "zh": "有手續費嗎？" },
+    { "frame": "I lost ___.", "frameZh": "我弄丟了＿＿。", "en": "I lost my credit card.", "zh": "我的信用卡不見了。" },
+    { "frame": "I think I left ___ here.", "frameZh": "我想我把＿＿忘在這裡了。", "en": "I think I left my card here.", "zh": "我想我把卡片忘在這裡了。" },
+    { "frame": "I was here ___.", "frameZh": "我＿＿來過這裡。", "en": "I was here one hour ago.", "zh": "我一個小時前來過這裡。" },
+    { "frame": "Did you find ___?", "frameZh": "你們有撿到＿＿嗎？", "en": "Did you find a credit card?", "zh": "你們有撿到一張信用卡嗎？" }
+  ],
+  "listen": [
+    { "en": "Sorry, we only take cash.", "zh": "抱歉，我們只收現金。", "wrong": ["抱歉，我們只能刷卡。", "抱歉，我們沒有零錢。"], "gap": "cash", "gapOptions": ["cash", "catch", "cards"] },
+    { "en": "There is a three percent fee for cards.", "zh": "刷卡要加百分之三的手續費。", "wrong": ["刷卡可以打三折。", "刷卡要滿三百披索。"], "gap": "fee", "gapOptions": ["fee", "free", "few"] },
+    { "en": "The minimum is five hundred pesos.", "zh": "最低消費是五百披索。", "wrong": ["最多只能刷五百披索。", "手續費是五百披索。"], "gap": "minimum", "gapOptions": ["minimum", "maximum", "medium"] },
+    { "en": "Please enter your PIN.", "zh": "請輸入你的密碼。", "wrong": ["請在這裡簽名。", "請拿好你的卡。"], "gap": "enter", "gapOptions": ["enter", "answer", "center"] },
+    { "en": "When did you lose it?", "zh": "你什麼時候弄丟的？", "wrong": ["你在哪裡弄丟的？", "你弄丟了什麼？"], "gap": "lose", "gapOptions": ["lose", "use", "choose"] },
+    { "en": "What is the name on the card?", "zh": "卡片上的名字是什麼？", "wrong": ["卡片是什麼顏色？", "卡片是哪一家銀行的？"], "gap": "name", "gapOptions": ["name", "number", "same"] },
+    { "en": "Yes, we found it on the counter.", "zh": "有，我們在櫃檯上撿到了。", "wrong": ["沒有，我們沒有看到。", "有，我們已經交給警察了。"], "gap": "found", "gapOptions": ["found", "phoned", "find"] },
+    { "en": "Can I see your ID?", "zh": "可以看一下你的證件嗎？", "wrong": ["可以看一下你的卡嗎？", "可以看一下收據嗎？"], "gap": "see", "gapOptions": ["see", "say", "keep"] }
+  ],
+  "answers": [
+    { "cue": "結帳時：問能不能刷卡。", "short": "Card, okay?", "full": "Do you accept credit cards?" },
+    { "cue": "問刷卡有沒有手續費。", "short": "Any fee?", "full": "Is there a fee?" },
+    { "cue": "回到店裡：說你的信用卡不見了。", "short": "I lost my card.", "full": "I lost my credit card." },
+    { "cue": "說你可能把卡忘在這裡了。", "short": "I left it here.", "full": "I think I left it here." },
+    { "cue": "說你大概一個小時前來過。", "short": "One hour ago.", "full": "I was here one hour ago." },
+    { "cue": "問他們有沒有撿到。", "short": "Did you find it?", "full": "Did you find a credit card?" }
+  ],
+  "dialogue": [
+    { "who": "you", "en": "Excuse me. I was here one hour ago.", "short": "I was here before.", "zh": "不好意思，我一個小時前來過這裡。" },
+    { "who": "staff", "en": "Yes, I remember you. How can I help?", "zh": "對，我記得你。怎麼了嗎？" },
+    { "who": "you", "en": "I lost my credit card. I think I left it here.", "short": "I lost my card.", "zh": "我的信用卡不見了，我想我把它忘在這裡了。" },
+    { "who": "staff", "en": "Oh no. Let me check. What color is the card?", "zh": "糟糕。我找一下。卡片是什麼顏色？" },
+    { "who": "you", "en": "It's a blue card.", "short": "Blue.", "zh": "是一張藍色的卡。" },
+    { "who": "staff", "en": "Yes, we found it on the counter. Can I see your ID?", "zh": "有，我們在櫃檯上撿到了。可以看一下你的證件嗎？" },
+    { "who": "you", "en": "Sure. Here is my passport.", "short": "Here you are.", "zh": "好。這是我的護照。" },
+    { "who": "staff", "en": "Thank you. Here is your card. Please be careful next time.", "zh": "謝謝。這是你的卡，下次要小心喔。" },
+    { "who": "you", "en": "Thank you so much!", "short": "Thank you.", "zh": "太感謝你了！" }
+  ],
+  "reading": {
+    "style": "sign",
+    "intro": "收銀台旁邊的告示：收哪些付款方式、刷卡有什麼條件，還有東西掉了要找誰。",
+    "title": "Payment",
+    "blocks": [
+      { "t": "heading", "text": "We accept" },
+      {
+        "t": "list",
+        "items": [
+          "Cash (Philippine peso)",
+          "Visa / Mastercard — minimum purchase ₱500",
+          "GCash"
+        ]
+      },
+      { "t": "note", "text": "A 3% service fee is added for card payments. Please check your card and receipt before leaving the counter." },
+      { "t": "heading", "text": "Lost and found" },
+      { "t": "text", "text": "Lost something? Ask our staff. Found items are kept at the cashier for 30 days. Please bring a valid ID." }
+    ],
+    "glossary": [
+      { "en": "accept", "zh": "接受（收）" },
+      { "en": "minimum purchase", "zh": "最低消費" },
+      { "en": "service fee", "zh": "手續費" },
+      { "en": "card payment", "zh": "刷卡付款" },
+      { "en": "lost and found", "zh": "失物招領" },
+      { "en": "found items", "zh": "撿到的物品" },
+      { "en": "cashier", "zh": "收銀台" },
+      { "en": "valid ID", "zh": "有效的證件" }
+    ],
+    "questions": [
+      { "q": "刷卡最少要買多少錢？", "options": ["₱300", "₱500", "沒有限制"], "answer": 1 },
+      { "q": "刷卡買 ₱1,000 的東西，手續費是多少？", "options": ["₱3", "₱30", "₱300"], "answer": 1 },
+      { "q": "撿到的東西會保管多久？", "options": ["3 天", "30 天", "一年"], "answer": 1 },
+      { "q": "要領回掉的東西，要帶什麼？", "options": ["收據", "有效的證件", "現金"], "answer": 1 }
+    ]
+  },
+  "ai": {
+    "role": "a souvenir shop cashier in Boracay",
+    "setting": "The traveler paid at this shop by credit card about an hour ago and has come back because the card is missing. The shop did find a card on the counter and must confirm it belongs to the traveler before returning it.",
+    "goals": [
+      { "id": "lost", "zh": "說出你的信用卡不見了" },
+      { "id": "left", "zh": "說你可能忘在這裡了" },
+      { "id": "when", "zh": "說你什麼時候來過" },
+      { "id": "id", "zh": "出示證件，拿回卡片" }
+    ]
+  }
+}

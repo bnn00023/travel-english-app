@@ -14,6 +14,11 @@ const FOREIGN_CACHE = "gym3-v1";
 const STALE_OWN_CACHE = "te-stale";
 const FOREIGN_STORAGE_KEY = "gym.token";
 const STAGE_IDS = ["words", "frames", "listen", "answers", "dialogue", "reading"];
+const TAB_COUNT = 4;
+const LONG_AGO = "2000-01-01";
+const SEEDED_DUE_CARDS = ["airport-baggage:words:0", "survival:listen:1", "hotel-dining:answers:2", "shop-price:frames:0"];
+const SEEDED_STALE_CARDS = ["airport-baggage:words:999", "removed-unit:words:0", "survival:unknown:0"];
+const NOT_YET_DUE_CARD = { id: "tour-sunset:words:1", due: "2999-01-01" };
 const MAX_STEPS = 200;
 const STUCK_TIMEOUT_MS = 5000;
 const LEAKED_VALUE = /\[object |\bundefined\b|\bnull\b|\bNaN\b/;
@@ -135,6 +140,26 @@ async function speakInto(page, panel, heard) {
   await panel.locator(".verdict").waitFor();
 }
 
+async function pickCorrect(page, correctLabels) {
+  const options = page.locator(".mcq:not([data-answered])").first().locator('[data-act="option"]');
+  const labels = await options.allInnerTexts();
+  const position = labels.findIndex(label => correctLabels.includes(label));
+  assert.ok(position >= 0, `找不到正解，選項是：${labels.join(" / ")}`);
+  await options.nth(position).click();
+  assert.equal(await page.locator(".option.wrong").count(), 0, "選正解不應該標紅");
+}
+
+async function listenAnswers(cardIds) {
+  const labels = [];
+  for (const cardId of cardIds) {
+    const [unitId, kind, index] = cardId.split(":");
+    if (kind !== "listen") continue;
+    const unit = JSON.parse(await readFile(join(root, "content", "units", `${unitId}.json`), "utf8"));
+    labels.push(unit.listen[index].zh, unit.listen[index].gap);
+  }
+  return labels;
+}
+
 async function assertCleanText(page) {
   const text = await page.locator("#view").innerText();
   const leak = LEAKED_VALUE.exec(text);
@@ -194,6 +219,85 @@ async function checkWrongChoice(page, base, unit) {
   await question.locator('[data-act="option"]').filter({ hasText: unit.listen[0].wrong[0] }).click();
   assert.equal(await question.locator(".option.wrong").count(), 1, "選錯的選項應該標紅");
   assert.equal(await question.locator(".option.right").innerText(), unit.listen[0].zh, "正解應該標綠");
+}
+
+async function checkPhonics(page, base) {
+  const { lessons } = JSON.parse(await readFile(join(root, "content", "phonics.json"), "utf8"));
+  await open(page, base, "#/phonics");
+  assert.equal(await page.locator(".stage-row").count(), lessons.length, "發音課清單應該列出每一課");
+  for (const lesson of lessons) {
+    await open(page, base, `#/phonics/${lesson.id}`);
+    await driveStage(page);
+    const saved = await page.evaluate(id => JSON.parse(localStorage.getItem("te.progress"))?.phonics?.[id], lesson.id);
+    assert.equal(saved?.total, lesson.pairs.length + lesson.say.length, `${lesson.id} 的滿分應該是聽辨加跟唸的題數`);
+  }
+  await open(page, base, `#/phonics/${lessons[0].id}`);
+  await page.locator('[data-act="next"]').click();
+  const card = page.locator(".card[data-spoken]");
+  const spoken = await card.getAttribute("data-spoken");
+  const heardLast = await page.evaluate(() => window.speechSynthesis.spoken.at(-1));
+  assert.equal(heardLast, spoken, "聽辨題播放的字應該就是要選的那個字");
+  const other = [lessons[0].pairs[0].a, lessons[0].pairs[0].b].find(choice => choice !== spoken);
+  await card.locator('[data-act="option"]').getByText(other, { exact: true }).click();
+  assert.equal(await card.locator(".option.wrong").innerText(), other, "選到沒唸的那個字應該標紅");
+  assert.equal(await card.locator(".option.right").innerText(), spoken, "唸的那個字應該標綠");
+  return lessons.length;
+}
+
+async function checkReview(page, base, missedCardIds) {
+  const today = await page.evaluate(() => {
+    const now = new Date();
+    const pad = number => String(number).padStart(2, "0");
+    return `${now.getFullYear()}-${pad(now.getMonth() + 1)}-${pad(now.getDate())}`;
+  });
+  const real = await page.evaluate(() => JSON.parse(localStorage.getItem("te.cards")));
+  for (const cardId of missedCardIds) {
+    assert.equal(real[cardId].box, 1, `${cardId} 第一次答錯應該留在第一盒`);
+    assert.equal(real[cardId].due, today, `${cardId} 第一次答錯應該當天就到期`);
+  }
+  const waiting = Object.values(real).filter(card => card.due > today);
+  assert.ok(waiting.length > 0 && waiting.every(card => card.box === 1), "第一次答對的卡片應該進第一盒、隔天才到期");
+
+  await page.evaluate(
+    ([dueIds, staleIds, due, later]) => {
+      const cards = { [later.id]: { box: 1, due: later.due } };
+      for (const cardId of [...dueIds, ...staleIds]) cards[cardId] = { box: 2, due };
+      localStorage.setItem("te.cards", JSON.stringify(cards));
+    },
+    [SEEDED_DUE_CARDS, SEEDED_STALE_CARDS, LONG_AGO, NOT_YET_DUE_CARD],
+  );
+  await open(page, base, "#/");
+  assert.equal(await page.locator(".quick-card").count(), 3, "首頁應該有複習、發音、句型表三個入口");
+  assert.equal(await page.locator(".quick-card.due").count(), 1, "有到期的卡片時首頁要標出來");
+  await open(page, base, "#/review");
+  assert.equal(await page.locator(".count").innerText(), `1 / ${SEEDED_DUE_CARDS.length}`, "只出還存在、而且已到期的卡片");
+  const correctLabels = await listenAnswers(SEEDED_DUE_CARDS);
+  while (!(await page.locator("[data-finish]").count())) {
+    const panel = page.locator(".say-panel");
+    if (await panel.count()) await speakInto(page, panel, await panel.getAttribute("data-target"));
+    while (await page.locator(".mcq:not([data-answered])").count()) await pickCorrect(page, correctLabels);
+    await page.locator('[data-act="next"]').click();
+  }
+  const cards = await page.evaluate(() => JSON.parse(localStorage.getItem("te.cards")));
+  for (const cardId of SEEDED_DUE_CARDS) {
+    assert.equal(cards[cardId].box, 3, `${cardId} 答對後應該往後一盒`);
+    assert.ok(cards[cardId].due > today, `${cardId} 答對後應該排到之後`);
+  }
+  for (const cardId of SEEDED_STALE_CARDS) assert.equal(cards[cardId], undefined, `${cardId} 對不到內容，應該被清掉`);
+  assert.deepEqual(cards[NOT_YET_DUE_CARD.id], { box: 1, due: NOT_YET_DUE_CARD.due }, "還沒到期的卡片不應該被動到");
+  await page.locator('nav.tabs a[href="#/review"]').click();
+  await page.locator("[data-empty]").waitFor();
+  await open(page, base, "#/");
+  assert.equal(await page.locator(".quick-card.due").count(), 0, "複習完首頁不應該再標到期");
+}
+
+async function checkFrames(page, base, unitCount) {
+  await open(page, base, "#/frames");
+  await assertCleanText(page);
+  const groups = await page.locator(".frame-card").count();
+  const examples = await page.locator(".frame-card .chip").count();
+  assert.ok(groups > unitCount, "句型表應該整理出各單元的句型");
+  assert.ok(examples > groups, "同一個句型應該收進多個例句");
 }
 
 async function checkSettings(page, base) {
@@ -263,16 +367,20 @@ async function main() {
     await open(page, base, "#/");
     await assertCleanText(page);
     assert.equal(await page.locator(".badge.done").count(), unitIds.length, "首頁應該顯示每個單元都完成");
+    assert.equal(await page.locator("nav.tabs a").count(), TAB_COUNT);
     assert.ok((await page.evaluate(() => window.speechSynthesis.spoken.length)) > 0, "聽力與對話應該有播放語音");
 
     const firstUnit = JSON.parse(await readFile(join(root, "content", "units", `${unitIds[0]}.json`), "utf8"));
     await checkSayFeedback(page, base, firstUnit.id);
     await checkWrongChoice(page, base, firstUnit);
+    const lessonCount = await checkPhonics(page, base);
+    await checkReview(page, base, [`${firstUnit.id}:words:0`, `${firstUnit.id}:listen:0`]);
+    await checkFrames(page, base, unitIds.length);
     await checkOffline(context, page, base, unitIds[unitIds.length - 1]);
     await checkSettings(page, base);
 
     assert.deepEqual(failures, [], "瀏覽器不應該有錯誤訊息");
-    console.log(`smoke: ${unitIds.length} 個單元 × ${STAGE_IDS.length} 關全部走完，離線、快取隔離、設定頁通過`);
+    console.log(`smoke: ${unitIds.length} 個單元 × ${STAGE_IDS.length} 關、${lessonCount} 課發音全部走完；複習、句型表、離線、快取隔離、設定頁通過`);
   } finally {
     await browser.close();
     server.close();

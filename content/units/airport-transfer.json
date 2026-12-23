@@ -1,0 +1,101 @@
+{
+  "id": "airport-transfer",
+  "title": "轉機到卡提克蘭",
+  "titleEn": "Connecting flight",
+  "intro": "你在馬尼拉下飛機，要轉國內線到卡提克蘭（長灘島的機場）。要問行李要不要自己領、去哪一個航廈、怎麼過去。",
+  "words": [
+    { "en": "transfer", "zh": "轉機、轉乘", "syl": ["trans", "fer"], "stress": 0, "tip": "當名詞時重音在前面的 TRANS。fer 輕輕唸，舌頭往後捲。" },
+    { "en": "connecting", "zh": "轉接的（connecting flight 轉機航班）", "syl": ["con", "nect", "ing"], "stress": 1, "tip": "重音在中間的 NECT。開頭的 con 輕輕唸成「kun」。" },
+    { "en": "terminal", "zh": "航廈", "syl": ["ter", "mi", "nal"], "stress": 0, "tip": "重音在最前面的 TER，er 要捲舌。後面兩個音節輕輕帶過。" },
+    { "en": "domestic", "zh": "國內的", "syl": ["do", "mes", "tic"], "stress": 1, "tip": "重音在 MES，e 是短音「ㄝ」。" },
+    { "en": "international", "zh": "國際的", "syl": ["in", "ter", "na", "tion", "al"], "stress": 2, "tip": "重音在 NA。-tion 唸「shun」，不要照字面唸成 ti-on。" },
+    { "en": "boarding pass", "zh": "登機證", "syl": ["board", "ing", " ", "pass"], "stress": 0, "tip": "pass 的 a 是短音，嘴巴張大。字尾 ss 只發一個 s。" },
+    { "en": "check in", "zh": "報到", "syl": ["check", " ", "in"], "stress": 0, "tip": "ch 像「ㄑ」，ck 只發一個 k。兩個字連起來唸像 che-kin。" },
+    { "en": "shuttle", "zh": "接駁車", "syl": ["shut", "tle"], "stress": 0, "tip": "sh 嘴巴嘟起來送氣。字尾 -tle 唸輕輕的「tl」，像 little 的尾巴。" }
+  ],
+  "frames": [
+    { "frame": "I'm going to ___.", "frameZh": "我要去＿＿。", "en": "I'm going to Boracay.", "zh": "我要去長灘島。" },
+    { "frame": "Where is ___?", "frameZh": "＿＿在哪裡？", "en": "Where is the transfer desk?", "zh": "轉機櫃檯在哪裡？" },
+    { "frame": "Do I need to ___?", "frameZh": "我需要＿＿嗎？", "en": "Do I need to check in again?", "zh": "我需要重新報到嗎？" },
+    { "frame": "Which ___ is it?", "frameZh": "是哪一個＿＿？", "en": "Which terminal is it?", "zh": "是哪一個航廈？" },
+    { "frame": "How do I get to ___?", "frameZh": "我要怎麼去＿＿？", "en": "How do I get to terminal four?", "zh": "我要怎麼去第四航廈？" },
+    { "frame": "Is there ___?", "frameZh": "有＿＿嗎？", "en": "Is there a shuttle bus?", "zh": "有接駁車嗎？" }
+  ],
+  "listen": [
+    { "en": "Where are you flying to?", "zh": "你要飛去哪裡？", "wrong": ["你從哪裡飛來的？", "你什麼時候要飛？"], "gap": "flying", "gapOptions": ["flying", "trying", "finding"] },
+    { "en": "You need to pick up your bag first.", "zh": "你要先領你的行李。", "wrong": ["你的行李會直接送到。", "你要先加買行李重量。"], "gap": "first", "gapOptions": ["first", "fast", "last"] },
+    { "en": "Then check in again at the domestic counter.", "zh": "然後到國內線櫃檯重新報到。", "wrong": ["然後到國際線櫃檯領登機證。", "然後直接去登機門。"], "gap": "again", "gapOptions": ["again", "ahead", "alone"] },
+    { "en": "Your flight leaves from terminal four.", "zh": "你的班機從第四航廈出發。", "wrong": ["你的班機四點出發。", "你的班機在四號登機門。"], "gap": "terminal", "gapOptions": ["terminal", "tunnel", "table"] },
+    { "en": "Take the shuttle bus outside.", "zh": "到外面搭接駁車。", "wrong": ["到外面搭計程車。", "接駁車在樓上。"], "gap": "outside", "gapOptions": ["outside", "upstairs", "inside"] },
+    { "en": "It takes about fifteen minutes.", "zh": "大約要十五分鐘。", "wrong": ["大約要五十分鐘。", "十五分鐘後出發。"], "gap": "fifteen", "gapOptions": ["fifteen", "fifty", "five"] },
+    { "en": "Boarding closes thirty minutes before departure.", "zh": "登機門在起飛前三十分鐘關閉。", "wrong": ["起飛前三十分鐘才開始登機。", "起飛後三十分鐘關閉。"], "gap": "before", "gapOptions": ["before", "after", "behind"] }
+  ],
+  "answers": [
+    { "cue": "告訴地勤：你要轉機去長灘島。", "short": "Transfer to Boracay.", "full": "I have a connecting flight to Boracay." },
+    { "cue": "問轉機櫃檯在哪裡。", "short": "Where is the desk?", "full": "Where is the transfer desk?" },
+    { "cue": "問行李要不要自己領。", "short": "Do I pick up my bag?", "full": "Do I need to pick up my bag?" },
+    { "cue": "問要去哪一個航廈。", "short": "Which terminal?", "full": "Which terminal is it?" },
+    { "cue": "問有沒有接駁車。", "short": "Is there a bus?", "full": "Is there a shuttle bus?" },
+    { "cue": "問過去要多久。", "short": "How long?", "full": "How long does it take?" }
+  ],
+  "dialogue": [
+    { "who": "you", "en": "Excuse me. I have a connecting flight to Boracay.", "short": "Excuse me. Transfer to Boracay.", "zh": "不好意思，我要轉機去長灘島。" },
+    { "who": "staff", "en": "Okay. Can I see your boarding pass?", "zh": "好的。可以看一下你的登機證嗎？" },
+    { "who": "you", "en": "Yes. Here you are.", "short": "Here you are.", "zh": "好，給你。" },
+    { "who": "staff", "en": "You need to pick up your bag first, then check in again at the domestic counter.", "zh": "你要先領行李，再到國內線櫃檯重新報到。" },
+    { "who": "you", "en": "Which terminal is it?", "short": "Which terminal?", "zh": "是哪一個航廈？" },
+    { "who": "staff", "en": "Terminal four. Take the shuttle bus outside.", "zh": "第四航廈。到外面搭接駁車。" },
+    { "who": "you", "en": "How long does it take?", "short": "How long?", "zh": "要多久？" },
+    { "who": "staff", "en": "About fifteen minutes. Your flight boards at five p.m.", "zh": "大約十五分鐘。你的班機下午五點登機。" },
+    { "who": "you", "en": "Where is the shuttle bus?", "short": "Where is the bus?", "zh": "接駁車在哪裡？" },
+    { "who": "staff", "en": "Go out this door and turn left. It's free.", "zh": "從這個門出去左轉。免費的。" },
+    { "who": "you", "en": "Thank you for your help.", "short": "Thank you.", "zh": "謝謝你的幫忙。" }
+  ],
+  "reading": {
+    "style": "form",
+    "intro": "重新報到後會拿到國內線的登機證。上面有兩個時間，別看錯。",
+    "title": "Boarding Pass",
+    "blocks": [
+      {
+        "t": "rows",
+        "rows": [
+          ["Passenger", "WANG / ALEX MR"],
+          ["From", "Manila (MNL) Terminal 4"],
+          ["To", "Caticlan (MPH)"],
+          ["Flight", "ZZ 204"],
+          ["Date", "14 DEC"],
+          ["Boarding time", "16:30"],
+          ["Departure", "17:10"],
+          ["Gate", "12"],
+          ["Seat", "8A"]
+        ]
+      },
+      { "t": "note", "text": "Gate closes 30 minutes before departure. Hand baggage: 1 piece, max 7 kg. Please have your ID ready." }
+    ],
+    "glossary": [
+      { "en": "boarding time", "zh": "登機時間" },
+      { "en": "departure", "zh": "出發（起飛）時間" },
+      { "en": "gate", "zh": "登機門" },
+      { "en": "seat", "zh": "座位" },
+      { "en": "hand baggage", "zh": "手提行李" },
+      { "en": "piece", "zh": "件" },
+      { "en": "ID", "zh": "身分證件（護照）" }
+    ],
+    "questions": [
+      { "q": "幾點開始登機？", "options": ["16:30", "17:10", "16:40"], "answer": 0 },
+      { "q": "登機門最晚幾點關？", "options": ["16:30", "16:40", "17:10"], "answer": 1 },
+      { "q": "手提行李最多可以帶幾公斤？", "options": ["5 kg", "7 kg", "10 kg"], "answer": 1 },
+      { "q": "你的座位是哪一個？", "options": ["12", "8A", "ZZ 204"], "answer": 1 }
+    ]
+  },
+  "ai": {
+    "role": "an airline transfer desk agent at Manila airport",
+    "setting": "The traveler just landed on an international flight and must transfer to a domestic flight to Caticlan (the airport for Boracay), which leaves from another terminal.",
+    "goals": [
+      { "id": "say", "zh": "說出你要轉機去長灘島" },
+      { "id": "bag", "zh": "問行李要不要自己領" },
+      { "id": "terminal", "zh": "問要去哪一個航廈" },
+      { "id": "how", "zh": "問怎麼過去或要多久" }
+    ]
+  }
+}

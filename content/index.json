@@ -11,7 +11,38 @@
       "id": "airport",
       "title": "機場",
       "units": [
+        { "id": "airport-delay", "title": "班機延誤", "titleEn": "Flight delay" },
+        { "id": "airport-transfer", "title": "轉機到卡提克蘭", "titleEn": "Connecting flight" },
         { "id": "airport-baggage", "title": "行李沒到", "titleEn": "Lost baggage" }
+      ]
+    },
+    {
+      "id": "hotel",
+      "title": "飯店",
+      "units": [
+        { "id": "hotel-checkin", "title": "入住", "titleEn": "Check-in" },
+        { "id": "hotel-deposit", "title": "押金與信用卡", "titleEn": "Deposit and credit card" },
+        { "id": "hotel-dining", "title": "點餐記房帳", "titleEn": "Order and charge to room" },
+        { "id": "hotel-laundry", "title": "送洗衣物", "titleEn": "Laundry" },
+        { "id": "hotel-checkout", "title": "退房", "titleEn": "Check-out" }
+      ]
+    },
+    {
+      "id": "shop",
+      "title": "紀念品店",
+      "units": [
+        { "id": "shop-price", "title": "問價格與殺價", "titleEn": "Prices and bargaining" },
+        { "id": "shop-card", "title": "刷卡與找回信用卡", "titleEn": "Paying by card, finding a lost card" }
+      ]
+    },
+    {
+      "id": "tour",
+      "title": "KKday 活動",
+      "units": [
+        { "id": "tour-transfer", "title": "機場接送（車＋船）", "titleEn": "Airport transfer" },
+        { "id": "tour-island", "title": "跳島與浮潛", "titleEn": "Island hopping" },
+        { "id": "tour-water", "title": "拖曳傘與香蕉船", "titleEn": "Parasailing and banana boat" },
+        { "id": "tour-sunset", "title": "日落風帆船", "titleEn": "Sunset sailing" }
       ]
     }
   ]

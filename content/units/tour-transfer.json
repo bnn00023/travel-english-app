@@ -1,0 +1,104 @@
+{
+  "id": "tour-transfer",
+  "title": "機場接送（車＋船）",
+  "titleEn": "Airport transfer",
+  "intro": "你在 KKday 訂了卡提克蘭機場到飯店的接送。出機場找舉牌的人，先搭車到碼頭，坐船到長灘島，再搭車到飯店。要會說你有訂位、給對方看憑證、問費用有沒有包含。",
+  "words": [
+    { "en": "voucher", "zh": "憑證", "syl": ["vouch", "er"], "stress": 0, "tip": "ou 唸「ㄠ」。v 要用上排牙齒輕碰下唇，不要唸成 w。" },
+    { "en": "booking", "zh": "預訂", "syl": ["book", "ing"], "stress": 0, "tip": "oo 在這裡是短音，輕輕的「ㄨ」，不要拉長。" },
+    { "en": "driver", "zh": "司機", "syl": ["driv", "er"], "stress": 0, "tip": "dr 連著唸。i 唸「愛」。" },
+    { "en": "port", "zh": "碼頭、港口", "syl": ["port"], "stress": 0, "tip": "or 先圓唇再捲舌。jetty port 就是搭船的碼頭。" },
+    { "en": "boat", "zh": "船", "syl": ["boat"], "stress": 0, "tip": "oa 唸長音「ㄡ」。字尾的 t 輕輕發出來。" },
+    { "en": "life jacket", "zh": "救生衣", "syl": ["life", " ", "jack", "et"], "stress": 0, "tip": "life 的 i 唸「愛」。jacket 的重音在 JACK。" },
+    { "en": "included", "zh": "已經包含", "syl": ["in", "clud", "ed"], "stress": 1, "tip": "重音在中間的 CLUD。這個字的 -ed 要多唸一個音節「id」。" },
+    { "en": "environmental fee", "zh": "環境稅", "syl": ["en", "vi", "ron", "men", "tal", " ", "fee"], "stress": 3, "tip": "很長的字，慢慢唸：en-vi-ron-MEN-tal，重音在 MEN。" }
+  ],
+  "frames": [
+    { "frame": "I have a booking with ___.", "frameZh": "我有在＿＿訂位。", "en": "I have a booking with KKday.", "zh": "我有在 KKday 訂位。" },
+    { "frame": "Here is ___.", "frameZh": "這是＿＿。", "en": "Here is my voucher.", "zh": "這是我的憑證。" },
+    { "frame": "Where is ___?", "frameZh": "＿＿在哪裡？", "en": "Where is the boat?", "zh": "船在哪裡？" },
+    { "frame": "Is ___ included?", "frameZh": "＿＿有包含嗎？", "en": "Is the boat ticket included?", "zh": "船票有包含嗎？" },
+    { "frame": "How long is ___?", "frameZh": "＿＿要多久？", "en": "How long is the boat ride?", "zh": "船要坐多久？" },
+    { "frame": "My hotel is at ___.", "frameZh": "我的飯店在＿＿。", "en": "My hotel is at Station 2.", "zh": "我的飯店在 Station 2。" }
+  ],
+  "listen": [
+    { "en": "May I have your name, please?", "zh": "請問你的名字是？", "wrong": ["請問你的房號是？", "請問你們幾位？"], "gap": "name", "gapOptions": ["name", "same", "game"] },
+    { "en": "How many people are in your group?", "zh": "你們一行有幾個人？", "wrong": ["你們有幾件行李？", "你們要住幾天？"], "gap": "people", "gapOptions": ["people", "pieces", "places"] },
+    { "en": "Please follow me to the van.", "zh": "請跟我到車子那邊。", "wrong": ["請在這裡等車。", "請把行李放在這裡。"], "gap": "follow", "gapOptions": ["follow", "call", "find"] },
+    { "en": "The boat ride takes about ten minutes.", "zh": "船程大約十分鐘。", "wrong": ["車程大約十分鐘。", "十分鐘後開船。"], "gap": "boat", "gapOptions": ["boat", "bus", "both"] },
+    { "en": "Please put on your life jacket.", "zh": "請穿上救生衣。", "wrong": ["請拿好你的行李。", "請繫好安全帶。"], "gap": "jacket", "gapOptions": ["jacket", "pocket", "ticket"] },
+    { "en": "The fees are included in your booking.", "zh": "這些費用已經包含在你的預訂裡。", "wrong": ["這些費用要另外付現金。", "你的預訂已經取消了。"], "gap": "included", "gapOptions": ["included", "increased", "invited"] },
+    { "en": "Our staff will meet you on the other side.", "zh": "我們的工作人員會在對岸等你。", "wrong": ["你要自己在對岸叫車。", "工作人員會跟你一起搭船。"], "gap": "other", "gapOptions": ["other", "under", "outer"] }
+  ],
+  "answers": [
+    { "cue": "出機場看到舉牌的人：說你有在 KKday 訂位。", "short": "I have a booking.", "full": "I have a booking with KKday." },
+    { "cue": "把憑證給對方看。", "short": "Here you are.", "full": "Here is my voucher." },
+    { "cue": "說你們有兩個人。", "short": "Two people.", "full": "We are two people." },
+    { "cue": "問船票和環境稅有沒有包含。", "short": "Is it included?", "full": "Are the fees included?" },
+    { "cue": "問船要坐多久。", "short": "How long?", "full": "How long is the boat ride?" },
+    { "cue": "告訴司機：你的飯店在 Station 2。", "short": "Station 2, please.", "full": "My hotel is at Station 2." }
+  ],
+  "dialogue": [
+    { "who": "staff", "en": "Hello! Welcome to Caticlan. Do you have a booking?", "zh": "哈囉！歡迎來到卡提克蘭。你有訂位嗎？" },
+    { "who": "you", "en": "Yes. I have a booking with KKday.", "short": "Yes. I have a booking.", "zh": "有，我有在 KKday 訂位。" },
+    { "who": "staff", "en": "May I see your voucher, please?", "zh": "可以看一下你的憑證嗎？" },
+    { "who": "you", "en": "Here is my voucher.", "short": "Here you are.", "zh": "這是我的憑證。" },
+    { "who": "staff", "en": "Thank you. How many people are in your group?", "zh": "謝謝。你們一行有幾個人？" },
+    { "who": "you", "en": "We are two people.", "short": "Two people.", "zh": "我們兩個人。" },
+    { "who": "staff", "en": "Okay. Please follow me to the van. We go to the port first.", "zh": "好的。請跟我到車子那邊，我們先去碼頭。" },
+    { "who": "you", "en": "Are the fees included?", "short": "Is it included?", "zh": "那些費用有包含嗎？" },
+    { "who": "staff", "en": "Yes. The boat ticket and the fees are included. The boat ride takes about ten minutes.", "zh": "有，船票和各項費用都包含了。船程大約十分鐘。" },
+    { "who": "you", "en": "Okay. My hotel is at Station 2.", "short": "Station 2, please.", "zh": "好。我的飯店在 Station 2。" },
+    { "who": "staff", "en": "No problem. Our staff will meet you on the other side and take you to your hotel.", "zh": "沒問題。我們的工作人員會在對岸等你，再送你到飯店。" },
+    { "who": "you", "en": "Great. Thank you.", "short": "Thank you.", "zh": "太好了，謝謝。" }
+  ],
+  "reading": {
+    "style": "form",
+    "intro": "KKday 訂單的電子憑證。出發前先看集合地點，還有哪些費用不用再付。",
+    "title": "Booking Voucher",
+    "blocks": [
+      {
+        "t": "rows",
+        "rows": [
+          ["Activity", "Caticlan Airport to Boracay hotel transfer (shared)"],
+          ["Booking no.", "KK12345678"],
+          ["Date", "14 DEC"],
+          ["Guests", "2 adults"],
+          ["Flight", "ZZ 204 · arrives 18:10"],
+          ["Meeting point", "Arrival exit — look for your name on a sign"],
+          ["Drop-off", "Hotel lobby, Station 2"]
+        ]
+      },
+      { "t": "heading", "text": "Included" },
+      { "t": "list", "items": ["Van to the port", "Boat ticket", "Terminal fee and environmental fee", "Van or e-trike to your hotel"] },
+      { "t": "heading", "text": "Not included" },
+      { "t": "list", "items": ["Tips", "Extra luggage (more than 1 bag per person)"] },
+      { "t": "note", "text": "Please show this voucher on your phone. If your flight is delayed, message us in the app. The driver waits up to 60 minutes after landing." }
+    ],
+    "glossary": [
+      { "en": "shared", "zh": "共乘（跟別的旅客一起）" },
+      { "en": "meeting point", "zh": "集合地點" },
+      { "en": "arrival exit", "zh": "入境出口" },
+      { "en": "drop-off", "zh": "下車地點" },
+      { "en": "included", "zh": "已經包含" },
+      { "en": "tips", "zh": "小費" },
+      { "en": "landing", "zh": "降落" }
+    ],
+    "questions": [
+      { "q": "要在哪裡找接你的人？", "options": ["行李轉盤旁邊", "入境出口", "碼頭"], "answer": 1 },
+      { "q": "哪一項沒有包含在費用裡？", "options": ["船票", "環境稅", "小費"], "answer": 2 },
+      { "q": "班機延誤的話要怎麼做？", "options": ["在 app 裡傳訊息通知", "直接取消訂單", "自己搭車去碼頭"], "answer": 0 },
+      { "q": "飛機降落後，司機最多等多久？", "options": ["30 分鐘", "60 分鐘", "2 小時"], "answer": 1 }
+    ]
+  },
+  "ai": {
+    "role": "a transfer service greeter holding a name sign at the Caticlan airport exit",
+    "setting": "The traveler booked a shared airport-to-hotel transfer (van, boat, then van) on KKday for two people. Their hotel is at Station 2 in Boracay. The boat ticket, terminal fee and environmental fee are included.",
+    "goals": [
+      { "id": "booking", "zh": "說你有在 KKday 訂位" },
+      { "id": "people", "zh": "說你們有幾個人" },
+      { "id": "included", "zh": "問費用有沒有包含" },
+      { "id": "hotel", "zh": "說出飯店在哪裡" }
+    ]
+  }
+}

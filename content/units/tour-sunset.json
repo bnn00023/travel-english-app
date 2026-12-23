@@ -1,0 +1,108 @@
+{
+  "id": "tour-sunset",
+  "title": "日落風帆船",
+  "titleEn": "Sunset sailing",
+  "intro": "傍晚搭長灘島傳統的風帆船（Paraw）看夕陽。要在沙灘上找到工作人員報到、問幾點出發，上船後要聽懂坐哪裡，還要知道東西會不會濕。",
+  "words": [
+    { "en": "sunset", "zh": "日落、夕陽", "syl": ["sun", "set"], "stress": 0, "tip": "u 是短音，像輕輕的「ㄚ」。重音在前面的 SUN。" },
+    { "en": "sailboat", "zh": "帆船", "syl": ["sail", "boat"], "stress": 0, "tip": "ai 唸「ㄟ」，oa 唸「ㄡ」。" },
+    { "en": "beach", "zh": "沙灘", "syl": ["beach"], "stress": 0, "tip": "ea 是長長的「ㄧ」，一定要拉長，嘴角往兩邊拉。" },
+    { "en": "net", "zh": "網子（船兩側的網狀座位）", "syl": ["net"], "stress": 0, "tip": "e 是短音「ㄝ」。字尾的 t 輕輕發出來。" },
+    { "en": "wet", "zh": "濕的", "syl": ["wet"], "stress": 0, "tip": "w 嘴巴嘟圓。e 是短音「ㄝ」。" },
+    { "en": "wind", "zh": "風", "syl": ["wind"], "stress": 0, "tip": "i 是短音。字尾 nd 要輕輕帶到。" },
+    { "en": "rope", "zh": "繩子", "syl": ["rope"], "stress": 0, "tip": "字尾的 e 不發音，它讓 o 唸成長音「ㄡ」。r 開頭要先把嘴巴圓起來。" },
+    { "en": "barefoot", "zh": "赤腳", "syl": ["bare", "foot"], "stress": 0, "tip": "bare 唸「ㄅㄝ」再捲舌。foot 的 oo 是短音。" }
+  ],
+  "frames": [
+    { "frame": "I have a booking for ___.", "frameZh": "我有訂＿＿。", "en": "I have a booking for sunset sailing.", "zh": "我有訂日落帆船。" },
+    { "frame": "What time do we ___?", "frameZh": "我們幾點＿＿？", "en": "What time do we leave?", "zh": "我們幾點出發？" },
+    { "frame": "Where should I ___?", "frameZh": "我應該＿＿哪裡？", "en": "Where should I sit?", "zh": "我應該坐哪裡？" },
+    { "frame": "Will I get ___?", "frameZh": "我會＿＿嗎？", "en": "Will I get wet?", "zh": "我會弄濕嗎？" },
+    { "frame": "Can I bring ___?", "frameZh": "我可以帶＿＿嗎？", "en": "Can I bring my phone?", "zh": "我可以帶手機嗎？" },
+    { "frame": "How long is ___?", "frameZh": "＿＿要多久？", "en": "How long is the ride?", "zh": "要坐多久？" }
+  ],
+  "listen": [
+    { "en": "Meet us on the beach at Station 1.", "zh": "請到 Station 1 的沙灘跟我們集合。", "wrong": ["請到 Station 1 的飯店大廳等。", "請到碼頭上船。"], "gap": "beach", "gapOptions": ["beach", "bridge", "bench"] },
+    { "en": "We leave at five fifteen.", "zh": "我們五點十五分出發。", "wrong": ["我們五點五十分出發。", "我們十五分鐘後回來。"], "gap": "fifteen", "gapOptions": ["fifteen", "fifty", "thirteen"] },
+    { "en": "Please take off your shoes.", "zh": "請把鞋子脫掉。", "wrong": ["請把鞋子穿好。", "請把包包放下。"], "gap": "shoes", "gapOptions": ["shoes", "shorts", "shirts"] },
+    { "en": "Sit on the net and hold the rope.", "zh": "坐在網子上，抓好繩子。", "wrong": ["站在網子上，不用抓繩子。", "坐在船裡面，不要動。"], "gap": "rope", "gapOptions": ["rope", "robe", "road"] },
+    { "en": "You will get a little wet.", "zh": "你會稍微弄濕。", "wrong": ["你完全不會濕。", "你要下水游泳。"], "gap": "wet", "gapOptions": ["wet", "wait", "west"] },
+    { "en": "The wind is strong today.", "zh": "今天風很大。", "wrong": ["今天沒有風。", "今天浪很小。"], "gap": "strong", "gapOptions": ["strong", "wrong", "long"] },
+    { "en": "The ride is about thirty minutes.", "zh": "船程大約三十分鐘。", "wrong": ["船程大約十三分鐘。", "三十分鐘後出發。"], "gap": "ride", "gapOptions": ["ride", "right", "road"] }
+  ],
+  "answers": [
+    { "cue": "在沙灘上找到工作人員：說你有訂日落帆船。", "short": "Sunset sailing, please.", "full": "I have a booking for sunset sailing." },
+    { "cue": "問幾點出發。", "short": "What time?", "full": "What time do we leave?" },
+    { "cue": "上船後：問你應該坐哪裡。", "short": "Where do I sit?", "full": "Where should I sit?" },
+    { "cue": "問會不會弄濕。", "short": "Is it wet?", "full": "Will I get wet?" },
+    { "cue": "問手機可不可以帶上船。", "short": "My phone, okay?", "full": "Can I bring my phone?" },
+    { "cue": "下船時：說很好玩，謝謝對方。", "short": "Great! Thank you.", "full": "It was great. Thank you!" }
+  ],
+  "dialogue": [
+    { "who": "you", "en": "Hi. I have a booking for sunset sailing.", "short": "Sunset sailing, please.", "zh": "嗨，我有訂日落帆船。" },
+    { "who": "staff", "en": "Welcome! May I see your voucher?", "zh": "歡迎！可以看一下你的憑證嗎？" },
+    { "who": "you", "en": "Here is my voucher.", "short": "Here you are.", "zh": "這是我的憑證。" },
+    { "who": "staff", "en": "Thank you. We leave at five fifteen. Please take off your shoes.", "zh": "謝謝。我們五點十五分出發。請把鞋子脫掉。" },
+    { "who": "you", "en": "Okay. Where should I sit?", "short": "Where do I sit?", "zh": "好。我應該坐哪裡？" },
+    { "who": "staff", "en": "Sit on the net and hold the rope.", "zh": "坐在網子上，抓好繩子。" },
+    { "who": "you", "en": "Will I get wet?", "short": "Is it wet?", "zh": "我會弄濕嗎？" },
+    { "who": "staff", "en": "Yes, you will get a little wet. The wind is strong today.", "zh": "會，會稍微弄濕。今天風很大。" },
+    { "who": "you", "en": "Can I bring my phone?", "short": "My phone, okay?", "zh": "我可以帶手機嗎？" },
+    { "who": "staff", "en": "Yes, but put it in this dry bag. The ride is about thirty minutes.", "zh": "可以，但請放進這個防水袋。船程大約三十分鐘。" },
+    { "who": "you", "en": "Great. Thank you!", "short": "Thank you!", "zh": "太好了，謝謝！" }
+  ],
+  "reading": {
+    "style": "form",
+    "intro": "KKday 的活動確認單。注意報到時間跟開船時間不一樣，還有下面的注意事項。",
+    "title": "Activity Confirmation",
+    "blocks": [
+      {
+        "t": "rows",
+        "rows": [
+          ["Activity", "Paraw sunset sailing (shared boat)"],
+          ["Date", "15 DEC"],
+          ["Check-in", "17:00 at the beachfront, Station 1"],
+          ["Sailing time", "17:15–17:45"],
+          ["Guests", "2 adults"],
+          ["Status", "Confirmed"]
+        ]
+      },
+      { "t": "heading", "text": "Good to know" },
+      {
+        "t": "list",
+        "items": [
+          "Please arrive 15 minutes early. The boat cannot wait for late guests.",
+          "You will get wet. Bring a towel and a waterproof bag.",
+          "Barefoot on board. Leave your shoes on the beach.",
+          "Free cancellation up to 24 hours before. Bad weather: we will rebook or refund."
+        ]
+      }
+    ],
+    "glossary": [
+      { "en": "shared boat", "zh": "共乘的船" },
+      { "en": "check-in", "zh": "報到" },
+      { "en": "beachfront", "zh": "沙灘前面" },
+      { "en": "confirmed", "zh": "已確認" },
+      { "en": "on board", "zh": "在船上" },
+      { "en": "barefoot", "zh": "赤腳" },
+      { "en": "free cancellation", "zh": "免費取消" },
+      { "en": "rebook", "zh": "改期" }
+    ],
+    "questions": [
+      { "q": "最晚幾點要到集合點報到？", "options": ["17:00", "17:15", "17:45"], "answer": 0 },
+      { "q": "船會在海上開多久？", "options": ["15 分鐘", "30 分鐘", "45 分鐘"], "answer": 1 },
+      { "q": "上船要穿鞋嗎？", "options": ["要穿鞋", "赤腳，鞋子留在沙灘上", "要穿拖鞋"], "answer": 1 },
+      { "q": "最晚什麼時候取消還是免費？", "options": ["出發前 24 小時", "出發前 1 小時", "不能取消"], "answer": 0 }
+    ]
+  },
+  "ai": {
+    "role": "a crew member of a paraw sailboat on White Beach in Boracay",
+    "setting": "The traveler booked a shared paraw sunset sailing on KKday for two people and is checking in on the beach at 5 p.m. The boat leaves at 5:15, guests sit on the side nets, and they will get a little wet.",
+    "goals": [
+      { "id": "booking", "zh": "說你有訂日落帆船" },
+      { "id": "time", "zh": "問幾點出發" },
+      { "id": "seat", "zh": "問你應該坐哪裡" },
+      { "id": "wet", "zh": "問會不會弄濕或能不能帶手機" }
+    ]
+  }
+}
