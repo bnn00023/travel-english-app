@@ -1,0 +1,101 @@
+{
+  "id": "airport-baggage",
+  "title": "行李沒到",
+  "titleEn": "Lost baggage",
+  "intro": "你到了卡提克蘭，行李轉盤停了，你的行李沒有出來。要去行李服務櫃檯報失，請對方把行李送到飯店。",
+  "words": [
+    { "en": "baggage", "zh": "行李", "syl": ["bag", "gage"], "stress": 0, "tip": "字尾 -age 唸輕輕的「ij」，不是 age（年紀）的音。luggage 也是同樣的唸法。" },
+    { "en": "missing", "zh": "不見了", "syl": ["miss", "ing"], "stress": 0, "tip": "i 是短音，嘴巴放鬆，不要拉成長長的「ㄧ」。" },
+    { "en": "claim", "zh": "領取（baggage claim 行李提領處）", "syl": ["claim"], "stress": 0, "tip": "ai 唸「ㄟ」，跟 delay 的 ay 是同一個音。" },
+    { "en": "tag", "zh": "行李條", "syl": ["tag"], "stress": 0, "tip": "a 是短音，嘴巴張大。字尾的 g 要輕輕發出來，不然會聽成別的字。" },
+    { "en": "suitcase", "zh": "行李箱", "syl": ["suit", "case"], "stress": 0, "tip": "ui 在這裡唸長長的「ㄨ」。case 字尾的 e 不發音，它讓 a 唸成「ㄟ」。" },
+    { "en": "deliver", "zh": "送達", "syl": ["de", "liv", "er"], "stress": 1, "tip": "重音在中間的 LIV。v 要用上排牙齒輕碰下唇，不要唸成 b。" },
+    { "en": "report", "zh": "報告、申報", "syl": ["re", "port"], "stress": 1, "tip": "or 先把嘴巴圓起來說「ㄛ」，再把舌頭往後捲。" },
+    { "en": "arrive", "zh": "抵達", "syl": ["a", "rrive"], "stress": 1, "tip": "開頭的 a 輕輕唸。字尾的 e 不發音，它讓 i 唸成「愛」。" }
+  ],
+  "frames": [
+    { "frame": "My ___ is missing.", "frameZh": "我的＿＿不見了。", "en": "My suitcase is missing.", "zh": "我的行李箱不見了。" },
+    { "frame": "Where is ___?", "frameZh": "＿＿在哪裡？", "en": "Where is baggage service?", "zh": "行李服務櫃檯在哪裡？" },
+    { "frame": "It is ___.", "frameZh": "它是＿＿。", "en": "It is a black suitcase.", "zh": "它是一個黑色的行李箱。" },
+    { "frame": "Can you ___?", "frameZh": "你可以＿＿嗎？", "en": "Can you deliver it to my hotel?", "zh": "你可以送到我的飯店嗎？" },
+    { "frame": "When will ___?", "frameZh": "＿＿什麼時候會？", "en": "When will it arrive?", "zh": "它什麼時候會到？" },
+    { "frame": "I'm staying at ___.", "frameZh": "我住在＿＿。", "en": "I'm staying at this hotel.", "zh": "我住在這間飯店。（把手機上的訂房給對方看）" }
+  ],
+  "listen": [
+    { "en": "Can I see your baggage tag?", "zh": "可以看一下你的行李條嗎？", "wrong": ["你的行李有幾件？", "你的行李有多重？"], "gap": "tag", "gapOptions": ["tag", "bag", "tax"] },
+    { "en": "What does your bag look like?", "zh": "你的行李長什麼樣子？", "wrong": ["你的行李裡面有什麼？", "你的行李放在哪裡？"], "gap": "look", "gapOptions": ["look", "lock", "like"] },
+    { "en": "Your bag is still in Manila.", "zh": "你的行李還在馬尼拉。", "wrong": ["你的行李已經到了。", "你的行李要送去馬尼拉。"], "gap": "still", "gapOptions": ["still", "steel", "sell"] },
+    { "en": "It will arrive on the next flight.", "zh": "它會搭下一班飛機到。", "wrong": ["它明天才會到。", "它已經在轉盤上了。"], "gap": "next", "gapOptions": ["next", "last", "best"] },
+    { "en": "Please fill out this form.", "zh": "請填這張表。", "wrong": ["請在這裡簽名。", "請收好這張收據。"], "gap": "form", "gapOptions": ["form", "from", "farm"] },
+    { "en": "We will deliver it to your hotel tonight.", "zh": "我們今晚會送到你的飯店。", "wrong": ["你今晚要自己來機場拿。", "我們明天早上送到機場。"], "gap": "tonight", "gapOptions": ["tonight", "tomorrow", "today"] },
+    { "en": "Here is your reference number.", "zh": "這是你的查詢編號。", "wrong": ["這是你的房間號碼。", "這是你的電話號碼。"], "gap": "reference", "gapOptions": ["reference", "reservation", "receipt"] }
+  ],
+  "answers": [
+    { "cue": "告訴櫃檯：你的行李沒有出來。", "short": "My bag is missing.", "full": "My bag didn't arrive." },
+    { "cue": "對方問行李長怎樣：一個大的黑色行李箱。", "short": "A big black suitcase.", "full": "It's a big black suitcase." },
+    { "cue": "把行李條遞給對方。", "short": "Here is my tag.", "full": "Here is my baggage tag." },
+    { "cue": "問行李什麼時候會到。", "short": "When will it arrive?", "full": "When will my bag arrive?" },
+    { "cue": "請對方把行李送到你的飯店。", "short": "To my hotel, please.", "full": "Can you deliver it to my hotel?" },
+    { "cue": "問之後要怎麼聯絡他們。", "short": "Your phone number, please?", "full": "How can I contact you?" }
+  ],
+  "dialogue": [
+    { "who": "you", "en": "Excuse me. My bag didn't arrive.", "short": "Excuse me. My bag is missing.", "zh": "不好意思，我的行李沒有到。" },
+    { "who": "staff", "en": "I'm sorry to hear that. Can I see your baggage tag?", "zh": "很抱歉。可以看一下你的行李條嗎？" },
+    { "who": "you", "en": "Here is my baggage tag.", "short": "Here you are.", "zh": "這是我的行李條。" },
+    { "who": "staff", "en": "Thank you. What does your bag look like?", "zh": "謝謝。你的行李長什麼樣子？" },
+    { "who": "you", "en": "It's a big black suitcase.", "short": "A big black suitcase.", "zh": "是一個大的黑色行李箱。" },
+    { "who": "staff", "en": "Okay. Your bag is still in Manila. It will arrive on the next flight.", "zh": "好的。你的行李還在馬尼拉，會搭下一班飛機到。" },
+    { "who": "you", "en": "When will it arrive?", "short": "What time?", "zh": "什麼時候會到？" },
+    { "who": "staff", "en": "Around six p.m. Where are you staying?", "zh": "大約晚上六點。你住在哪裡？" },
+    { "who": "you", "en": "I'm staying at this hotel. Can you deliver it?", "short": "This hotel. Can you deliver it?", "zh": "我住這間飯店。可以送過來嗎？" },
+    { "who": "staff", "en": "Yes, we will deliver it to your hotel tonight. Here is your reference number.", "zh": "可以，我們今晚會送到你的飯店。這是你的查詢編號。" },
+    { "who": "you", "en": "Thank you very much.", "short": "Thank you.", "zh": "非常謝謝你。" }
+  ],
+  "reading": {
+    "style": "form",
+    "intro": "報失後櫃檯會給你一張行李異常報告。看懂上面寫什麼，才知道接下來要拿哪個號碼去查。",
+    "title": "Property Irregularity Report",
+    "blocks": [
+      {
+        "t": "rows",
+        "rows": [
+          ["Passenger name", "WANG / ALEX MR"],
+          ["Flight", "ZZ 204 · Manila (MNL) to Caticlan (MPH)"],
+          ["Baggage tag no.", "ZZ 482915"],
+          ["Bag type / colour", "Suitcase (hard) / Black"],
+          ["Contents", "Clothes, toiletries, charger"],
+          ["Delivery address", "Hotel front desk, Station 2, Boracay"],
+          ["Contact phone", "+886 900 000 000"],
+          ["Reference no.", "MPHZZ12345"]
+        ]
+      },
+      { "t": "note", "text": "Keep this report. You will need the reference number to check your bag status. Delivery is free of charge. If your bag is not found within 5 days, please contact the airline for compensation." }
+    ],
+    "glossary": [
+      { "en": "property", "zh": "財物" },
+      { "en": "irregularity", "zh": "異常狀況" },
+      { "en": "contents", "zh": "內容物" },
+      { "en": "toiletries", "zh": "盥洗用品" },
+      { "en": "delivery address", "zh": "送達地址" },
+      { "en": "reference number", "zh": "查詢編號" },
+      { "en": "free of charge", "zh": "免費" },
+      { "en": "compensation", "zh": "賠償" }
+    ],
+    "questions": [
+      { "q": "之後要查行李進度，需要報哪一個資料？", "options": ["Reference no.", "Contact phone", "Contents"], "answer": 0 },
+      { "q": "Delivery is free of charge 是什麼意思？", "options": ["送行李要另外付費", "送行李免費", "要自己回機場領"], "answer": 1 },
+      { "q": "行李超過幾天沒找到，可以向航空公司要求賠償？", "options": ["3 天", "5 天", "7 天"], "answer": 1 },
+      { "q": "這張表上，行李會被送到哪裡？", "options": ["機場櫃檯", "飯店櫃檯", "馬尼拉"], "answer": 1 }
+    ]
+  },
+  "ai": {
+    "role": "a baggage service agent at Caticlan airport",
+    "setting": "The traveler flew from Manila to Caticlan and their checked suitcase did not arrive on the carousel.",
+    "goals": [
+      { "id": "report", "zh": "說出你的行李沒有到" },
+      { "id": "describe", "zh": "描述行李的樣子" },
+      { "id": "deliver", "zh": "請對方送到飯店" },
+      { "id": "when", "zh": "問什麼時候會到" }
+    ]
+  }
+}

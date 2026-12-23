@@ -1,0 +1,94 @@
+{
+  "id": "survival",
+  "title": "救命句",
+  "titleEn": "When you don't understand",
+  "intro": "聽不懂不用怕。先學會這幾句，請對方再說一次、說慢一點、寫下來，後面每個情境都用得到。",
+  "words": [
+    { "en": "again", "zh": "再一次", "syl": ["a", "gain"], "stress": 1, "tip": "重音在後面的 GAIN。這裡的 ai 唸短短的「ㄝ」，聽起來像 a-GEN。" },
+    { "en": "slowly", "zh": "慢慢地", "syl": ["slow", "ly"], "stress": 0, "tip": "ow 唸「歐」。字尾 -ly 輕輕帶過，不要加重。" },
+    { "en": "repeat", "zh": "重複、再說一次", "syl": ["re", "peat"], "stress": 1, "tip": "ea 唸長長的「ㄧ」，嘴角往兩邊拉開。字尾的 t 輕輕點一下。" },
+    { "en": "understand", "zh": "了解、聽懂", "syl": ["un", "der", "stand"], "stress": 2, "tip": "重音在最後的 STAND。a 是短音，嘴巴要張大，像在說「ㄝ」和「ㄚ」中間的音。" },
+    { "en": "mean", "zh": "意思是", "syl": ["mean"], "stress": 0, "tip": "ea 一樣唸長長的「ㄧ」。問意思的萬用句：What does ___ mean?" },
+    { "en": "write", "zh": "寫", "syl": ["write"], "stress": 0, "tip": "開頭的 w 不發音，唸起來跟 right 一模一樣。字尾的 e 也不發音，它讓 i 唸成「愛」。" },
+    { "en": "spell", "zh": "拼字", "syl": ["spell"], "stress": 0, "tip": "e 是短音「ㄝ」。字尾 ll 把舌尖頂在上排牙齒後面停住。" },
+    { "en": "English", "zh": "英文", "syl": ["Eng", "lish"], "stress": 0, "tip": "開頭的 E 唸短短的「ㄧ」，像 ING-glish。sh 是把嘴唇嘟起來送氣的「噓」。" }
+  ],
+  "frames": [
+    { "frame": "Could you ___, please?", "frameZh": "可以請你＿＿嗎？", "en": "Could you repeat that, please?", "zh": "可以請你再說一次嗎？" },
+    { "frame": "Could you ___, please?", "frameZh": "可以請你＿＿嗎？", "en": "Could you speak slowly, please?", "zh": "可以請你說慢一點嗎？" },
+    { "frame": "Can you ___?", "frameZh": "你可以＿＿嗎？", "en": "Can you write it down?", "zh": "你可以寫下來嗎？" },
+    { "frame": "What does ___ mean?", "frameZh": "＿＿是什麼意思？", "en": "What does deposit mean?", "zh": "deposit 是什麼意思？" },
+    { "frame": "How do you spell ___?", "frameZh": "＿＿怎麼拼？", "en": "How do you spell that?", "zh": "那個字怎麼拼？" },
+    { "frame": "I don't ___.", "frameZh": "我不＿＿。", "en": "I don't understand.", "zh": "我聽不懂。" }
+  ],
+  "listen": [
+    { "en": "Do you speak English?", "zh": "你會說英文嗎？", "wrong": ["你從哪裡來？", "你要去哪裡？"], "gap": "speak", "gapOptions": ["speak", "spell", "spend"] },
+    { "en": "Sorry, could you say that again?", "zh": "不好意思，可以再說一次嗎？", "wrong": ["不好意思，請你等一下。", "不好意思，我聽不懂。"], "gap": "again", "gapOptions": ["again", "ago", "away"] },
+    { "en": "Let me write it down for you.", "zh": "我寫下來給你。", "wrong": ["請你在這裡簽名。", "我幫你問一下。"], "gap": "write", "gapOptions": ["write", "wait", "ride"] },
+    { "en": "Please wait a moment.", "zh": "請稍等一下。", "wrong": ["請跟我來。", "請再說一次。"], "gap": "wait", "gapOptions": ["wait", "wet", "late"] },
+    { "en": "Can you show me your passport?", "zh": "可以給我看你的護照嗎？", "wrong": ["可以告訴我你的密碼嗎？", "可以給我看你的登機證嗎？"], "gap": "passport", "gapOptions": ["passport", "password", "airport"] },
+    { "en": "Do you understand?", "zh": "你聽得懂嗎？", "wrong": ["你準備好了嗎？", "你需要幫忙嗎？"] }
+  ],
+  "answers": [
+    { "cue": "你沒聽清楚，請對方再說一次。", "short": "One more time, please.", "full": "Sorry, could you say that again?" },
+    { "cue": "對方講太快，請他講慢一點。", "short": "Slowly, please.", "full": "Could you speak more slowly, please?" },
+    { "cue": "你完全聽不懂，直接告訴對方。", "short": "I don't understand.", "full": "Sorry, I don't understand." },
+    { "cue": "請對方把字寫下來給你看。", "short": "Write it down, please.", "full": "Could you write it down for me?" },
+    { "cue": "對方說了 deposit，你不知道意思。", "short": "What is deposit?", "full": "What does deposit mean?" },
+    { "cue": "告訴對方你的英文不太好。", "short": "My English is not good.", "full": "Sorry, my English is not very good." }
+  ],
+  "dialogue": [
+    { "who": "staff", "en": "Hi, how can I help you?", "zh": "嗨，需要幫忙嗎？" },
+    { "who": "you", "en": "Sorry, my English is not very good.", "short": "My English is not good.", "zh": "不好意思，我的英文不太好。" },
+    { "who": "staff", "en": "That's okay. Take your time.", "zh": "沒關係，慢慢來。" },
+    { "who": "you", "en": "Where is the baggage claim?", "short": "Baggage claim, please?", "zh": "行李提領處在哪裡？" },
+    { "who": "staff", "en": "Go straight and turn left at the escalator.", "zh": "直走，在手扶梯那邊左轉。" },
+    { "who": "you", "en": "Sorry, could you say that again?", "short": "One more time, please.", "zh": "不好意思，可以再說一次嗎？" },
+    { "who": "staff", "en": "Sure. Go straight. Then turn left.", "zh": "好的。直走，然後左轉。" },
+    { "who": "you", "en": "Go straight, then turn left. Thank you!", "short": "Straight, then left. Thank you.", "zh": "直走，然後左轉。謝謝！" },
+    { "who": "staff", "en": "You're welcome. Have a nice day!", "zh": "不客氣，祝你有美好的一天！" }
+  ],
+  "reading": {
+    "style": "sign",
+    "intro": "下飛機後第一件事是看懂指示牌。先看牌子，再回答下面的問題。",
+    "title": "Airport signs",
+    "blocks": [
+      {
+        "t": "table",
+        "rows": [
+          ["↑", "Arrivals"],
+          ["↑", "Baggage Claim"],
+          ["←", "Transfer · Connecting Flights"],
+          ["→", "Restrooms"],
+          ["→", "Information"],
+          ["↓", "Exit · Ground Transportation"]
+        ]
+      }
+    ],
+    "glossary": [
+      { "en": "arrivals", "zh": "入境、抵達" },
+      { "en": "baggage claim", "zh": "行李提領處" },
+      { "en": "transfer", "zh": "轉機" },
+      { "en": "connecting flight", "zh": "轉接的下一班飛機" },
+      { "en": "restroom", "zh": "洗手間" },
+      { "en": "information", "zh": "服務台" },
+      { "en": "exit", "zh": "出口" },
+      { "en": "ground transportation", "zh": "地面交通（計程車、巴士）" }
+    ],
+    "questions": [
+      { "q": "你要領托運行李，要跟著哪個牌子走？", "options": ["Baggage Claim", "Transfer", "Information"], "answer": 0 },
+      { "q": "你還要轉下一班飛機，該往哪個方向？", "options": ["往前（↑）", "往左（←）", "往右（→）"], "answer": 1 },
+      { "q": "Restrooms 是什麼地方？", "options": ["休息室", "洗手間", "餐廳"], "answer": 1 },
+      { "q": "想找人問路，要找哪個牌子？", "options": ["Exit", "Arrivals", "Information"], "answer": 2 }
+    ]
+  },
+  "ai": {
+    "role": "a friendly information desk staff member at Manila airport",
+    "setting": "The traveler has just landed, is looking for the baggage claim, and has trouble understanding fast English.",
+    "goals": [
+      { "id": "level", "zh": "告訴對方你的英文不太好" },
+      { "id": "repair", "zh": "請對方再說一次或說慢一點" },
+      { "id": "ask", "zh": "問到行李提領處怎麼走" }
+    ]
+  }
+}

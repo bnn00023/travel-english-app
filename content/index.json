@@ -1,0 +1,18 @@
+{
+  "scenes": [
+    {
+      "id": "survival",
+      "title": "先學這個：聽不懂的時候",
+      "units": [
+        { "id": "survival", "title": "救命句", "titleEn": "When you don't understand" }
+      ]
+    },
+    {
+      "id": "airport",
+      "title": "機場",
+      "units": [
+        { "id": "airport-baggage", "title": "行李沒到", "titleEn": "Lost baggage" }
+      ]
+    }
+  ]
+}
