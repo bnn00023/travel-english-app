@@ -1,7 +1,7 @@
 import { loadPhonics } from "../content.js";
 import { h } from "../dom.js";
 import { getProgress } from "../store.js";
-import { listenRow, mcq, runSequence, say, sayPanel } from "../ui.js";
+import { listenRow, mcq, runSequence, say, sayPanel, sentenceChip } from "../ui.js";
 
 export const PHONICS_PROGRESS_KEY = "phonics";
 const LIST_ROUTE = "#/phonics";
@@ -26,15 +26,6 @@ export async function renderList(container) {
   );
 }
 
-function exampleChip(example) {
-  return h(
-    "button",
-    { class: "chip", type: "button", onclick: () => say(example.en) },
-    h("span", { class: "chip-en" }, example.en),
-    h("span", { class: "chip-zh" }, example.zh),
-  );
-}
-
 function ruleCard(lesson) {
   return h(
     "article",
@@ -42,7 +33,7 @@ function ruleCard(lesson) {
     h("p", { class: "label" }, "規則"),
     lesson.rule.map(text => h("p", { class: "rule" }, text)),
     h("p", { class: "label" }, "例字（點一下聽發音）"),
-    h("div", { class: "chips" }, lesson.examples.map(exampleChip)),
+    h("div", { class: "chips" }, lesson.examples.map(example => sentenceChip(example))),
   );
 }
 

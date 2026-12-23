@@ -437,6 +437,45 @@ a {
   font-size: 0.95rem;
 }
 
+.definition {
+  width: 100%;
+  gap: 2px;
+}
+
+.definition .chip-en {
+  font-weight: 500;
+}
+
+.lore {
+  display: grid;
+  gap: 6px;
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+}
+
+.lore .label {
+  margin-top: 0;
+}
+
+.lore .chips {
+  margin: 2px 0 0;
+}
+
+.versus {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 8px;
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+.versus-mark {
+  font-weight: 400;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
 .label {
   font-size: 0.8rem;
   font-weight: 700;

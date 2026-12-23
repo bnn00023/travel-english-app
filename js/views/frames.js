@@ -1,6 +1,6 @@
 import { loadIndex, loadUnit } from "../content.js";
 import { h } from "../dom.js";
-import { say } from "../ui.js";
+import { sentenceChip } from "../ui.js";
 
 function collect(units) {
   const groups = new Map();
@@ -12,15 +12,6 @@ function collect(units) {
     }
   }
   return [...groups.values()].sort((first, second) => second.examples.length - first.examples.length);
-}
-
-function exampleChip(example) {
-  return h(
-    "button",
-    { class: "chip", type: "button", onclick: () => say(example.en) },
-    h("span", { class: "chip-en" }, example.en),
-    h("span", { class: "chip-zh" }, example.zh),
-  );
 }
 
 export async function render(container) {
@@ -35,7 +26,7 @@ export async function render(container) {
         { class: "card frame-card" },
         h("p", { class: "frame" }, group.frame),
         h("p", { class: "zh" }, group.frameZh),
-        h("div", { class: "chips" }, group.examples.map(exampleChip)),
+        h("div", { class: "chips" }, group.examples.map(example => sentenceChip(example))),
       ),
     ),
   );

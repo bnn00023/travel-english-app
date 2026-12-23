@@ -306,6 +306,28 @@ async function checkSayFeedback(page, base, unitId) {
   await panel.locator('audio[src^="blob:"]').waitFor();
 }
 
+async function checkWordLore(page, base, unit) {
+  const word = unit.words[0];
+  const lastSpoken = () => page.evaluate(() => window.speechSynthesis.spoken.at(-1));
+  await open(page, base, `#/unit/${unit.id}/words`);
+  const card = page.locator(".card").first();
+  assert.equal(await card.locator(".headword").innerText(), word.en);
+  const definition = card.locator('[data-act="definition"]');
+  assert.ok((await definition.innerText()).includes(word.def), "單字卡要顯示英文解釋");
+  await definition.click();
+  assert.equal(await lastSpoken(), word.def, "點英文解釋要唸出來");
+  assert.ok((await card.locator('[data-lore="origin"]').innerText()).includes(word.origin), "單字卡要顯示字的故事");
+  const comparison = card.locator('[data-lore="compare"]');
+  const comparisonText = await comparison.innerText();
+  assert.ok(comparisonText.includes(word.compare.with) && comparisonText.includes(word.compare.note), "單字卡要顯示相近字的比較");
+  const examples = comparison.locator(".chip");
+  assert.equal(await examples.count(), word.compare.examples.length, "比較要附例句");
+  await examples.nth(1).click();
+  assert.equal(await lastSpoken(), word.compare.examples[1].en, "點例句要唸出來");
+  const overflow = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
+  assert.equal(overflow, 0, "單字卡不可以水平溢出");
+}
+
 async function checkWrongChoice(page, base, unit) {
   await open(page, base, `#/unit/${unit.id}/listen`);
   const question = page.locator(".mcq").first();
@@ -641,6 +663,7 @@ async function main() {
 
     const firstUnit = JSON.parse(await readFile(join(root, "content", "units", `${unitIds[0]}.json`), "utf8"));
     await checkSayFeedback(page, base, firstUnit.id);
+    await checkWordLore(page, base, firstUnit);
     await checkWrongChoice(page, base, firstUnit);
     const lessonCount = await checkPhonics(page, base);
     await checkReview(page, base, [`${firstUnit.id}:words:0`, `${firstUnit.id}:listen:0`]);

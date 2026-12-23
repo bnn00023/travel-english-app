@@ -4,14 +4,14 @@
   "titleEn": "Flight delay",
   "intro": "看板上你的班機顯示 Delayed。要問地勤延誤多久、新的登機時間和登機門，還要說你後面有一班要轉的飛機，怕趕不上。",
   "words": [
-    { "en": "delay", "zh": "延誤", "syl": ["de", "lay"], "stress": 1, "tip": "重音在後面的 LAY。ay 唸「ㄟ」，嘴巴從開到合。" },
-    { "en": "flight", "zh": "班機", "syl": ["flight"], "stress": 0, "tip": "igh 唸「愛」，gh 不發音。fl 連著唸，中間不要加母音。" },
-    { "en": "gate", "zh": "登機門", "syl": ["gate"], "stress": 0, "tip": "字尾的 e 不發音，它讓 a 唸成「ㄟ」。" },
-    { "en": "boarding", "zh": "登機", "syl": ["board", "ing"], "stress": 0, "tip": "oar 先圓唇說「ㄛ」再捲舌，跟 door 的音一樣。" },
-    { "en": "departure", "zh": "出發", "syl": ["de", "par", "ture"], "stress": 1, "tip": "重音在中間的 PAR。字尾 -ture 唸輕輕的「chur」。" },
-    { "en": "late", "zh": "晚、遲到", "syl": ["late"], "stress": 0, "tip": "跟 gate 押韻。字尾的 t 要輕輕發出來。" },
-    { "en": "cancel", "zh": "取消", "syl": ["can", "cel"], "stress": 0, "tip": "第一個 c 唸 k，第二個 c 唸 s。重音在前面的 CAN。" },
-    { "en": "hour", "zh": "小時", "syl": ["hour"], "stress": 0, "tip": "h 不發音，唸起來跟 our（我們的）一模一樣。" }
+    { "en": "delay", "zh": "延誤", "syl": ["de", "lay"], "stress": 1, "tip": "重音在後面的 LAY。ay 唸「ㄟ」，嘴巴從開到合。", "def": "when something happens later than planned", "origin": "從古法文來，字裡的 laier 是「留下、放著」：把事情放著先不做，就是 delay。", "compare": { "with": "late", "note": "班機、火車被耽誤用 delayed；late 是一般的「晚了」，人和事情都能用。", "examples": [{ "en": "The flight is delayed.", "zh": "班機延誤了。" }, { "en": "Sorry, I am late.", "zh": "抱歉，我遲到了。" }] } },
+    { "en": "flight", "zh": "班機", "syl": ["flight"], "stress": 0, "tip": "igh 唸「愛」，gh 不發音。fl 連著唸，中間不要加母音。", "def": "a trip in a plane", "origin": "古英文 flyht，就是 fly（飛）的名詞。-ght 是古英文留下來的拼法，gh 以前有喉音，現在不唸了。", "compare": { "with": "plane", "note": "flight 是「那一班航班」，有號碼和時間；plane 是飛機這個東西本身。", "examples": [{ "en": "My flight is at ten.", "zh": "我的班機是十點。" }, { "en": "The plane is very big.", "zh": "這架飛機很大。" }] } },
+    { "en": "gate", "zh": "登機門", "syl": ["gate"], "stress": 0, "tip": "字尾的 e 不發音，它讓 a 唸成「ㄟ」。", "def": "the door in an airport where you get on the plane", "origin": "古英文 geat，「圍牆上的開口」。機場把通往飛機的出口也叫 gate。", "compare": { "with": "door", "note": "door 是房間、車子的門；gate 是圍牆的大門、柵門，還有機場的登機門。", "examples": [{ "en": "Go to gate five.", "zh": "到五號登機門。" }, { "en": "Please close the door.", "zh": "請關門。" }] } },
+    { "en": "boarding", "zh": "登機", "syl": ["board", "ing"], "stress": 0, "tip": "oar 先圓唇說「ㄛ」再捲舌，跟 door 的音一樣。", "def": "getting on a plane or a ship", "origin": "board 在古英文是「木板」，也指「船的側邊」。上船就是跨過船邊，所以 on board 是「在船上」，後來飛機也照用。", "compare": { "with": "get on", "note": "board 是機場廣播用的正式說法；日常上車、上船說 get on 就可以。", "examples": [{ "en": "We board at gate five.", "zh": "我們在五號門登機。" }, { "en": "Get on the bus.", "zh": "上公車。" }] } },
+    { "en": "departure", "zh": "出發", "syl": ["de", "par", "ture"], "stress": 1, "tip": "重音在中間的 PAR。字尾 -ture 唸輕輕的「chur」。", "def": "when a plane, bus or train leaves", "origin": "古法文 departir「分開、離開」：de-（離開）＋ partir（分開）。跟 part（部分）是同一個來源。", "compare": { "with": "arrival", "note": "機場看板分兩區：Departures 是出發，Arrivals 是抵達。看錯區會找不到自己的班機。", "examples": [{ "en": "The departure time is two thirty.", "zh": "出發時間是兩點半。" }, { "en": "The arrival time is four.", "zh": "抵達時間是四點。" }] } },
+    { "en": "late", "zh": "晚、遲到", "syl": ["late"], "stress": 0, "tip": "跟 gate 押韻。字尾的 t 要輕輕發出來。", "def": "after the right or planned time", "origin": "古英文 læt，「慢、遲鈍」。later（晚一點）和 last（最後）都是它的親戚：last 原本就是 latest 縮短來的。", "compare": { "with": "later", "note": "late 是「已經晚了」；later 是「晚一點、等一下」。", "examples": [{ "en": "We are late.", "zh": "我們遲到了。" }, { "en": "See you later.", "zh": "待會見。" }] } },
+    { "en": "cancel", "zh": "取消", "syl": ["can", "cel"], "stress": 0, "tip": "第一個 c 唸 k，第二個 c 唸 s。重音在前面的 CAN。", "def": "to say that something planned will not happen", "origin": "拉丁文 cancellare「弄成格子狀」。在寫錯的字上畫交叉線作廢，就有了「取消」的意思。", "compare": { "with": "delay", "note": "cancelled 是這班不飛了，要改別班；delayed 是還會飛，只是晚一點。看板上這兩個字一定要分清楚。", "examples": [{ "en": "The flight is cancelled.", "zh": "班機取消了。" }, { "en": "The flight is delayed.", "zh": "班機延誤了。" }] } },
+    { "en": "hour", "zh": "小時", "syl": ["hour"], "stress": 0, "tip": "h 不發音，唸起來跟 our（我們的）一模一樣。", "def": "sixty minutes", "origin": "從古法文 hore、拉丁文 hora 來，最早是希臘文的「一段時間」。法文的 h 不發音，英文借來時也跟著不唸。", "compare": { "with": "o'clock", "note": "hour 是時間的「長度」，o'clock 是「幾點鐘」。延誤兩小時用 hours，兩點起飛用 o'clock。", "examples": [{ "en": "The delay is two hours.", "zh": "延誤兩個小時。" }, { "en": "The flight is at two o'clock.", "zh": "班機是兩點。" }] } }
   ],
   "frames": [
     { "frame": "Is ___ delayed?", "frameZh": "＿＿延誤了嗎？", "en": "Is my flight delayed?", "zh": "我的班機延誤了嗎？" },

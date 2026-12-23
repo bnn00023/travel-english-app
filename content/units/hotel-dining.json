@@ -4,14 +4,14 @@
   "titleEn": "Order and charge to room",
   "intro": "在飯店餐廳點餐，吃完不付現，請服務生把帳記在房間（charge to room），退房時再一起付。要會點餐、問會不會辣、報房號，還要看懂帳單上的服務費。",
   "words": [
-    { "en": "menu", "zh": "菜單", "syl": ["men", "u"], "stress": 0, "tip": "重音在前面的 MEN。字尾的 u 唸「you」。" },
-    { "en": "order", "zh": "點餐", "syl": ["or", "der"], "stress": 0, "tip": "or 先圓唇再捲舌。der 輕輕唸。" },
-    { "en": "grilled", "zh": "烤的", "syl": ["grilled"], "stress": 0, "tip": "只有一個音節。字尾 -ed 只唸輕輕的 d，不要多加「ㄉㄜ」。" },
-    { "en": "seafood", "zh": "海鮮", "syl": ["sea", "food"], "stress": 0, "tip": "ea 唸長長的「ㄧ」，oo 唸長長的「ㄨ」。" },
-    { "en": "spicy", "zh": "辣的", "syl": ["spi", "cy"], "stress": 0, "tip": "i 唸「愛」。c 在 y 前面唸 s：SPY-see。" },
-    { "en": "bill", "zh": "帳單", "syl": ["bill"], "stress": 0, "tip": "i 是短音。字尾 ll 舌尖要頂到上排牙齒後面。" },
-    { "en": "room number", "zh": "房號", "syl": ["room", " ", "num", "ber"], "stress": 0, "tip": "oo 是長長的「ㄨ」。number 的 u 是短音，像輕輕的「ㄚ」。" },
-    { "en": "service charge", "zh": "服務費", "syl": ["ser", "vice", " ", "charge"], "stress": 0, "tip": "ser 要捲舌。vice 在這裡唸輕輕的「vis」。" }
+    { "en": "menu", "zh": "菜單", "syl": ["men", "u"], "stress": 0, "tip": "重音在前面的 MEN。字尾的 u 唸「you」。", "def": "a list of the food and drinks you can order", "origin": "法文 menu，從拉丁文 minutus「細小的」來，意思是「列得很細的清單」。跟 minute（分鐘，原意是細小的一份）是同一個來源。", "compare": { "with": "meal", "note": "menu 是菜單那張紙；meal 是「一餐飯」。", "examples": [{ "en": "Can I see the menu?", "zh": "可以看一下菜單嗎？" }, { "en": "The meal was great.", "zh": "這一餐很好吃。" }] } },
+    { "en": "order", "zh": "點餐", "syl": ["or", "der"], "stress": 0, "tip": "or 先圓唇再捲舌。der 輕輕唸。", "def": "to ask for food or drinks in a restaurant", "origin": "拉丁文 ordo「排列、順序」。從「順序」變成「命令」，再變成「吩咐店家去做」，所以點餐也叫 order。", "compare": { "with": "book", "note": "order 是點餐、訂購東西；book 是訂位、訂房、訂行程。", "examples": [{ "en": "I would like to order.", "zh": "我想點餐。" }, { "en": "I would like to book a table.", "zh": "我想訂位。" }] } },
+    { "en": "grilled", "zh": "烤的", "syl": ["grilled"], "stress": 0, "tip": "只有一個音節。字尾 -ed 只唸輕輕的 d，不要多加「ㄉㄜ」。", "def": "cooked over a fire", "origin": "grill 來自法文 gril「烤架」，更早是拉丁文的「小格柵」。grilled 就是放在烤架上烤過的。", "compare": { "with": "fried", "note": "grilled 是用火烤的；fried 是用油煎或炸的。菜單上常常同一種魚兩種做法都有。", "examples": [{ "en": "Grilled fish, please.", "zh": "請給我烤魚。" }, { "en": "Fried chicken, please.", "zh": "請給我炸雞。" }] } },
+    { "en": "seafood", "zh": "海鮮", "syl": ["sea", "food"], "stress": 0, "tip": "ea 唸長長的「ㄧ」，oo 唸長長的「ㄨ」。", "def": "fish and other sea animals that you can eat", "origin": "sea（海）＋ food（食物），直接拼起來的字。", "compare": { "with": "fish", "note": "seafood 包含魚、蝦、螃蟹、貝類；fish 只有魚。", "examples": [{ "en": "I like seafood.", "zh": "我喜歡海鮮。" }, { "en": "I don't eat fish.", "zh": "我不吃魚。" }] } },
+    { "en": "spicy", "zh": "辣的", "syl": ["spi", "cy"], "stress": 0, "tip": "i 唸「愛」。c 在 y 前面唸 s：SPY-see。", "def": "with a hot, strong taste, like chili", "origin": "spice 來自拉丁文 species「貨品、種類」。中古時代香料是很貴重的貨品，這個字後來就專指香料；加上 -y 變成「辣的、香料味重的」。", "compare": { "with": "hot", "note": "hot 可以是「燙」，也可以是「辣」，容易誤會。要問辣不辣，用 spicy 最清楚。", "examples": [{ "en": "Is it spicy?", "zh": "這個會辣嗎？" }, { "en": "The soup is hot.", "zh": "湯很燙。" }] } },
+    { "en": "bill", "zh": "帳單", "syl": ["bill"], "stress": 0, "tip": "i 是短音。字尾 ll 舌尖要頂到上排牙齒後面。", "def": "a paper that shows how much you must pay", "origin": "中古拉丁文 bulla「蓋了印的文件」。從正式文件，變成列出金額的單子。", "compare": { "with": "check", "note": "意思一樣。英式英文說 bill，美式英文在餐廳說 check。", "examples": [{ "en": "Can I have the bill, please?", "zh": "可以給我帳單嗎？" }, { "en": "Check, please.", "zh": "麻煩結帳。" }] } },
+    { "en": "room number", "zh": "房號", "syl": ["room", " ", "num", "ber"], "stress": 0, "tip": "oo 是長長的「ㄨ」。number 的 u 是短音，像輕輕的「ㄚ」。", "def": "the number on the door of your hotel room", "origin": "room 在古英文是「空間」；number 來自拉丁文 numerus「數目」。合起來就是房間的號碼。", "compare": { "with": "floor", "note": "房號的第一個數字通常就是樓層：305 在三樓。房號要一個數字一個數字唸，0 唸 oh。", "examples": [{ "en": "My room number is 305.", "zh": "我的房號是 305。" }, { "en": "It is on the third floor.", "zh": "在三樓。" }] } },
+    { "en": "service charge", "zh": "服務費", "syl": ["ser", "vice", " ", "charge"], "stress": 0, "tip": "ser 要捲舌。vice 在這裡唸輕輕的「vis」。", "def": "extra money added to your bill for the work of the staff", "origin": "service 來自拉丁文 servus「服侍人的人」；charge 是收費。合起來就是「服務的費用」。", "compare": { "with": "tip", "note": "service charge 是帳單上直接加上去的；tip 是你自己另外給的小費。", "examples": [{ "en": "Is the service charge included?", "zh": "服務費已經含在裡面了嗎？" }, { "en": "This is a tip for you.", "zh": "這是給你的小費。" }] } }
   ],
   "frames": [
     { "frame": "Can I have ___?", "frameZh": "可以給我＿＿嗎？", "en": "Can I have the menu?", "zh": "可以給我菜單嗎？" },

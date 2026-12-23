@@ -4,14 +4,14 @@
   "titleEn": "Laundry",
   "intro": "衣服要送洗。打電話給櫃檯，說有幾件、問什麼時候洗好、多少錢。急著要的話要加錢用快速件，再請對方來房間收。",
   "words": [
-    { "en": "laundry", "zh": "送洗的衣物", "syl": ["laun", "dry"], "stress": 0, "tip": "au 唸「ㄛ」，嘴巴圓起來。重音在前面的 LAUN。" },
-    { "en": "shirt", "zh": "上衣、襯衫", "syl": ["shirt"], "stress": 0, "tip": "ir 唸「ㄦ」，跟 her 一樣。sh 嘟嘴送氣。" },
-    { "en": "pants", "zh": "長褲", "syl": ["pants"], "stress": 0, "tip": "a 是短音，嘴巴張大。字尾 ts 連起來像「ㄘ」。" },
-    { "en": "dress", "zh": "洋裝", "syl": ["dress"], "stress": 0, "tip": "dr 連在一起唸。e 是短音「ㄝ」。" },
-    { "en": "wash", "zh": "水洗", "syl": ["wash"], "stress": 0, "tip": "w 嘴巴嘟圓，不要咬嘴唇。a 在 w 後面唸「ㄚ」。" },
-    { "en": "iron", "zh": "熨燙", "syl": ["i", "ron"], "stress": 0, "tip": "特別注意：唸「愛 ern」，不是 i-ron。r 的位置跟拼字不一樣。" },
-    { "en": "express", "zh": "快速件", "syl": ["ex", "press"], "stress": 1, "tip": "重音在後面的 PRESS。" },
-    { "en": "ready", "zh": "好了、準備好", "syl": ["read", "y"], "stress": 0, "tip": "ea 是短音「ㄝ」，跟 red 一樣。" }
+    { "en": "laundry", "zh": "送洗的衣物", "syl": ["laun", "dry"], "stress": 0, "tip": "au 唸「ㄛ」，嘴巴圓起來。重音在前面的 LAUN。", "def": "clothes that need washing or have just been washed", "origin": "古法文 lavanderie，從拉丁文 lavare「洗」來。lavatory（洗手間）也是同一個字根。", "compare": { "with": "dry cleaning", "note": "laundry 是水洗；dry cleaning 是乾洗。飯店的洗衣單通常兩種價錢分開列。", "examples": [{ "en": "I have some laundry.", "zh": "我有衣服要送洗。" }, { "en": "Do you have dry cleaning?", "zh": "你們有乾洗嗎？" }] } },
+    { "en": "shirt", "zh": "上衣、襯衫", "syl": ["shirt"], "stress": 0, "tip": "ir 唸「ㄦ」，跟 her 一樣。sh 嘟嘴送氣。", "def": "clothing for the top of your body, often with buttons", "origin": "古英文 scyrte「短衣」。skirt（裙子）其實是同一個字，只是從北歐語借進來的版本；兩個字原意都是「短的衣服」，跟 short 同源。", "compare": { "with": "T-shirt", "note": "shirt 通常指有領子、有扣子的襯衫；T-shirt 是圓領的短袖上衣。洗衣單上兩個價錢不同。", "examples": [{ "en": "Two shirts, please.", "zh": "兩件襯衫，謝謝。" }, { "en": "One T-shirt.", "zh": "一件 T 恤。" }] } },
+    { "en": "pants", "zh": "長褲", "syl": ["pants"], "stress": 0, "tip": "a 是短音，嘴巴張大。字尾 ts 連起來像「ㄘ」。", "def": "clothing that covers your legs", "origin": "pantaloons 的縮短。Pantalone 是義大利喜劇裡一個穿緊身長褲的老頭，他的褲子有名到變成褲子的名字。", "compare": { "with": "shorts", "note": "pants 是長褲，shorts 是短褲，兩個都要用複數。注意英式英文的 pants 是內褲，長褲叫 trousers。", "examples": [{ "en": "One pair of pants.", "zh": "一條長褲。" }, { "en": "Two pairs of shorts.", "zh": "兩條短褲。" }] } },
+    { "en": "dress", "zh": "洋裝", "syl": ["dress"], "stress": 0, "tip": "dr 連在一起唸。e 是短音「ㄝ」。", "def": "one piece of clothing for a woman that covers the body and legs", "origin": "古法文 dresser「整理、擺正」，從拉丁文 directus「直的」來。把自己整理好就是穿衣服，名詞後來專指洋裝。", "compare": { "with": "skirt", "note": "dress 是連身的洋裝；skirt 是只有下半身的裙子。", "examples": [{ "en": "This dress is silk.", "zh": "這件洋裝是絲的。" }, { "en": "One skirt.", "zh": "一件裙子。" }] } },
+    { "en": "wash", "zh": "水洗", "syl": ["wash"], "stress": 0, "tip": "w 嘴巴嘟圓，不要咬嘴唇。a 在 w 後面唸「ㄚ」。", "def": "to make something clean with water", "origin": "古英文 wascan，跟 water（水）是同一個古老的字根。", "compare": { "with": "clean", "note": "wash 一定用到水；clean 是「弄乾淨」，不一定用水。請人打掃房間用 clean。", "examples": [{ "en": "Please wash these shirts.", "zh": "請洗這些襯衫。" }, { "en": "Please clean my room.", "zh": "請打掃我的房間。" }] } },
+    { "en": "iron", "zh": "熨燙", "syl": ["i", "ron"], "stress": 0, "tip": "特別注意：唸「愛 ern」，不是 i-ron。r 的位置跟拼字不一樣。", "def": "to make clothes flat and smooth with a hot tool", "origin": "iron 原本是金屬「鐵」。以前的熨斗就是一塊加熱的鐵，所以熨斗叫 iron，燙衣服也叫 iron。", "compare": { "with": "press", "note": "洗衣單上的 press 或 pressing 也是「熨燙」。Wash and press 就是洗加燙。", "examples": [{ "en": "Can you iron this shirt?", "zh": "可以燙這件襯衫嗎？" }, { "en": "Wash and press, please.", "zh": "請洗加燙。" }] } },
+    { "en": "express", "zh": "快速件", "syl": ["ex", "press"], "stress": 1, "tip": "重音在後面的 PRESS。", "def": "very fast", "origin": "法文 exprès，從拉丁文 expressus「明確說出來的」來。明確指定、專程送的東西通常比較快，後來 express 就有了「特快」的意思。", "compare": { "with": "regular", "note": "express 是快速件，通常要加價；regular 是普通件。", "examples": [{ "en": "Express service, please.", "zh": "請用快速件。" }, { "en": "Regular service is fine.", "zh": "普通件就可以。" }] } },
+    { "en": "ready", "zh": "好了、準備好", "syl": ["read", "y"], "stress": 0, "tip": "ea 是短音「ㄝ」，跟 red 一樣。", "def": "finished and able to be used now", "origin": "古英文 rǣde，「準備好的」。很可能跟 ride（騎）有關：準備好了，可以上路。", "compare": { "with": "done", "note": "ready 是「可以拿了、可以開始了」；done 是「做完了」。問衣服什麼時候好，用 ready。", "examples": [{ "en": "When will it be ready?", "zh": "什麼時候會好？" }, { "en": "I am done.", "zh": "我好了。" }] } }
   ],
   "frames": [
     { "frame": "I have ___.", "frameZh": "我有＿＿。", "en": "I have some laundry.", "zh": "我有衣服要送洗。" },

@@ -11,6 +11,9 @@ const MIN_LESSONS = 10;
 const MIN_WORDS = 6;
 const MIN_ITEMS = 4;
 const MIN_OPTIONS = 3;
+const COMPARE_EXAMPLES = 2;
+const SHARED_STEM = 4;
+const CJK = /[\u4e00-\u9fff]/;
 const problems = [];
 
 const readJson = path => JSON.parse(readFileSync(path, "utf8"));
@@ -33,6 +36,48 @@ function sameSound(first, second) {
   return tokenize(first).join(" ") === tokenize(second).join(" ");
 }
 
+const plainWords = text => text.toLowerCase().match(/[a-z]+/g) ?? [];
+
+const startsLike = (token, part, length) => (part.length < SHARED_STEM ? token === part : token.startsWith(part.slice(0, length)));
+
+function usesWord(sentence, headword) {
+  const spoken = plainWords(sentence);
+  return plainWords(headword).some(part => spoken.some(token => startsLike(token, part, SHARED_STEM)));
+}
+
+function repeatsHeadword(definition, headword) {
+  const spoken = plainWords(definition);
+  const parts = plainWords(headword);
+  return spoken.some((_, start) =>
+    parts.every((part, offset) => spoken[start + offset] !== undefined && startsLike(spoken[start + offset], part, part.length)),
+  );
+}
+
+function checkLore(word, where) {
+  checkTexts(word, ["def", "origin"], where);
+  if (isText(word.def)) {
+    check(!CJK.test(word.def), where, "def 要用英文寫");
+    check(!repeatsHeadword(word.def, word.en), where, "def 不可以用這個字解釋它自己");
+    checkSpeakable(word.def, where);
+  }
+  check(!isText(word.origin) || CJK.test(word.origin), where, "origin 要用中文寫");
+  const comparison = word.compare ?? {};
+  checkTexts(comparison, ["with", "note"], `${where} compare`);
+  check(!isText(comparison.note) || CJK.test(comparison.note), where, "compare.note 要用中文寫");
+  const examples = comparison.examples ?? [];
+  check(examples.length === COMPARE_EXAMPLES, where, `compare.examples 要剛好 ${COMPARE_EXAMPLES} 句`);
+  examples.forEach((example, index) => {
+    const spot = `${where} compare.examples[${index}]`;
+    checkTexts(example, ["en", "zh"], spot);
+    checkSpeakable(example.en, spot);
+    check(!isText(example.zh) || CJK.test(example.zh), spot, "zh 要用中文寫");
+  });
+  if (examples.length === COMPARE_EXAMPLES && examples.every(example => isText(example.en))) {
+    check(usesWord(examples[0].en, word.en), where, "compare.examples 第一句要用到這個字");
+    check(!sameSound(examples[0].en, examples[1].en), where, "compare.examples 兩句不可以一樣");
+  }
+}
+
 function checkWords(unit) {
   check(unit.words?.length >= MIN_WORDS, unit.id, `words 至少 ${MIN_WORDS} 個`);
   (unit.words ?? []).forEach((word, index) => {
@@ -41,6 +86,7 @@ function checkWords(unit) {
     check(Array.isArray(word.syl) && word.syl.join("") === word.en, where, "syl 拼起來要等於 en");
     check(Number.isInteger(word.stress) && word.syl?.[word.stress]?.trim(), where, "stress 要指到一個音節");
     checkSpeakable(word.en, where);
+    checkLore(word, where);
   });
 }
 

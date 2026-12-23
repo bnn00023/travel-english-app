@@ -1,5 +1,5 @@
 import { h } from "../dom.js";
-import { finishCard, mcq, recordStage, say, session } from "../ui.js";
+import { finishCard, mcq, recordStage, sentenceChip, session } from "../ui.js";
 
 const blockRenderers = {
   heading: block => h("h3", {}, block.text),
@@ -15,15 +15,6 @@ const blockRenderers = {
       h("tbody", {}, block.rows.map(row => h("tr", {}, row.map(cell => h("td", {}, cell))))),
     ),
 };
-
-function glossaryChip(entry) {
-  return h(
-    "button",
-    { class: "chip", type: "button", onclick: () => say(entry.en) },
-    h("span", { class: "chip-en" }, entry.en),
-    h("span", { class: "chip-zh" }, entry.zh),
-  );
-}
 
 export function run(container, unit, back) {
   const reading = unit.reading;
@@ -68,7 +59,7 @@ export function run(container, unit, back) {
       reading.blocks.map(block => blockRenderers[block.t](block)),
     ),
     h("p", { class: "label" }, "生字（點一下聽發音）"),
-    h("div", { class: "chips" }, reading.glossary.map(glossaryChip)),
+    h("div", { class: "chips" }, reading.glossary.map(entry => sentenceChip(entry))),
     ...questions,
     footer,
   );

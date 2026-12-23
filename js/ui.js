@@ -25,6 +25,15 @@ export function say(text, slow = false) {
   return speak(text, { rate, voiceURI: settings.voiceURI });
 }
 
+export function sentenceChip(entry) {
+  return h(
+    "button",
+    { class: "chip", type: "button", onclick: () => say(entry.en) },
+    h("span", { class: "chip-en" }, entry.en),
+    h("span", { class: "chip-zh" }, entry.zh),
+  );
+}
+
 export function listenRow(text) {
   return h(
     "div",

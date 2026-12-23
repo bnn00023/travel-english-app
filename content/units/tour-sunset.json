@@ -4,14 +4,14 @@
   "titleEn": "Sunset sailing",
   "intro": "傍晚搭長灘島傳統的風帆船（Paraw）看夕陽。要在沙灘上找到工作人員報到、問幾點出發，上船後要聽懂坐哪裡，還要知道東西會不會濕。",
   "words": [
-    { "en": "sunset", "zh": "日落、夕陽", "syl": ["sun", "set"], "stress": 0, "tip": "u 是短音，像輕輕的「ㄚ」。重音在前面的 SUN。" },
-    { "en": "sailboat", "zh": "帆船", "syl": ["sail", "boat"], "stress": 0, "tip": "ai 唸「ㄟ」，oa 唸「ㄡ」。" },
-    { "en": "beach", "zh": "沙灘", "syl": ["beach"], "stress": 0, "tip": "ea 是長長的「ㄧ」，一定要拉長，嘴角往兩邊拉。" },
-    { "en": "net", "zh": "網子（船兩側的網狀座位）", "syl": ["net"], "stress": 0, "tip": "e 是短音「ㄝ」。字尾的 t 輕輕發出來。" },
-    { "en": "wet", "zh": "濕的", "syl": ["wet"], "stress": 0, "tip": "w 嘴巴嘟圓。e 是短音「ㄝ」。" },
-    { "en": "wind", "zh": "風", "syl": ["wind"], "stress": 0, "tip": "i 是短音。字尾 nd 要輕輕帶到。" },
-    { "en": "rope", "zh": "繩子", "syl": ["rope"], "stress": 0, "tip": "字尾的 e 不發音，它讓 o 唸成長音「ㄡ」。r 開頭要先把嘴巴圓起來。" },
-    { "en": "barefoot", "zh": "赤腳", "syl": ["bare", "foot"], "stress": 0, "tip": "bare 唸「ㄅㄝ」再捲舌。foot 的 oo 是短音。" }
+    { "en": "sunset", "zh": "日落、夕陽", "syl": ["sun", "set"], "stress": 0, "tip": "u 是短音，像輕輕的「ㄚ」。重音在前面的 SUN。", "def": "the time in the evening when the sun goes down", "origin": "sun（太陽）＋ set（落下）。set 用在太陽和月亮身上就是「下沉」。", "compare": { "with": "sunrise", "note": "sunset 是日落，sunrise 是日出。rise 是「升起」。", "examples": [{ "en": "What time is sunset?", "zh": "幾點日落？" }, { "en": "I saw the sunrise.", "zh": "我看到日出了。" }] } },
+    { "en": "sailboat", "zh": "帆船", "syl": ["sail", "boat"], "stress": 0, "tip": "ai 唸「ㄟ」，oa 唸「ㄡ」。", "def": "a boat that moves with the wind in its sails", "origin": "sail（帆）＋ boat（船）。長灘島的 Paraw 是菲律賓傳統的帆船，船身兩邊各有一根浮桿，這個名字來自當地的語言。", "compare": { "with": "speedboat", "note": "sailboat 靠風和帆，安靜又慢；speedboat 是有引擎的快艇。", "examples": [{ "en": "We go on a sailboat at sunset.", "zh": "我們在日落時搭帆船。" }, { "en": "The speedboat is very fast.", "zh": "快艇很快。" }] } },
+    { "en": "beach", "zh": "沙灘", "syl": ["beach"], "stress": 0, "tip": "ea 是長長的「ㄧ」，一定要拉長，嘴角往兩邊拉。", "def": "the sand or small stones next to the sea", "origin": "很可能來自古英文 bece「小溪」：先是指水邊的岸，後來才專指海灘。", "compare": { "with": "sand", "note": "beach 是整片海灘，sand 是沙子。長灘島最有名的是 White Beach，那裡的 sand 又白又細。", "examples": [{ "en": "Let's go to the beach.", "zh": "我們去海灘吧。" }, { "en": "The sand is very white.", "zh": "沙子好白。" }] } },
+    { "en": "net", "zh": "網子（船兩側的網狀座位）", "syl": ["net"], "stress": 0, "tip": "e 是短音「ㄝ」。字尾的 t 輕輕發出來。", "def": "strings tied together with holes between them", "origin": "古英文 nett，意思一直沒變。internet 的 net 就是它：連在一起的網。", "compare": { "with": "seat", "note": "Paraw 帆船的兩邊是網子，大家坐在 net 上，不是坐 seat（座位），所以幾乎一定會濕。", "examples": [{ "en": "Sit on the net.", "zh": "坐在網子上。" }, { "en": "Is there a seat?", "zh": "有座位嗎？" }] } },
+    { "en": "wet", "zh": "濕的", "syl": ["wet"], "stress": 0, "tip": "w 嘴巴嘟圓。e 是短音「ㄝ」。", "def": "covered with water; not dry", "origin": "來自古英文的 wǣtan「弄濕」，跟 water（水）是同一個古老的字根。", "compare": { "with": "dry", "note": "wet 是濕的，dry 是乾的。坐帆船之前先問一句會不會濕。", "examples": [{ "en": "Will I get wet?", "zh": "我會弄濕嗎？" }, { "en": "Keep your phone dry.", "zh": "手機要保持乾燥。" }] } },
+    { "en": "wind", "zh": "風", "syl": ["wind"], "stress": 0, "tip": "i 是短音。字尾 nd 要輕輕帶到。", "def": "air that moves", "origin": "古英文 wind，一千多年來拼法都沒變。window（窗戶）原本是北歐語的「風之眼」：wind ＋ eye。", "compare": { "with": "windy", "note": "wind 是名詞「風」；加上 -y 的 windy 是形容詞「風很大的」。", "examples": [{ "en": "The wind is strong today.", "zh": "今天風很強。" }, { "en": "It is windy.", "zh": "風很大。" }] } },
+    { "en": "rope", "zh": "繩子", "syl": ["rope"], "stress": 0, "tip": "字尾的 e 不發音，它讓 o 唸成長音「ㄡ」。r 開頭要先把嘴巴圓起來。", "def": "a very thick, strong string", "origin": "古英文 rāp。長音 ā 後來變成 o 的音，跟 boat（古英文 bāt）是同樣的變化。", "compare": { "with": "string", "note": "rope 是粗繩子，可以拉船、可以抓著；string 是細線。", "examples": [{ "en": "Hold the rope.", "zh": "抓住繩子。" }, { "en": "Tie it with string.", "zh": "用細繩綁起來。" }] } },
+    { "en": "barefoot", "zh": "赤腳", "syl": ["bare", "foot"], "stress": 0, "tip": "bare 唸「ㄅㄝ」再捲舌。foot 的 oo 是短音。", "def": "without shoes or socks on your feet", "origin": "bare（光著的、沒蓋東西的）＋ foot（腳）。古英文就有這個字了。", "compare": { "with": "flip-flops", "note": "上 Paraw 帆船要 barefoot（赤腳），鞋子留在岸上或收進袋子；flip-flops 是夾腳拖。", "examples": [{ "en": "Please go barefoot.", "zh": "請打赤腳。" }, { "en": "Leave your flip-flops here.", "zh": "夾腳拖放這裡。" }] } }
   ],
   "frames": [
     { "frame": "I have a booking for ___.", "frameZh": "我有訂＿＿。", "en": "I have a booking for sunset sailing.", "zh": "我有訂日落帆船。" },
